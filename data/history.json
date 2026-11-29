@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-11-29T08:51:34+08:00",
+  "updated_at": "2026-11-29T12:59:12+08:00",
   "snapshots": [
     {
       "at": "2026-11-16T10:07:08+08:00",
@@ -14516,6 +14516,269 @@
           "MO": [
             4.2,
             245,
+            null,
+            0
+          ],
+          "UA": [
+            null,
+            null,
+            null,
+            0
+          ],
+          "BY": [
+            null,
+            null,
+            null,
+            0
+          ],
+          "RU": [
+            2.9,
+            19,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "at": "2026-11-29T12:59:12+08:00",
+      "changes": 4,
+      "change_items": [
+        {
+          "country": "US",
+          "country_name": "美国",
+          "store": "google",
+          "old": 3.7,
+          "new": 3.6,
+          "count": 459,
+          "product": "frontier",
+          "product_name": "Frontier City"
+        },
+        {
+          "country": "UK",
+          "country_name": "英国",
+          "store": "google",
+          "old": 3.4,
+          "new": null,
+          "count": null,
+          "product": "frontier",
+          "product_name": "Frontier City"
+        },
+        {
+          "country": "UA",
+          "country_name": "乌克兰",
+          "store": "google",
+          "old": 2.9,
+          "new": 2.7,
+          "count": 459,
+          "product": "frontier",
+          "product_name": "Frontier City"
+        },
+        {
+          "country": "RU",
+          "country_name": "俄罗斯",
+          "store": "google",
+          "old": 2.4,
+          "new": 2.3,
+          "count": 70,
+          "product": "frontier",
+          "product_name": "Frontier City"
+        }
+      ],
+      "metrics": {
+        "google_ok": 34,
+        "google_total": 34,
+        "apple_ok": 32,
+        "apple_total": 32
+      },
+      "errors": 0,
+      "ratings": {
+        "frontier": {
+          "US": [
+            3.6,
+            459,
+            4.3,
+            9
+          ],
+          "UK": [
+            null,
+            null,
+            5.0,
+            1
+          ],
+          "CA": [
+            null,
+            null,
+            1.0,
+            1
+          ],
+          "AU": [
+            null,
+            null,
+            null,
+            0
+          ],
+          "DE": [
+            2.4,
+            459,
+            null,
+            0
+          ],
+          "FR": [
+            2.3,
+            459,
+            null,
+            0
+          ],
+          "ES": [
+            3.0,
+            459,
+            null,
+            0
+          ],
+          "MX": [
+            3.1,
+            459,
+            null,
+            0
+          ],
+          "BR": [
+            3.5,
+            459,
+            5.0,
+            1
+          ],
+          "MY": [
+            3.2,
+            459,
+            null,
+            0
+          ],
+          "ID": [
+            4.3,
+            459,
+            null,
+            0
+          ],
+          "PH": [
+            4.3,
+            459,
+            null,
+            0
+          ],
+          "UA": [
+            2.7,
+            459,
+            null,
+            0
+          ],
+          "BY": [
+            null,
+            null,
+            null,
+            0
+          ],
+          "RU": [
+            2.3,
+            70,
+            null,
+            null
+          ]
+        },
+        "vice": {
+          "US": [
+            3.2,
+            243,
+            2.9,
+            17
+          ],
+          "CA": [
+            null,
+            null,
+            null,
+            0
+          ],
+          "AU": [
+            null,
+            null,
+            1.0,
+            1
+          ],
+          "SG": [
+            null,
+            null,
+            1.0,
+            1
+          ],
+          "MY": [
+            3.0,
+            243,
+            3.0,
+            2
+          ],
+          "UK": [
+            3.6,
+            243,
+            2.3,
+            3
+          ],
+          "DE": [
+            3.7,
+            243,
+            3.7,
+            3
+          ],
+          "FR": [
+            3.2,
+            243,
+            3.7,
+            3
+          ],
+          "ES": [
+            4.4,
+            243,
+            null,
+            0
+          ],
+          "MX": [
+            2.8,
+            243,
+            1.8,
+            4
+          ],
+          "BR": [
+            3.5,
+            243,
+            null,
+            0
+          ],
+          "JP": [
+            3.3,
+            243,
+            3.9,
+            7
+          ],
+          "KR": [
+            3.9,
+            243,
+            4.7,
+            7
+          ],
+          "TW": [
+            null,
+            null,
+            3.8,
+            4
+          ],
+          "HK": [
+            null,
+            null,
+            null,
+            0
+          ],
+          "MO": [
+            4.2,
+            243,
             null,
             0
           ],
