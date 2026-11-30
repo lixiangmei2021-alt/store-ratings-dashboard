@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-11-30T04:44:26+08:00",
+  "fetched_at": "2026-11-30T08:57:34+08:00",
   "games": {
     "frontier": {
       "name": "Frontier City",
@@ -381,8 +381,8 @@
         "google": {
           "ok": true,
           "rating": 2.3,
-          "rating_count": 70,
-          "rating_count_text": "Отзывы: 70",
+          "rating_count": 71,
+          "rating_count_text": "Отзывы: 71",
           "title": "Frontier City",
           "error": null
         },
@@ -902,6 +902,6 @@
     "apple_total": 32
   },
   "errors": [],
-  "finished_at": "2026-11-30T04:45:15+08:00",
-  "duration_seconds": 49.3
+  "finished_at": "2026-11-30T08:58:18+08:00",
+  "duration_seconds": 43.9
 }
