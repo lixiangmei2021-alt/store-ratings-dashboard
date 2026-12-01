@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-01T21:57:39+08:00",
+  "updated_at": "2026-12-02T01:48:57+08:00",
   "snapshots": [
     {
       "at": "2026-11-16T10:07:08+08:00",
@@ -17958,6 +17958,249 @@
           "RU": [
             2.2,
             70,
+            null,
+            null
+          ]
+        },
+        "vice": {
+          "US": [
+            3.1,
+            228,
+            2.9,
+            17
+          ],
+          "CA": [
+            null,
+            null,
+            null,
+            0
+          ],
+          "AU": [
+            null,
+            null,
+            1.0,
+            1
+          ],
+          "SG": [
+            null,
+            null,
+            1.0,
+            1
+          ],
+          "MY": [
+            3.0,
+            228,
+            3.0,
+            2
+          ],
+          "UK": [
+            3.9,
+            228,
+            2.3,
+            3
+          ],
+          "DE": [
+            3.7,
+            228,
+            3.7,
+            3
+          ],
+          "FR": [
+            3.2,
+            228,
+            3.7,
+            3
+          ],
+          "ES": [
+            4.4,
+            228,
+            null,
+            0
+          ],
+          "MX": [
+            2.8,
+            228,
+            1.8,
+            4
+          ],
+          "BR": [
+            3.5,
+            228,
+            null,
+            0
+          ],
+          "JP": [
+            3.7,
+            228,
+            3.9,
+            7
+          ],
+          "KR": [
+            null,
+            null,
+            4.7,
+            7
+          ],
+          "TW": [
+            null,
+            null,
+            3.8,
+            4
+          ],
+          "HK": [
+            null,
+            null,
+            null,
+            0
+          ],
+          "MO": [
+            4.0,
+            228,
+            null,
+            0
+          ],
+          "UA": [
+            null,
+            null,
+            null,
+            0
+          ],
+          "BY": [
+            null,
+            null,
+            null,
+            0
+          ],
+          "RU": [
+            2.9,
+            21,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "at": "2026-12-02T01:48:57+08:00",
+      "changes": 2,
+      "change_items": [
+        {
+          "country": "BY",
+          "country_name": "白俄罗斯",
+          "store": "google",
+          "old": null,
+          "new": 3.6,
+          "count": 458,
+          "product": "frontier",
+          "product_name": "Frontier City"
+        },
+        {
+          "country": "RU",
+          "country_name": "俄罗斯",
+          "store": "google",
+          "old": 2.2,
+          "new": 2.3,
+          "count": 71,
+          "product": "frontier",
+          "product_name": "Frontier City"
+        }
+      ],
+      "metrics": {
+        "google_ok": 34,
+        "google_total": 34,
+        "apple_ok": 32,
+        "apple_total": 32
+      },
+      "errors": 0,
+      "ratings": {
+        "frontier": {
+          "US": [
+            3.6,
+            458,
+            4.3,
+            9
+          ],
+          "UK": [
+            null,
+            null,
+            5.0,
+            1
+          ],
+          "CA": [
+            null,
+            null,
+            1.0,
+            1
+          ],
+          "AU": [
+            null,
+            null,
+            null,
+            0
+          ],
+          "DE": [
+            2.1,
+            458,
+            null,
+            0
+          ],
+          "FR": [
+            2.5,
+            458,
+            null,
+            0
+          ],
+          "ES": [
+            3.0,
+            458,
+            null,
+            0
+          ],
+          "MX": [
+            3.0,
+            458,
+            null,
+            0
+          ],
+          "BR": [
+            3.5,
+            458,
+            5.0,
+            1
+          ],
+          "MY": [
+            3.2,
+            458,
+            null,
+            0
+          ],
+          "ID": [
+            4.3,
+            458,
+            null,
+            0
+          ],
+          "PH": [
+            4.3,
+            458,
+            null,
+            0
+          ],
+          "UA": [
+            2.9,
+            458,
+            null,
+            0
+          ],
+          "BY": [
+            3.6,
+            458,
+            null,
+            0
+          ],
+          "RU": [
+            2.3,
+            71,
             null,
             null
           ]
