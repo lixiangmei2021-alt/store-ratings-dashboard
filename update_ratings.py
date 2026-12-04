@@ -324,22 +324,29 @@ def scrape(logger: logging.Logger) -> dict:
                 a_rec = parse_apple(ibody)
                 if a_rec.get("ok"):
                     result["metrics"]["apple_ok"] += 1
-                    if a_rec.get("available") and int(a_rec.get("rating_count") or 0) == 0:
+                    if a_rec.get("available"):
                         page_url = apple_url(game, cc, a_rec)
                         page_body, _ = fetch(page_url, timeout=25)
                         if page_body is not None:
                             page_rec = parse_apple_page(page_body)
                             if page_rec.get("rating") is not None and int(page_rec.get("rating_count") or 0) > 0:
+                                lookup_rating = a_rec.get("rating")
+                                lookup_count = int(a_rec.get("rating_count") or 0)
+                                if lookup_rating is not None and (
+                                    abs(float(lookup_rating) - float(page_rec["rating"])) >= 0.05
+                                    or lookup_count != int(page_rec["rating_count"])
+                                ):
+                                    logger.warning(
+                                        "%s %s App Store Lookup 与页面不一致：接口 %s / %s，页面 %s / %s，采用页面",
+                                        game["name"], cc, lookup_rating, lookup_count,
+                                        page_rec["rating"], page_rec["rating_count"],
+                                    )
                                 a_rec.update({
                                     "rating": page_rec["rating"],
                                     "rating_count": page_rec["rating_count"],
                                     "rating_source": "app_store_page",
                                 })
                                 a_rec.pop("stale", None)
-                                logger.info(
-                                    "%s %s App Store page fallback: %s / %s",
-                                    game["name"], cc, a_rec["rating"], a_rec["rating_count"],
-                                )
                 else:
                     result["errors"].append(f"{game['name']} {cc} App Store: {a_rec.get('error')}")
             logger.info("%s %s App Store: %s / %s", game["name"], cc, a_rec.get("rating"), a_rec.get("rating_count"))
