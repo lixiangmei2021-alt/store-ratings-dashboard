@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-05T00:54:41+08:00",
+  "updated_at": "2026-12-05T04:45:19+08:00",
   "snapshots": [
     {
       "at": "2026-11-16T10:07:08+08:00",
@@ -26078,6 +26078,269 @@
           "UA": [
             null,
             null,
+            null,
+            0
+          ],
+          "BY": [
+            null,
+            null,
+            null,
+            0
+          ],
+          "RU": [
+            3.7,
+            36,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "at": "2026-12-05T04:45:19+08:00",
+      "changes": 4,
+      "change_items": [
+        {
+          "country": "US",
+          "country_name": "美国",
+          "store": "google",
+          "old": 3.5,
+          "new": 3.6,
+          "count": 316,
+          "product": "vice",
+          "product_name": "Vice Throne"
+        },
+        {
+          "country": "BR",
+          "country_name": "巴西",
+          "store": "google",
+          "old": 3.8,
+          "new": 3.9,
+          "count": 316,
+          "product": "vice",
+          "product_name": "Vice Throne"
+        },
+        {
+          "country": "MO",
+          "country_name": "中国澳门",
+          "store": "google",
+          "old": 4.9,
+          "new": 4.8,
+          "count": 316,
+          "product": "vice",
+          "product_name": "Vice Throne"
+        },
+        {
+          "country": "UA",
+          "country_name": "乌克兰",
+          "store": "google",
+          "old": null,
+          "new": 3.0,
+          "count": 316,
+          "product": "vice",
+          "product_name": "Vice Throne"
+        }
+      ],
+      "metrics": {
+        "google_ok": 34,
+        "google_total": 34,
+        "apple_ok": 32,
+        "apple_total": 32
+      },
+      "errors": 0,
+      "ratings": {
+        "frontier": {
+          "US": [
+            3.6,
+            456,
+            4.3,
+            9
+          ],
+          "UK": [
+            null,
+            null,
+            5.0,
+            1
+          ],
+          "CA": [
+            null,
+            null,
+            1.0,
+            1
+          ],
+          "AU": [
+            null,
+            null,
+            null,
+            0
+          ],
+          "DE": [
+            2.3,
+            456,
+            null,
+            0
+          ],
+          "FR": [
+            2.5,
+            456,
+            5.0,
+            1
+          ],
+          "ES": [
+            3.0,
+            456,
+            null,
+            0
+          ],
+          "MX": [
+            2.8,
+            456,
+            null,
+            0
+          ],
+          "BR": [
+            3.5,
+            456,
+            5.0,
+            1
+          ],
+          "MY": [
+            3.2,
+            456,
+            null,
+            0
+          ],
+          "ID": [
+            4.3,
+            456,
+            null,
+            0
+          ],
+          "PH": [
+            4.3,
+            456,
+            null,
+            0
+          ],
+          "UA": [
+            2.7,
+            456,
+            null,
+            0
+          ],
+          "BY": [
+            3.6,
+            456,
+            null,
+            0
+          ],
+          "RU": [
+            2.3,
+            71,
+            null,
+            null
+          ]
+        },
+        "vice": {
+          "US": [
+            3.6,
+            316,
+            3.7,
+            31
+          ],
+          "CA": [
+            4.1,
+            316,
+            4.5,
+            2
+          ],
+          "AU": [
+            null,
+            null,
+            1.0,
+            1
+          ],
+          "SG": [
+            null,
+            null,
+            1.0,
+            1
+          ],
+          "MY": [
+            3.5,
+            316,
+            3.7,
+            3
+          ],
+          "UK": [
+            4.2,
+            316,
+            2.3,
+            3
+          ],
+          "DE": [
+            3.9,
+            316,
+            4.0,
+            4
+          ],
+          "FR": [
+            4.0,
+            316,
+            4.3,
+            6
+          ],
+          "ES": [
+            4.6,
+            316,
+            5.0,
+            1
+          ],
+          "MX": [
+            3.6,
+            316,
+            3.4,
+            8
+          ],
+          "BR": [
+            3.9,
+            316,
+            4.5,
+            4
+          ],
+          "JP": [
+            4.0,
+            316,
+            4.2,
+            11
+          ],
+          "KR": [
+            4.2,
+            316,
+            4.7,
+            7
+          ],
+          "TW": [
+            null,
+            null,
+            3.8,
+            4
+          ],
+          "HK": [
+            null,
+            null,
+            null,
+            0
+          ],
+          "MO": [
+            4.8,
+            316,
+            null,
+            0
+          ],
+          "UA": [
+            3.0,
+            316,
             null,
             0
           ],
