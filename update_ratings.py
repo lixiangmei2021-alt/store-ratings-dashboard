@@ -5,10 +5,7 @@ import json
 import logging
 import os
 import re
-import shutil
-import subprocess
 import sys
-import tempfile
 import time
 import urllib.parse
 import urllib.request
@@ -127,64 +124,6 @@ def fetch(url: str, retries: int = 4, timeout: int = 35) -> tuple[bytes | None, 
     return None, {"ok": False, "http_status": None, "error": last_error}
 
 
-def find_chrome() -> str | None:
-    candidates = [
-        os.environ.get("CHROME_BIN"),
-        os.environ.get("GOOGLE_CHROME_BIN"),
-        r"C:\Program Files\Google\Chrome\Application\chrome.exe",
-        r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe",
-        "/usr/bin/google-chrome",
-        "/usr/bin/google-chrome-stable",
-        "/usr/bin/chromium",
-        "/usr/bin/chromium-browser",
-    ]
-    for candidate in candidates:
-        if candidate and Path(candidate).is_file():
-            return candidate
-    for name in ("google-chrome", "google-chrome-stable", "chromium", "chromium-browser", "chrome"):
-        found = shutil.which(name)
-        if found:
-            return found
-    return None
-
-
-def fetch_rendered(url: str, timeout: int = 50) -> bytes | None:
-    """Render a public page without login to read values injected after page load."""
-    chrome = find_chrome()
-    if not chrome:
-        return None
-    try:
-        with tempfile.TemporaryDirectory(prefix="ratings-chrome-", ignore_cleanup_errors=True) as profile:
-            command = [
-                chrome,
-                "--headless=new",
-                "--disable-gpu",
-                "--no-sandbox",
-                "--disable-dev-shm-usage",
-                "--disable-background-networking",
-                "--disable-default-apps",
-                "--no-first-run",
-                "--lang=en-US",
-                "--accept-lang=en-US,en;q=0.9",
-                f"--user-data-dir={profile}",
-                "--virtual-time-budget=15000",
-                "--dump-dom",
-                url,
-            ]
-            completed = subprocess.run(
-                command,
-                stdout=subprocess.PIPE,
-                stderr=subprocess.DEVNULL,
-                timeout=timeout,
-                check=False,
-            )
-            if completed.returncode == 0 and completed.stdout and b"<html" in completed.stdout.lower():
-                return completed.stdout
-    except (OSError, subprocess.SubprocessError):
-        return None
-    return None
-
-
 def parse_count(text: str | None) -> int | None:
     if not text:
         return None
@@ -232,20 +171,11 @@ def parse_gplay(body: bytes) -> dict:
         meta_rating = re.search(r'itemprop="ratingValue"\s+content="([0-9.,]+)"', source)
         if meta_rating:
             rating = float(meta_rating.group(1).replace(",", "."))
-    if rating is None:
-        dom_rating = re.search(
-            r'<div[^>]*class="[^"]*\bjILTFe\b[^"]*"[^>]*>\s*([0-9]+(?:[.,][0-9]+)?)\s*</div>',
-            source,
-        )
-        if dom_rating:
-            value = float(dom_rating.group(1).replace(",", "."))
-            if 0 < value <= 5:
-                rating = value
-    if count is None:
+    if rating is not None and count is None:
         meta_count = re.search(r'itemprop="ratingCount"\s+content="([0-9,.]+)"', source)
         if meta_count:
             count = parse_count(meta_count.group(1))
-    if count is None:
+    if rating is not None and count is None:
         dom_count = re.search(
             r'<div[^>]*class="[^"]*\bEHUI5b\b[^"]*"[^>]*>\s*([^<]+?)\s*</div>',
             source,
@@ -256,50 +186,12 @@ def parse_gplay(body: bytes) -> dict:
             if parsed:
                 count = parsed
     if rating is None:
-        blob_rating = re.search(r"\[\[3\],\[\[3,\[null,([0-9]+(?:\.[0-9]+)?)\]\]\]\]", source)
-        if blob_rating:
-            value = float(blob_rating.group(1))
-            if 0 < value <= 5:
-                rating = value
+        count = None
+        count_text = None
 
     if not title and "<html" not in source.lower():
         return {"ok": False, "rating": None, "rating_count": None, "rating_count_text": None, "title": None, "error": "Google Play 页面内容无法识别"}
     return {"ok": True, "rating": rating, "rating_count": count, "rating_count_text": count_text, "title": title, "error": None}
-
-
-def enrich_gplay(rec: dict, body: bytes, url: str, logger: logging.Logger, label: str) -> None:
-    """Fill values rendered client-side by newer Google Play layouts."""
-    if not rec.get("ok"):
-        return
-    source = body.decode("utf-8", errors="ignore")
-    new_layout = "jILTFe" in source or "[[3],[[3,[null," in source
-    need_rating = rec.get("rating") is None and new_layout
-    need_count = rec.get("rating") is not None and rec.get("rating_count") is None and new_layout
-    if not (need_rating or need_count):
-        return
-    rendered_any = False
-    for attempt in range(3):
-        rendered = fetch_rendered(url)
-        if rendered is not None:
-            rendered_any = True
-            rendered_rec = parse_gplay(rendered)
-            if need_rating and rendered_rec.get("rating") is not None:
-                rec["rating"] = rendered_rec["rating"]
-            if need_count and rendered_rec.get("rating_count") is not None:
-                rec["rating_count"] = rendered_rec["rating_count"]
-                rec["rating_count_text"] = rendered_rec.get("rating_count_text")
-        rating_ready = not need_rating or rec.get("rating") is not None
-        count_ready = not need_count or rec.get("rating_count") is not None
-        if rating_ready and count_ready:
-            break
-        if attempt < 2:
-            time.sleep(1.0)
-    if not rendered_any:
-        logger.warning("%s Google Play 新页面需要渲染，但本机没有可用的 Chrome", label)
-        return
-    if need_count and rec.get("rating_count") is None:
-        logger.warning("%s Google Play 页面未返回评价条数", label)
-    logger.info("%s Google Play 渲染补全：%s / %s", label, rec.get("rating"), rec.get("rating_count"))
 
 
 def parse_apple(body: bytes) -> dict:
@@ -414,7 +306,6 @@ def scrape(logger: logging.Logger) -> dict:
                 result["errors"].append(f"{game['name']} {cc} Google Play: {meta['error']}")
             else:
                 g_rec = parse_gplay(body)
-                enrich_gplay(g_rec, body, gurl, logger, f"{game['name']} {cc}")
                 if g_rec.get("ok"):
                     result["metrics"]["google_ok"] += 1
                 else:
@@ -471,7 +362,6 @@ def scrape(logger: logging.Logger) -> dict:
             result["errors"].append(f"{game['name']} RU Google Play: {meta['error']}")
         else:
             ru_g = parse_gplay(body)
-            enrich_gplay(ru_g, body, ru_gurl, logger, f"{game['name']} RU")
             if ru_g.get("ok"):
                 result["metrics"]["google_ok"] += 1
             else:
