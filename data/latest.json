@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-04T13:51:43+08:00",
+  "fetched_at": "2026-12-04T17:00:03+08:00",
   "games": {
     "frontier": {
       "name": "Frontier City",
@@ -409,9 +409,9 @@
           "apple_url": "https://apps.apple.com/us/app/vice-throne/id6798176762?uo=4",
           "google": {
             "ok": true,
-            "rating": 3.4,
-            "rating_count": 296,
-            "rating_count_text": "296 reviews",
+            "rating": 3.5,
+            "rating_count": 299,
+            "rating_count_text": "299 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -436,8 +436,8 @@
           "google": {
             "ok": true,
             "rating": 4.1,
-            "rating_count": 296,
-            "rating_count_text": "296 reviews",
+            "rating_count": 299,
+            "rating_count_text": "299 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -514,8 +514,8 @@
           "google": {
             "ok": true,
             "rating": 3.5,
-            "rating_count": 296,
-            "rating_count_text": "296 reviews",
+            "rating_count": 299,
+            "rating_count_text": "299 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -540,8 +540,8 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 296,
-            "rating_count_text": "296 reviews",
+            "rating_count": 299,
+            "rating_count_text": "299 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -566,8 +566,8 @@
           "google": {
             "ok": true,
             "rating": 3.9,
-            "rating_count": 296,
-            "rating_count_text": "296 Rezensionen",
+            "rating_count": 299,
+            "rating_count_text": "299 Rezensionen",
             "title": "Vice Throne",
             "error": null
           },
@@ -591,9 +591,9 @@
           "apple_url": "https://apps.apple.com/fr/app/vice-throne/id6798176762?uo=4",
           "google": {
             "ok": true,
-            "rating": 3.9,
-            "rating_count": 296,
-            "rating_count_text": "296 avis",
+            "rating": 4.0,
+            "rating_count": 299,
+            "rating_count_text": "299 avis",
             "title": "Vice Throne",
             "error": null
           },
@@ -618,8 +618,8 @@
           "google": {
             "ok": true,
             "rating": 4.6,
-            "rating_count": 296,
-            "rating_count_text": "296 reseñas",
+            "rating_count": 299,
+            "rating_count_text": "299 reseñas",
             "title": "Vice Throne",
             "error": null
           },
@@ -644,8 +644,8 @@
           "google": {
             "ok": true,
             "rating": 3.6,
-            "rating_count": 296,
-            "rating_count_text": "296 reseñas",
+            "rating_count": 299,
+            "rating_count_text": "299 reseñas",
             "title": "Vice Throne",
             "error": null
           },
@@ -670,8 +670,8 @@
           "google": {
             "ok": true,
             "rating": 3.8,
-            "rating_count": 296,
-            "rating_count_text": "296 avaliações",
+            "rating_count": 299,
+            "rating_count_text": "299 avaliações",
             "title": "Vice Throne",
             "error": null
           },
@@ -696,8 +696,8 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 296,
-            "rating_count_text": "296 件のレビュー",
+            "rating_count": 299,
+            "rating_count_text": "299 件のレビュー",
             "title": "Vice Throne",
             "error": null
           },
@@ -721,9 +721,9 @@
           "apple_url": "https://apps.apple.com/kr/app/vice-throne/id6798176762?uo=4",
           "google": {
             "ok": true,
-            "rating": 4.0,
-            "rating_count": 296,
-            "rating_count_text": "리뷰 296개",
+            "rating": 4.1,
+            "rating_count": 299,
+            "rating_count_text": "리뷰 299개",
             "title": "Vice Throne",
             "error": null
           },
@@ -800,8 +800,8 @@
           "google": {
             "ok": true,
             "rating": 4.8,
-            "rating_count": 296,
-            "rating_count_text": "296則評論",
+            "rating_count": 299,
+            "rating_count_text": "299則評論",
             "title": "Vice Throne",
             "error": null
           },
@@ -902,6 +902,6 @@
     "apple_total": 32
   },
   "errors": [],
-  "finished_at": "2026-12-04T13:52:30+08:00",
-  "duration_seconds": 47.3
+  "finished_at": "2026-12-04T17:00:55+08:00",
+  "duration_seconds": 51.8
 }
