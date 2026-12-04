@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-04T11:09:48+08:00",
+  "fetched_at": "2026-12-04T11:11:18+08:00",
   "games": {
     "frontier": {
       "name": "Frontier City",
@@ -410,16 +410,16 @@
           "google": {
             "ok": true,
             "rating": 3.4,
-            "rating_count": 288,
-            "rating_count_text": "288 reviews",
+            "rating_count": 291,
+            "rating_count_text": "291 reviews",
             "title": "Vice Throne",
             "error": null
           },
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 3.3913,
-            "rating_count": 23,
+            "rating": 2.94118,
+            "rating_count": 17,
             "rating_source": "itunes_lookup",
             "track_id": 6798176762,
             "track_name": "Vice Throne",
@@ -436,8 +436,8 @@
           "google": {
             "ok": true,
             "rating": 4.1,
-            "rating_count": 288,
-            "rating_count_text": "288 reviews",
+            "rating_count": 291,
+            "rating_count_text": "291 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -522,8 +522,8 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 3.66667,
-            "rating_count": 3,
+            "rating": 3.0,
+            "rating_count": 2,
             "rating_source": "itunes_lookup",
             "track_id": 6798176762,
             "track_name": "Vice Throne",
@@ -540,8 +540,8 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 291,
-            "rating_count_text": "291 reviews",
+            "rating_count": 288,
+            "rating_count_text": "288 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -574,8 +574,8 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 4.0,
-            "rating_count": 4,
+            "rating": 3.66667,
+            "rating_count": 3,
             "rating_source": "itunes_lookup",
             "track_id": 6798176762,
             "track_name": "Vice Throne",
@@ -600,8 +600,8 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 4.33333,
-            "rating_count": 6,
+            "rating": 3.66667,
+            "rating_count": 3,
             "rating_source": "itunes_lookup",
             "track_id": 6798176762,
             "track_name": "Vice Throne",
@@ -652,8 +652,8 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 3.14286,
-            "rating_count": 7,
+            "rating": 1.75,
+            "rating_count": 4,
             "rating_source": "itunes_lookup",
             "track_id": 6798176762,
             "track_name": "Vice Throne",
@@ -670,8 +670,8 @@
           "google": {
             "ok": true,
             "rating": 3.8,
-            "rating_count": 291,
-            "rating_count_text": "291 avaliações",
+            "rating_count": 288,
+            "rating_count_text": "288 avaliações",
             "title": "Vice Throne",
             "error": null
           },
@@ -680,7 +680,7 @@
             "available": true,
             "rating": 4.5,
             "rating_count": 2,
-            "rating_source": "itunes_lookup",
+            "rating_source": "app_store_page",
             "track_id": 6798176762,
             "track_name": "Vice Throne",
             "bundle_id": "com.camelgames.mnnew",
@@ -696,16 +696,16 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 291,
-            "rating_count_text": "291 件のレビュー",
+            "rating_count": 288,
+            "rating_count_text": "288 件のレビュー",
             "title": "Vice Throne",
             "error": null
           },
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 4.18182,
-            "rating_count": 11,
+            "rating": 3.85714,
+            "rating_count": 7,
             "rating_source": "itunes_lookup",
             "track_id": 6798176762,
             "track_name": "Vice Throne",
@@ -722,8 +722,8 @@
           "google": {
             "ok": true,
             "rating": 3.9,
-            "rating_count": 291,
-            "rating_count_text": "리뷰 291개",
+            "rating_count": 288,
+            "rating_count_text": "리뷰 288개",
             "title": "Vice Throne",
             "error": null
           },
@@ -800,8 +800,8 @@
           "google": {
             "ok": true,
             "rating": 4.8,
-            "rating_count": 291,
-            "rating_count_text": "291則評論",
+            "rating_count": 288,
+            "rating_count_text": "288則評論",
             "title": "Vice Throne",
             "error": null
           },
@@ -902,6 +902,6 @@
     "apple_total": 32
   },
   "errors": [],
-  "finished_at": "2026-12-04T11:10:53+08:00",
-  "duration_seconds": 64.7
+  "finished_at": "2026-12-04T11:12:23+08:00",
+  "duration_seconds": 65.0
 }
