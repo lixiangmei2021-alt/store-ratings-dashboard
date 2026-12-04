@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-04T10:39:08+08:00",
+  "fetched_at": "2026-12-04T10:42:47+08:00",
   "games": {
     "frontier": {
       "name": "Frontier City",
@@ -94,8 +94,8 @@
           "google": {
             "ok": true,
             "rating": 3.8387096,
-            "rating_count": 31,
-            "rating_count_text": "31 reviews",
+            "rating_count": null,
+            "rating_count_text": null,
             "title": "Frontier City",
             "error": null
           },
@@ -418,8 +418,8 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 3.3913,
-            "rating_count": 23,
+            "rating": 3.0,
+            "rating_count": 18,
             "rating_source": "itunes_lookup",
             "track_id": 6798176762,
             "track_name": "Vice Throne",
@@ -488,8 +488,8 @@
           "google": {
             "ok": true,
             "rating": 3.375,
-            "rating_count": 16,
-            "rating_count_text": "16 reviews",
+            "rating_count": null,
+            "rating_count_text": null,
             "title": "Vice Throne",
             "error": null
           },
@@ -522,8 +522,8 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 3.66667,
-            "rating_count": 3,
+            "rating": 3.0,
+            "rating_count": 2,
             "rating_source": "itunes_lookup",
             "track_id": 6798176762,
             "track_name": "Vice Throne",
@@ -574,8 +574,8 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 4.0,
-            "rating_count": 4,
+            "rating": 3.66667,
+            "rating_count": 3,
             "rating_source": "itunes_lookup",
             "track_id": 6798176762,
             "track_name": "Vice Throne",
@@ -600,8 +600,8 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 4.33333,
-            "rating_count": 6,
+            "rating": 3.66667,
+            "rating_count": 3,
             "rating_source": "itunes_lookup",
             "track_id": 6798176762,
             "track_name": "Vice Throne",
@@ -652,8 +652,8 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 3.14286,
-            "rating_count": 7,
+            "rating": 1.75,
+            "rating_count": 4,
             "rating_source": "itunes_lookup",
             "track_id": 6798176762,
             "track_name": "Vice Throne",
@@ -680,7 +680,7 @@
             "available": true,
             "rating": 4.5,
             "rating_count": 2,
-            "rating_source": "itunes_lookup",
+            "rating_source": "app_store_page",
             "track_id": 6798176762,
             "track_name": "Vice Throne",
             "bundle_id": "com.camelgames.mnnew",
@@ -704,8 +704,8 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 4.18182,
-            "rating_count": 11,
+            "rating": 3.85714,
+            "rating_count": 7,
             "rating_source": "itunes_lookup",
             "track_id": 6798176762,
             "track_name": "Vice Throne",
@@ -902,6 +902,6 @@
     "apple_total": 32
   },
   "errors": [],
-  "finished_at": "2026-12-04T10:41:43+08:00",
-  "duration_seconds": 154.2
+  "finished_at": "2026-12-04T10:44:11+08:00",
+  "duration_seconds": 83.7
 }
