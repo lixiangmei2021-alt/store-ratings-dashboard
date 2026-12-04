@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-04T10:42:47+08:00",
+  "fetched_at": "2026-12-04T10:47:42+08:00",
   "games": {
     "frontier": {
       "name": "Frontier City",
@@ -94,8 +94,8 @@
           "google": {
             "ok": true,
             "rating": 3.8387096,
-            "rating_count": null,
-            "rating_count_text": null,
+            "rating_count": 31,
+            "rating_count_text": "31 reviews",
             "title": "Frontier City",
             "error": null
           },
@@ -418,8 +418,8 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 3.0,
-            "rating_count": 18,
+            "rating": 2.94118,
+            "rating_count": 17,
             "rating_source": "itunes_lookup",
             "track_id": 6798176762,
             "track_name": "Vice Throne",
@@ -488,8 +488,8 @@
           "google": {
             "ok": true,
             "rating": 3.375,
-            "rating_count": null,
-            "rating_count_text": null,
+            "rating_count": 16,
+            "rating_count_text": "16 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -902,6 +902,6 @@
     "apple_total": 32
   },
   "errors": [],
-  "finished_at": "2026-12-04T10:44:11+08:00",
-  "duration_seconds": 83.7
+  "finished_at": "2026-12-04T10:49:28+08:00",
+  "duration_seconds": 106.3
 }
