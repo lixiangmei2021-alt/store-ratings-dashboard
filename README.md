@@ -6,7 +6,7 @@
 Frontier City 与 Vice Throne 的逐国家/地区 Google Play、App Store 评分看板。
 
 - 公开网址由 GitHub Pages 提供。
-- GitHub Actions 每 4 小时自动抓取一次，并刷新页面与 Excel。
+- GitHub Actions 每 4 小时自动抓取一次，并刷新页面与 Excel；每天 10:00（北京时间）额外执行一轮更新与全量自检。
 - 每次刷新都会保存逐国评分快照，可查看趋势图、评分涨跌和完整刷新时间线。
 - 无公开地区评分时显示“暂无评分”，不使用全球评分或默认评分回退。
 - Google Play 只采用应用标题区的主评分；页面下方“评分和评论”模块的聚合值不会当作地区评分。
@@ -40,6 +40,16 @@ Frontier City 与 Vice Throne 的逐国家/地区 Google Play、App Store 评分
 ### 页面看起来是旧版
 
 如果点 **手动更新** 后直接跳到 GitHub 仓库、看不到弹窗，说明浏览器用了缓存页面，按 `Ctrl+F5`（Mac：`⌘+Shift+R`）强制刷新。工具栏会显示当前页面版本号，可与 `version.json` 对照。
+
+## 自检
+
+每次更新后都会自动运行 `selfcheck.py`，逐项核对：
+
+- 全部地区链接是否指向对应商店与地区，打开后是否被跳转到其他地区；
+- 线上 Google Play / App Store 页面的评分与评价条数是否与表内一致；
+- 页面内嵌数据、`data/latest.json` 与最新历史快照是否一致。
+
+只有全部通过才会提交并发布；任一项不一致都会让 Actions 失败，保留上一版正确页面。结果写入 `data/selfcheck.json`，看板页头显示“自检通过 时:分”。本地可运行 `python selfcheck.py` 复核。
 
 ## 本地运行
 

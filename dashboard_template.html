@@ -176,8 +176,26 @@ function renderMeta(){
     '<span class="pill"><span class="dot'+(ok?'':' warn')+'"></span>最近更新 '+fmtTime(DATA.updated_at)+'</span>'+
     '<span class="pill">自动刷新 · 每 4 小时</span>'+
     '<span class="pill">Google Play '+(m.google_ok||0)+'/'+(m.google_total||0)+'</span>'+
-    '<span class="pill">App Store '+(m.apple_ok||0)+'/'+(m.apple_total||0)+'</span>';
+    '<span class="pill">App Store '+(m.apple_ok||0)+'/'+(m.apple_total||0)+'</span>'+
+    '<span class="pill" id="selfcheckPill" title="逐条核对地区链接与线上实时评分">自检 …</span>';
   document.getElementById('xlsx').href=encodeURIComponent(DATA.xlsx_file);
+}
+async function loadSelfCheck(){
+  const pill=document.getElementById('selfcheckPill');
+  if(!pill)return;
+  try{
+    const response=await fetch('data/selfcheck.json?ts='+Date.now(),{cache:'no-store'});
+    if(!response.ok){pill.innerHTML='<span class="dot warn"></span>自检记录缺失';return;}
+    const info=await response.json();
+    if(info.ok){
+      pill.innerHTML='<span class="dot"></span>自检通过 '+fmtTime(info.checked_at).slice(-5);
+      pill.title='已核对链接 '+(info.links_checked||0)+' 条、线上页面 '+(info.live_pages_checked||0)+' 个、页面数据 '+(info.page_rows_checked||0)+' 行，全部一致。';
+    }else{
+      const errors=info.errors||[];
+      pill.innerHTML='<span class="dot warn"></span>自检异常 '+errors.length+' 项';
+      pill.title=errors.join('\n');
+    }
+  }catch(e){pill.innerHTML='<span class="dot warn"></span>自检记录读取失败';}
 }
 function renderCards(){
   const products=DATA.products||[];const total=products.reduce((a,p)=>a+p.total,0);const changes=Object.values(DATA.latest_changes||{}).flat().length;
@@ -510,7 +528,7 @@ async function checkForNewerBuild(){
   }catch(e){}
 }
 checkForNewerBuild();
-renderMeta();renderCards();renderProducts();renderTrend();renderChangeLog();renderHistory();renderErrors();loadFullHistory();
+renderMeta();renderCards();renderProducts();renderTrend();renderChangeLog();renderHistory();renderErrors();loadFullHistory();loadSelfCheck();
 </script>
 </body>
 </html>
