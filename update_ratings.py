@@ -167,7 +167,7 @@ def fetch_rendered(url: str, timeout: int = 50) -> bytes | None:
                 "--lang=en-US",
                 "--accept-lang=en-US,en;q=0.9",
                 f"--user-data-dir={profile}",
-                "--virtual-time-budget=12000",
+                "--virtual-time-budget=15000",
                 "--dump-dom",
                 url,
             ]
@@ -277,16 +277,28 @@ def enrich_gplay(rec: dict, body: bytes, url: str, logger: logging.Logger, label
     need_count = rec.get("rating") is not None and rec.get("rating_count") is None and new_layout
     if not (need_rating or need_count):
         return
-    rendered = fetch_rendered(url)
-    if rendered is None:
+    rendered_any = False
+    for attempt in range(3):
+        rendered = fetch_rendered(url)
+        if rendered is not None:
+            rendered_any = True
+            rendered_rec = parse_gplay(rendered)
+            if need_rating and rendered_rec.get("rating") is not None:
+                rec["rating"] = rendered_rec["rating"]
+            if need_count and rendered_rec.get("rating_count") is not None:
+                rec["rating_count"] = rendered_rec["rating_count"]
+                rec["rating_count_text"] = rendered_rec.get("rating_count_text")
+        rating_ready = not need_rating or rec.get("rating") is not None
+        count_ready = not need_count or rec.get("rating_count") is not None
+        if rating_ready and count_ready:
+            break
+        if attempt < 2:
+            time.sleep(1.0)
+    if not rendered_any:
         logger.warning("%s Google Play 新页面需要渲染，但本机没有可用的 Chrome", label)
         return
-    rendered_rec = parse_gplay(rendered)
-    if need_rating and rendered_rec.get("rating") is not None:
-        rec["rating"] = rendered_rec["rating"]
-    if need_count and rendered_rec.get("rating_count") is not None:
-        rec["rating_count"] = rendered_rec["rating_count"]
-        rec["rating_count_text"] = rendered_rec.get("rating_count_text")
+    if need_count and rec.get("rating_count") is None:
+        logger.warning("%s Google Play 页面未返回评价条数", label)
     logger.info("%s Google Play 渲染补全：%s / %s", label, rec.get("rating"), rec.get("rating_count"))
 
 
