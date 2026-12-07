@@ -31,8 +31,8 @@
     <button class="button strong" id="reloadPage" type="button">立即刷新</button>
   </div>
   <div class="toolbar">
-    <div class="hint">每次刷新都会保存逐国评分；趋势与变化记录可从首次记录开始追踪。<span class="ver">页面版本 <b id="pageVersion">__PAGE_VERSION__</b> · 若看不到版本号，说明是旧缓存，请按 Ctrl+F5</span></div>
-    <div class="tool-actions"><button class="button" id="manualUpdate" type="button" title="在本页立即启动评分更新">手动更新</button><a class="button secondary" id="historyFile" href="data/history.json" download>下载完整历史</a><a class="button" id="xlsx" href="#">打开最新 Excel</a></div>
+    <div class="hint">每次刷新都会保存逐国评分；趋势与变化记录可从首次记录开始追踪。<span class="ver">页面版本 <b id="pageVersion">__PAGE_VERSION__</b> · 页面未更新时请点“刷新页面”（可绕过 CDN 缓存）</span></div>
+    <div class="tool-actions"><button class="button" id="manualUpdate" type="button" title="在本页立即启动评分更新">手动更新</button><button class="button secondary" id="forceReload" type="button" title="强制获取最新页面">刷新页面</button><a class="button secondary" id="historyFile" href="data/history.json" download>下载完整历史</a><a class="button" id="xlsx" href="#">打开最新 Excel</a></div>
   </div>
   <div class="errorbox" id="errorbox"></div>
   <div class="cards" id="cards"></div>
@@ -510,9 +510,27 @@ function showStaleBanner(text){
   document.getElementById('staleText').textContent=text;
   document.getElementById('staleBanner').hidden=false;
 }
-document.getElementById('reloadPage').addEventListener('click',()=>{
-  const url=new URL(location.href);url.searchParams.set('v',Date.now());location.replace(url.toString());
-});
+async function refreshPage(){
+  try{
+    const url=new URL(location.href);
+    url.searchParams.set('fresh',Date.now());
+    await fetch(url.toString(),{cache:'no-store',headers:{'Cache-Control':'no-cache','Pragma':'no-cache'}});
+  }catch(e){}
+  location.reload();
+}
+document.getElementById('reloadPage').addEventListener('click',refreshPage);
+document.getElementById('forceReload').addEventListener('click',refreshPage);
+setInterval(async()=>{
+  try{
+    const response=await fetch('version.json?ts='+Date.now(),{cache:'no-store'});
+    if(!response.ok)return;
+    const info=await response.json();
+    if(info.version&&info.version!==PAGE_VERSION){
+      showStaleBanner('服务器已发布新版本 '+info.version+'，正在自动刷新…');
+      refreshPage();
+    }
+  }catch(e){}
+},60000);
 async function checkForNewerBuild(){
   try{
     const response=await fetch('version.json?ts='+Date.now(),{cache:'no-store'});
