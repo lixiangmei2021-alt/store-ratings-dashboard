@@ -133,11 +133,21 @@ def check_google_live(game: dict, cc: str, item: dict, url: str, report: Report)
     if gl and gl != U.GL.get(cc, cc):
         report.error(f"{game['name']} {cc} Google Play 跳转到了 {gl} 区：{final_url}")
     record = U.parse_gplay(body)
+    title = (record.get("title") or "").strip()
+    suspicious = bool(title) and normalize_name(title) != normalize_name(game["name"])
+    if suspicious:
+        time.sleep(4)
+        body, final_url, error = fetch_page(url)
+        if body is not None:
+            query = urllib.parse.parse_qs(urllib.parse.urlsplit(final_url).query)
+            gl = (query.get("gl") or [""])[0]
+            record = U.parse_gplay(body)
+            title = (record.get("title") or "").strip()
+            suspicious = bool(title) and normalize_name(title) != normalize_name(game["name"])
     if not record.get("ok"):
         report.error(f"{game['name']} {cc} Google Play 页面解析失败：{record.get('error')}")
         return
-    title = (record.get("title") or "").strip()
-    if title and normalize_name(title) != normalize_name(game["name"]):
+    if suspicious:
         report.error(f"{game['name']} {cc} Google Play 链接指向其他应用：{title}")
         return
     live_rating = U.r1(record.get("rating"))
@@ -194,17 +204,33 @@ def check_apple_live(game: dict, cc: str, item: dict, url: str | None, report: R
     stored_count = stored.get("rating_count")
     if stored.get("stale"):
         report.error(f"{game['name']} {cc} App Store 使用了上次的旧数据")
-    body, final_url, error = fetch_page(url)
-    report.checked_live += 1
+    expected_cc = U.APPLE_CC.get(cc, cc.lower())
+    body = final_url = error = None
+    for attempt in range(2):
+        body, final_url, error = fetch_page(url)
+        report.checked_live += 1
+        if body is None:
+            break
+        segments = [segment for segment in urllib.parse.urlsplit(final_url).path.split("/") if segment]
+        name = apple_page_name(body)
+        wrong_store = bool(segments) and segments[0] != expected_cc
+        wrong_app = bool(name) and normalize_name(game["name"]) not in normalize_name(name)
+        if (wrong_store or wrong_app) and attempt == 0:
+            time.sleep(6)
+            continue
+        break
     if body is None:
         if stored_rating is None:
             report.warn(f"{game['name']} {cc} App Store 打不开（{error}），表内为暂无评分")
         else:
             report.error(f"{game['name']} {cc} App Store 打不开（{error}），但表内有评分 {stored_rating}")
         return
-    expected_cc = U.APPLE_CC.get(cc, cc.lower())
     segments = [segment for segment in urllib.parse.urlsplit(final_url).path.split("/") if segment]
-    if segments and segments[0] != expected_cc:
+    is_app_page = len(segments) >= 2 and segments[1] == "app"
+    if not is_app_page:
+        report.warn(f"{game['name']} {cc} Apple 返回了非应用页（{final_url}），本次未能在线核验；链接地址本身为该地区地址")
+        return
+    if segments[0] != expected_cc:
         report.error(f"{game['name']} {cc} App Store 跳转到了 {segments[0]} 区：{final_url}")
     name = apple_page_name(body)
     if name and normalize_name(game["name"]) not in normalize_name(name):

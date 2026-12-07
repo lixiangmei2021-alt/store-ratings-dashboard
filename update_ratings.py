@@ -272,10 +272,11 @@ def google_url(android_id: str, cc: str) -> str:
 
 
 def apple_url(game: dict, cc: str, result: dict | None = None) -> str:
-    if result and result.get("url"):
-        return result["url"]
+    # Always build the country URL ourselves. The lookup response can carry a
+    # trackViewUrl for another storefront (or an affiliate redirect), which is
+    # what previously made links open the wrong region.
     store_cc = APPLE_CC.get(cc, cc.lower())
-    return f"https://apps.apple.com/{store_cc}/app/{game['ios_slug']}/id{game['ios_id']}?uo=4"
+    return f"https://apps.apple.com/{store_cc}/app/{game['ios_slug']}/id{game['ios_id']}"
 
 
 def scrape(logger: logging.Logger) -> dict:

@@ -3,8 +3,9 @@ name: Update store ratings
 on:
   schedule:
     - cron: "0 */4 * * *"
-    # 每天 10:00（Asia/Shanghai）额外跑一轮更新与自检
+    # 每天 10:00、17:00（Asia/Shanghai）额外跑一轮更新与自检
     - cron: "0 2 * * *"
+    - cron: "0 9 * * *"
   workflow_dispatch:
   push:
     branches: [main]
