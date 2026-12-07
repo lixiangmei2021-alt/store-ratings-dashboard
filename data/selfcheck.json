@@ -1,13 +1,11 @@
 {
-  "checked_at": "2026-12-07T10:58:33+08:00",
-  "data_updated_at": "2026-12-07T10:57:08+08:00",
-  "duration_seconds": 32.6,
+  "checked_at": "2026-12-07T13:14:33+08:00",
+  "data_updated_at": "2026-12-07T13:13:33+08:00",
+  "duration_seconds": 11.2,
   "ok": true,
   "links_checked": 68,
   "live_pages_checked": 66,
   "page_rows_checked": 34,
   "errors": [],
-  "warnings": [
-    "Vice Throne UK Google Play 评价条数已变化：表内 353，实际 355"
-  ]
+  "warnings": []
 }
