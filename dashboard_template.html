@@ -170,6 +170,12 @@ function ratingHtml(v,count,cls,stale,change){
   else{html='<span class="rating '+cls+'">'+Number(v).toFixed(1)+'</span><span class="count">'+(count?count+' 条':'')+'</span>';}
   return html+(stale?'<span class="stale">沿用上次</span>':'')+deltaBadge(change);
 }
+function renderErrors(){
+  const box=document.getElementById('errorbox');
+  const errors=DATA.errors||[];
+  box.style.display=errors.length?'block':'none';
+  box.textContent=errors.length?('抓取异常：'+errors.join('；')):'';
+}
 function renderMeta(){
   const m=DATA.metrics||{};const ok=(m.google_ok===m.google_total)&&(m.apple_ok===m.apple_total);
   document.getElementById('meta').innerHTML =
