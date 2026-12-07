@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-07T10:23:35+08:00",
+  "fetched_at": "2026-12-07T10:28:11+08:00",
   "games": {
     "frontier": {
       "name": "Frontier City",
@@ -410,8 +410,8 @@
           "google": {
             "ok": true,
             "rating": 3.9,
-            "rating_count": 355,
-            "rating_count_text": "355 reviews",
+            "rating_count": 353,
+            "rating_count_text": "353 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -436,8 +436,8 @@
           "google": {
             "ok": true,
             "rating": 4.1,
-            "rating_count": 355,
-            "rating_count_text": "355 reviews",
+            "rating_count": 353,
+            "rating_count_text": "353 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -514,8 +514,8 @@
           "google": {
             "ok": true,
             "rating": 3.5,
-            "rating_count": 354,
-            "rating_count_text": "354 reviews",
+            "rating_count": 353,
+            "rating_count_text": "353 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -540,8 +540,8 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 355,
-            "rating_count_text": "355 reviews",
+            "rating_count": 354,
+            "rating_count_text": "354 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -566,8 +566,8 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 355,
-            "rating_count_text": "355 Rezensionen",
+            "rating_count": 354,
+            "rating_count_text": "354 Rezensionen",
             "title": "Vice Throne",
             "error": null
           },
@@ -592,8 +592,8 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 355,
-            "rating_count_text": "355 avis",
+            "rating_count": 353,
+            "rating_count_text": "353 avis",
             "title": "Vice Throne",
             "error": null
           },
@@ -618,8 +618,8 @@
           "google": {
             "ok": true,
             "rating": 4.6,
-            "rating_count": 354,
-            "rating_count_text": "354 reseñas",
+            "rating_count": 353,
+            "rating_count_text": "353 reseñas",
             "title": "Vice Throne",
             "error": null
           },
@@ -644,8 +644,8 @@
           "google": {
             "ok": true,
             "rating": 3.8,
-            "rating_count": 355,
-            "rating_count_text": "355 reseñas",
+            "rating_count": 354,
+            "rating_count_text": "354 reseñas",
             "title": "Vice Throne",
             "error": null
           },
@@ -696,8 +696,8 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 354,
-            "rating_count_text": "354 件のレビュー",
+            "rating_count": 353,
+            "rating_count_text": "353 件のレビュー",
             "title": "Vice Throne",
             "error": null
           },
@@ -722,8 +722,8 @@
           "google": {
             "ok": true,
             "rating": 4.3,
-            "rating_count": 355,
-            "rating_count_text": "리뷰 355개",
+            "rating_count": 353,
+            "rating_count_text": "리뷰 353개",
             "title": "Vice Throne",
             "error": null
           },
@@ -800,8 +800,8 @@
           "google": {
             "ok": true,
             "rating": 4.9,
-            "rating_count": 354,
-            "rating_count_text": "354則評論",
+            "rating_count": 353,
+            "rating_count_text": "353則評論",
             "title": "Vice Throne",
             "error": null
           },
@@ -902,6 +902,6 @@
     "apple_total": 32
   },
   "errors": [],
-  "finished_at": "2026-12-07T10:24:27+08:00",
-  "duration_seconds": 52.0
+  "finished_at": "2026-12-07T10:29:05+08:00",
+  "duration_seconds": 54.3
 }
