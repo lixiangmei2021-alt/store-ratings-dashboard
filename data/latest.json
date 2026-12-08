@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-08T18:05:58+08:00",
+  "fetched_at": "2026-12-08T21:08:02+08:00",
   "games": {
     "frontier": {
       "name": "Frontier City",
@@ -380,9 +380,9 @@
         "apple_url": null,
         "google": {
           "ok": true,
-          "rating": 2.3,
-          "rating_count": 73,
-          "rating_count_text": "Отзывы: 73",
+          "rating": 2.4,
+          "rating_count": 74,
+          "rating_count_text": "Отзывы: 74",
           "title": "Frontier City",
           "error": null
         },
@@ -436,8 +436,8 @@
           "google": {
             "ok": true,
             "rating": 4.1,
-            "rating_count": 377,
-            "rating_count_text": "377 reviews",
+            "rating_count": 378,
+            "rating_count_text": "378 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -722,8 +722,8 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 377,
-            "rating_count_text": "리뷰 377개",
+            "rating_count": 378,
+            "rating_count_text": "리뷰 378개",
             "title": "Vice Throne",
             "error": null
           },
@@ -902,6 +902,6 @@
     "apple_total": 32
   },
   "errors": [],
-  "finished_at": "2026-12-08T18:06:47+08:00",
-  "duration_seconds": 49.1
+  "finished_at": "2026-12-08T21:08:43+08:00",
+  "duration_seconds": 41.0
 }
