@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-08T08:59:20+08:00",
+  "fetched_at": "2026-12-08T10:55:16+08:00",
   "games": {
     "frontier": {
       "name": "Frontier City",
@@ -721,7 +721,7 @@
           "apple_url": "https://apps.apple.com/kr/app/vice-throne/id6798176762",
           "google": {
             "ok": true,
-            "rating": 4.3,
+            "rating": 4.2,
             "rating_count": 373,
             "rating_count_text": "리뷰 373개",
             "title": "Vice Throne",
@@ -902,6 +902,6 @@
     "apple_total": 32
   },
   "errors": [],
-  "finished_at": "2026-12-08T09:00:04+08:00",
-  "duration_seconds": 43.8
+  "finished_at": "2026-12-08T10:55:58+08:00",
+  "duration_seconds": 42.5
 }
