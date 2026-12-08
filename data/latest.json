@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-08T16:57:45+08:00",
+  "fetched_at": "2026-12-08T18:05:58+08:00",
   "games": {
     "frontier": {
       "name": "Frontier City",
@@ -902,6 +902,6 @@
     "apple_total": 32
   },
   "errors": [],
-  "finished_at": "2026-12-08T16:58:25+08:00",
-  "duration_seconds": 39.8
+  "finished_at": "2026-12-08T18:06:47+08:00",
+  "duration_seconds": 49.1
 }
