@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-09T16:36:17+08:00",
+  "fetched_at": "2026-12-09T17:03:58+08:00",
   "games": {
     "frontier": {
       "name": "Frontier City",
@@ -1454,7 +1454,7 @@
           "google": {
             "ok": true,
             "rating": 4.3,
-            "rating_count": 551000000,
+            "rating_count": 551000,
             "rating_count_text": "551 mil avaliações",
             "title": "Age of Origins:Tower Defense",
             "error": null
@@ -1558,7 +1558,7 @@
           "google": {
             "ok": true,
             "rating": 4.1,
-            "rating_count": 551,
+            "rating_count": 551000,
             "rating_count_text": "Отзывы: 551 тыс.",
             "title": "Age of Origins",
             "error": null
@@ -2130,7 +2130,7 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 551000000,
+            "rating_count": 551000,
             "rating_count_text": "551 mil reseñas",
             "title": "Age of Origins:Tower Defense",
             "error": null
@@ -2598,7 +2598,7 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 551,
+            "rating_count": 551000,
             "rating_count_text": "551 rb ulasan",
             "title": "Age of Origins",
             "error": null
@@ -2962,7 +2962,7 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 551,
+            "rating_count": 551000,
             "rating_count_text": "리뷰 55.1만개",
             "title": "에이지 오브 제트: 타워 디펜스",
             "error": null
@@ -3508,7 +3508,7 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 551,
+            "rating_count": 551000,
             "rating_count_text": "55.1萬則評論",
             "title": "Age of Origins",
             "error": null
@@ -3690,7 +3690,7 @@
           "google": {
             "ok": true,
             "rating": 4.4,
-            "rating_count": 551000000,
+            "rating_count": 551000,
             "rating_count_text": "551 mil reseñas",
             "title": "Age of Origins:Tower Defense",
             "error": null
@@ -4938,7 +4938,7 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 551,
+            "rating_count": 551000,
             "rating_count_text": "55.1萬則評論",
             "title": "Age of Origins",
             "error": null
@@ -4990,7 +4990,7 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 551,
+            "rating_count": 551000,
             "rating_count_text": "Відгуки: 551 тис.",
             "title": "Age of Origins",
             "error": null
@@ -5381,7 +5381,7 @@
         "google": {
           "ok": true,
           "rating": 4.1,
-          "rating_count": 551,
+          "rating_count": 551000,
           "rating_count_text": "Отзывы: 551 тыс.",
           "title": "Age of Origins",
           "error": null
@@ -5960,7 +5960,7 @@
           "google": {
             "ok": true,
             "rating": 4.1,
-            "rating_count": 539000000,
+            "rating_count": 539000,
             "rating_count_text": "539 mil avaliações",
             "title": "War and Order",
             "error": null
@@ -6064,7 +6064,7 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 539,
+            "rating_count": 539000,
             "rating_count_text": "Отзывы: 539 тыс.",
             "title": "War and Order",
             "error": null
@@ -6636,7 +6636,7 @@
           "google": {
             "ok": true,
             "rating": 3.4,
-            "rating_count": 539000000,
+            "rating_count": 539000,
             "rating_count_text": "539 mil reseñas",
             "title": "War and Order",
             "error": null
@@ -7104,7 +7104,7 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 539,
+            "rating_count": 539000,
             "rating_count_text": "539 rb ulasan",
             "title": "War and Order",
             "error": null
@@ -7464,7 +7464,7 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 539,
+            "rating_count": 539000,
             "rating_count_text": "리뷰 53.9만개",
             "title": "전쟁의 성화 (War and Order)",
             "error": null
@@ -8010,7 +8010,7 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 539,
+            "rating_count": 539000,
             "rating_count_text": "53.9萬則評論",
             "title": "War and Order",
             "error": null
@@ -8192,7 +8192,7 @@
           "google": {
             "ok": true,
             "rating": 3.9,
-            "rating_count": 539000000,
+            "rating_count": 539000,
             "rating_count_text": "539 mil reseñas",
             "title": "War and Order",
             "error": null
@@ -9436,7 +9436,7 @@
           "google": {
             "ok": true,
             "rating": 4.1,
-            "rating_count": 539,
+            "rating_count": 539000,
             "rating_count_text": "53.9萬則評論",
             "title": "War and Order",
             "error": null
@@ -9488,7 +9488,7 @@
           "google": {
             "ok": true,
             "rating": 4.1,
-            "rating_count": 539,
+            "rating_count": 539000,
             "rating_count_text": "Відгуки: 539 тис.",
             "title": "War and Order",
             "error": null
@@ -9871,7 +9871,7 @@
         "google": {
           "ok": true,
           "rating": 3.9,
-          "rating_count": 539,
+          "rating_count": 539000,
           "rating_count_text": "Отзывы: 539 тыс.",
           "title": "War and Order",
           "error": null
@@ -9898,6 +9898,6 @@
     "apple_total": 374
   },
   "errors": [],
-  "finished_at": "2026-12-09T16:36:17+08:00",
-  "duration_seconds": 635.9
+  "finished_at": "2026-12-09T17:03:58+08:00",
+  "duration_seconds": 653.3
 }
