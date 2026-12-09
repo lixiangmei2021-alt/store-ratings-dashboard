@@ -23,7 +23,7 @@
   <section class="hero">
     <div class="eyebrow">Google Play · App Store</div>
     <h1>双端商店评分看板</h1>
-    <p>Frontier City 与 Vice Throne 的逐国家/地区公开评分，每 4 小时自动刷新。</p>
+    <p>Frontier City、Vice Throne、Age of Origins 与 War and Order 的逐国家/地区公开评分，每 4 小时自动刷新。</p>
     <div class="meta" id="meta"></div>
   </section>
   <div class="stale-banner" id="staleBanner" hidden>
@@ -39,10 +39,11 @@
   <div id="products"></div>
   <section class="panel">
     <div class="panel-head">
-      <div><h2>评分趋势</h2><p>选择产品和商店，在同一张图对比全部国家/地区的评分走势。</p></div>
+      <div><h2>评分趋势</h2><p>选择产品、商店和时间范围，在同一张图对比全部国家/地区的评分走势。</p></div>
       <div class="filters">
-        <select id="trendProduct" aria-label="选择产品"><option value="frontier">Frontier City</option><option value="vice">Vice Throne</option></select>
+        <select id="trendProduct" aria-label="选择产品"><option value="frontier">Frontier City</option><option value="vice">Vice Throne</option><option value="aoo">Age of Origins</option><option value="wao">War and Order</option></select>
         <select id="trendStore" aria-label="选择商店"><option value="google">Google Play</option><option value="apple">App Store</option></select>
+        <select id="trendRange" aria-label="选择趋势时间范围"><option value="7">最近 7 天</option><option value="30" selected>最近 30 天</option><option value="90">最近 90 天</option><option value="all">全部历史</option></select>
       </div>
     </div>
     <div class="trend-stats" id="trendStats"></div>
@@ -54,7 +55,7 @@
     <div class="panel-head">
       <div><h2>评分变化记录</h2><p>只显示发生变化的评分；没有变化的刷新仍会保留在下方时间线。</p></div>
       <div class="filters">
-        <select id="changeProduct" aria-label="筛选产品"><option value="all">全部产品</option><option value="frontier">Frontier City</option><option value="vice">Vice Throne</option></select>
+        <select id="changeProduct" aria-label="筛选产品"><option value="all">全部产品</option><option value="frontier">Frontier City</option><option value="vice">Vice Throne</option><option value="aoo">Age of Origins</option><option value="wao">War and Order</option></select>
         <select id="changeStore" aria-label="筛选商店"><option value="all">全部商店</option><option value="google">Google Play</option><option value="apple">App Store</option></select>
         <select id="changeDays" aria-label="筛选时间"><option value="7">最近 7 天</option><option value="30">最近 30 天</option><option value="0">全部历史</option></select>
       </div>
@@ -283,7 +284,18 @@ function renderTrend(){
   const key=document.getElementById('trendProduct').value;
   const store=document.getElementById('trendStore').value;
   const product=(DATA.products||[]).find(p=>p.key===key)||{name:key,rows:[]};
-  const snapshots=HISTORY.filter(h=>h.ratings&&h.ratings[key]).slice().sort((a,b)=>new Date(a.at)-new Date(b.at));
+  const snapshots=HISTORY.filter(h=>{
+    const ratings=(h.ratings||{})[key];
+    return ratings&&Object.keys(ratings).length>0;
+  }).slice().sort((a,b)=>new Date(a.at)-new Date(b.at));
+  const range=document.getElementById('trendRange').value;
+  if(range!=='all'&&snapshots.length){
+    const endTime=new Date(snapshots[snapshots.length-1].at).getTime();
+    const startTime=endTime-Number(range)*86400000;
+    for(let i=snapshots.length-1;i>=0;i--){
+      if(new Date(snapshots[i].at).getTime()<startTime)snapshots.splice(i,1);
+    }
+  }
   const series=(product.rows||[]).map((row,index)=>{
     const points=[];
     snapshots.forEach((h,i)=>{
@@ -346,7 +358,7 @@ function renderChangeLog(){
   const body=document.getElementById('changeBody');const empty=document.getElementById('changeEmpty');
   body.innerHTML=events.map(e=>{
     const diff=(e.old!==null&&e.new!==null)?Number(e.new)-Number(e.old):0;const cls=diff>0.05?'up':(diff<-0.05?'down':'');
-    const productName=e.product_name||(e.product==='frontier'?'Frontier City':'Vice Throne');
+    const productName=e.product_name||({frontier:'Frontier City',vice:'Vice Throne',aoo:'Age of Origins',wao:'War and Order'}[e.product]||e.product||'未知产品');
     return '<tr><td>'+fmtTime(e.at)+'</td><td>'+esc(productName)+'</td><td><span class="country">'+esc(e.country)+'</span><span class="cn" style="display:inline;margin-left:5px">'+esc(e.country_name||'')+'</span></td><td><span class="storetag '+(e.store==='apple'?'apple':'')+'">'+(e.store==='apple'?'App Store':'Google Play')+'</span></td><td><span class="old">'+fmtVal(e.old)+'</span><span class="arrow">→</span><span class="newval '+cls+'">'+fmtVal(e.new)+'</span>'+(e.count?'<span class="count">'+e.count+' 条</span>':'')+'</td></tr>';
   }).join('');
   empty.style.display=events.length?'none':'block';
@@ -366,6 +378,7 @@ async function loadFullHistory(){
 }
 document.getElementById('trendProduct').addEventListener('change',()=>{selectedTrendCountry=null;trendHoverCountry=null;renderTrend();});
 document.getElementById('trendStore').addEventListener('change',()=>{selectedTrendCountry=null;trendHoverCountry=null;renderTrend();});
+document.getElementById('trendRange').addEventListener('change',()=>{selectedTrendCountry=null;trendHoverCountry=null;renderTrend();});
 document.getElementById('changeProduct').addEventListener('change',renderChangeLog);
 document.getElementById('changeStore').addEventListener('change',renderChangeLog);
 document.getElementById('changeDays').addEventListener('change',renderChangeLog);
