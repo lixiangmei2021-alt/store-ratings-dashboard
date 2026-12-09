@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-09T15:53:24+08:00",
+  "fetched_at": "2026-12-09T16:36:17+08:00",
   "games": {
     "frontier": {
       "name": "Frontier City",
@@ -879,8 +879,8 @@
         "google": {
           "ok": true,
           "rating": 3.9,
-          "rating_count": 44,
-          "rating_count_text": "Отзывы: 44",
+          "rating_count": 45,
+          "rating_count_text": "Отзывы: 45",
           "title": "Vice Throne",
           "error": null
         },
@@ -9898,6 +9898,6 @@
     "apple_total": 374
   },
   "errors": [],
-  "finished_at": "2026-12-09T15:53:24+08:00",
-  "duration_seconds": 640.5
+  "finished_at": "2026-12-09T16:36:17+08:00",
+  "duration_seconds": 635.9
 }
