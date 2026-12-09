@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-09T14:22:35+08:00",
+  "fetched_at": "2026-12-09T14:58:20+08:00",
   "games": {
     "frontier": {
       "name": "Frontier City",
@@ -102,7 +102,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 6751943304,
@@ -128,7 +128,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 6751943304,
@@ -180,7 +180,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 6751943304,
@@ -206,7 +206,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 6751943304,
@@ -258,7 +258,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 6751943304,
@@ -284,7 +284,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 6751943304,
@@ -310,7 +310,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 6751943304,
@@ -336,7 +336,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 6751943304,
@@ -362,7 +362,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 6751943304,
@@ -782,7 +782,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 6798176762,
@@ -808,7 +808,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 6798176762,
@@ -834,7 +834,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 6798176762,
@@ -860,7 +860,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 6798176762,
@@ -3568,7 +3568,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 1376515087,
@@ -3958,7 +3958,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 1376515087,
@@ -4634,7 +4634,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 1376515087,
@@ -5474,7 +5474,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 1071744151,
@@ -6956,7 +6956,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 1071744151,
@@ -7446,7 +7446,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 1071744151,
@@ -8070,7 +8070,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 1071744151,
@@ -8456,7 +8456,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 1071744151,
@@ -8898,7 +8898,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 1071744151,
@@ -9132,7 +9132,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 1071744151,
@@ -9366,7 +9366,7 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 0.0,
+            "rating": null,
             "rating_count": 0,
             "rating_source": "itunes_lookup",
             "track_id": 1071744151,
@@ -9898,6 +9898,6 @@
     "apple_total": 374
   },
   "errors": [],
-  "finished_at": "2026-12-09T14:22:35+08:00",
-  "duration_seconds": 747.4
+  "finished_at": "2026-12-09T14:58:20+08:00",
+  "duration_seconds": 745.6
 }
