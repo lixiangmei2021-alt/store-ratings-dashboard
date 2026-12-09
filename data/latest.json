@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-09T18:57:07+08:00",
+  "fetched_at": "2026-12-09T21:35:16+08:00",
   "games": {
     "frontier": {
       "name": "Frontier City",
@@ -410,8 +410,8 @@
           "google": {
             "ok": true,
             "rating": 4.1,
-            "rating_count": 383,
-            "rating_count_text": "383 reviews",
+            "rating_count": 385,
+            "rating_count_text": "385 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -419,7 +419,7 @@
             "ok": true,
             "available": true,
             "rating": 4.0,
-            "rating_count": 40,
+            "rating_count": 41,
             "rating_source": "app_store_page",
             "track_id": 6798176762,
             "track_name": "Vice Throne",
@@ -436,8 +436,8 @@
           "google": {
             "ok": true,
             "rating": 4.1,
-            "rating_count": 383,
-            "rating_count_text": "383 reviews",
+            "rating_count": 384,
+            "rating_count_text": "384 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -488,8 +488,8 @@
           "google": {
             "ok": true,
             "rating": 4.8,
-            "rating_count": 383,
-            "rating_count_text": "383 reviews",
+            "rating_count": 385,
+            "rating_count_text": "385 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -514,8 +514,8 @@
           "google": {
             "ok": true,
             "rating": 3.5,
-            "rating_count": 383,
-            "rating_count_text": "383 reviews",
+            "rating_count": 385,
+            "rating_count_text": "385 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -540,8 +540,8 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 383,
-            "rating_count_text": "383 reviews",
+            "rating_count": 385,
+            "rating_count_text": "385 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -566,8 +566,8 @@
           "google": {
             "ok": true,
             "rating": 4.1,
-            "rating_count": 383,
-            "rating_count_text": "383 Rezensionen",
+            "rating_count": 385,
+            "rating_count_text": "385 Rezensionen",
             "title": "Vice Throne",
             "error": null
           },
@@ -592,8 +592,8 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 383,
-            "rating_count_text": "383 avis",
+            "rating_count": 384,
+            "rating_count_text": "384 avis",
             "title": "Vice Throne",
             "error": null
           },
@@ -618,8 +618,8 @@
           "google": {
             "ok": true,
             "rating": 4.6,
-            "rating_count": 383,
-            "rating_count_text": "383 reseñas",
+            "rating_count": 385,
+            "rating_count_text": "385 reseñas",
             "title": "Vice Throne",
             "error": null
           },
@@ -644,8 +644,8 @@
           "google": {
             "ok": true,
             "rating": 3.9,
-            "rating_count": 383,
-            "rating_count_text": "383 reseñas",
+            "rating_count": 385,
+            "rating_count_text": "385 reseñas",
             "title": "Vice Throne",
             "error": null
           },
@@ -670,8 +670,8 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 383,
-            "rating_count_text": "383 avaliações",
+            "rating_count": 385,
+            "rating_count_text": "385 avaliações",
             "title": "Vice Throne",
             "error": null
           },
@@ -696,8 +696,8 @@
           "google": {
             "ok": true,
             "rating": 3.7,
-            "rating_count": 383,
-            "rating_count_text": "383 件のレビュー",
+            "rating_count": 385,
+            "rating_count_text": "385 件のレビュー",
             "title": "Vice Throne",
             "error": null
           },
@@ -722,8 +722,8 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 383,
-            "rating_count_text": "리뷰 383개",
+            "rating_count": 385,
+            "rating_count_text": "리뷰 385개",
             "title": "Vice Throne",
             "error": null
           },
@@ -800,8 +800,8 @@
           "google": {
             "ok": true,
             "rating": 4.8,
-            "rating_count": 383,
-            "rating_count_text": "383則評論",
+            "rating_count": 385,
+            "rating_count_text": "385則評論",
             "title": "Vice Throne",
             "error": null
           },
@@ -826,8 +826,8 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 383,
-            "rating_count_text": "Відгуки: 383",
+            "rating_count": 385,
+            "rating_count_text": "Відгуки: 385",
             "title": "Vice Throne",
             "error": null
           },
@@ -879,8 +879,8 @@
         "google": {
           "ok": true,
           "rating": 3.9,
-          "rating_count": 45,
-          "rating_count_text": "Отзывы: 45",
+          "rating_count": 46,
+          "rating_count_text": "Отзывы: 46",
           "title": "Vice Throne",
           "error": null
         },
@@ -1619,7 +1619,7 @@
             "ok": true,
             "available": true,
             "rating": 4.0,
-            "rating_count": 4674,
+            "rating_count": 4673,
             "rating_source": "app_store_page",
             "track_id": 1376515087,
             "track_name": "Age of Origins:Tower Defense",
@@ -2243,7 +2243,7 @@
             "ok": true,
             "available": true,
             "rating": 4.2,
-            "rating_count": 5177,
+            "rating_count": 5179,
             "rating_source": "app_store_page",
             "track_id": 1376515087,
             "track_name": "Age of Origins:Tower Defense",
@@ -4375,7 +4375,7 @@
             "ok": true,
             "available": true,
             "rating": 3.9,
-            "rating_count": 3519,
+            "rating_count": 3518,
             "rating_source": "app_store_page",
             "track_id": 1376515087,
             "track_name": "Age of Origins:Tower Defense",
@@ -4765,7 +4765,7 @@
             "ok": true,
             "available": true,
             "rating": 4.4,
-            "rating_count": 4062,
+            "rating_count": 4061,
             "rating_source": "app_store_page",
             "track_id": 1376515087,
             "track_name": "Age of Origins:Tower Defense",
@@ -4895,7 +4895,7 @@
             "ok": true,
             "available": true,
             "rating": 4.4,
-            "rating_count": 7235,
+            "rating_count": 7236,
             "rating_source": "app_store_page",
             "track_id": 1376515087,
             "track_name": "Age of Origins:Tower Defense",
@@ -4999,7 +4999,7 @@
             "ok": true,
             "available": true,
             "rating": 4.4,
-            "rating_count": 2736,
+            "rating_count": 2735,
             "rating_source": "app_store_page",
             "track_id": 1376515087,
             "track_name": "Age of Origins:Tower Defense",
@@ -5077,7 +5077,7 @@
             "ok": true,
             "available": true,
             "rating": 4.2,
-            "rating_count": 62222,
+            "rating_count": 62223,
             "rating_source": "app_store_page",
             "track_id": 1376515087,
             "track_name": "Age of Origins:Tower Defense",
@@ -5390,7 +5390,7 @@
           "ok": true,
           "available": true,
           "rating": 3.9,
-          "rating_count": 13108,
+          "rating_count": 13109,
           "rating_source": "app_store_page",
           "track_id": 1376515087,
           "track_name": "Age of Origins:Tower Defense",
@@ -5631,7 +5631,7 @@
             "ok": true,
             "available": true,
             "rating": 4.2,
-            "rating_count": 569,
+            "rating_count": 568,
             "rating_source": "app_store_page",
             "track_id": 1071744151,
             "track_name": "War and Order",
@@ -6073,7 +6073,7 @@
             "ok": true,
             "available": true,
             "rating": 4.6,
-            "rating_count": 307,
+            "rating_count": 308,
             "rating_source": "app_store_page",
             "track_id": 1071744151,
             "track_name": "War and Order",
@@ -6437,7 +6437,7 @@
             "ok": true,
             "available": true,
             "rating": 4.4,
-            "rating_count": 6770,
+            "rating_count": 6768,
             "rating_source": "app_store_page",
             "track_id": 1071744151,
             "track_name": "War and Order",
@@ -6566,8 +6566,8 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 4.2,
-            "rating_count": 101,
+            "rating": 4.3,
+            "rating_count": 102,
             "rating_source": "app_store_page",
             "track_id": 1071744151,
             "track_name": "War and Order",
@@ -7265,7 +7265,7 @@
             "ok": true,
             "available": true,
             "rating": 4.5,
-            "rating_count": 2267,
+            "rating_count": 2266,
             "rating_source": "app_store_page",
             "track_id": 1071744151,
             "track_name": "War and Order",
@@ -7473,7 +7473,7 @@
             "ok": true,
             "available": true,
             "rating": 4.5,
-            "rating_count": 4314,
+            "rating_count": 4313,
             "rating_source": "app_store_page",
             "track_id": 1071744151,
             "track_name": "War and Order",
@@ -7498,8 +7498,8 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 4.3,
-            "rating_count": 126,
+            "rating": 4.4,
+            "rating_count": 125,
             "rating_source": "app_store_page",
             "track_id": 1071744151,
             "track_name": "War and Order",
@@ -8201,7 +8201,7 @@
             "ok": true,
             "available": true,
             "rating": 4.6,
-            "rating_count": 726,
+            "rating_count": 725,
             "rating_source": "app_store_page",
             "track_id": 1071744151,
             "track_name": "War and Order",
@@ -8379,7 +8379,7 @@
             "ok": true,
             "available": true,
             "rating": 4.4,
-            "rating_count": 1861,
+            "rating_count": 1860,
             "rating_source": "app_store_page",
             "track_id": 1071744151,
             "track_name": "War and Order",
@@ -9393,7 +9393,7 @@
             "ok": true,
             "available": true,
             "rating": 4.5,
-            "rating_count": 4709,
+            "rating_count": 4708,
             "rating_source": "app_store_page",
             "track_id": 1071744151,
             "track_name": "War and Order",
@@ -9545,7 +9545,7 @@
             "ok": true,
             "available": true,
             "rating": 4.5,
-            "rating_count": 9405,
+            "rating_count": 9402,
             "rating_source": "app_store_page",
             "track_id": 1071744151,
             "track_name": "War and Order",
@@ -9571,7 +9571,7 @@
             "ok": true,
             "available": true,
             "rating": 4.5,
-            "rating_count": 49079,
+            "rating_count": 49074,
             "rating_source": "app_store_page",
             "track_id": 1071744151,
             "track_name": "War and Order",
@@ -9880,7 +9880,7 @@
           "ok": true,
           "available": true,
           "rating": 4.2,
-          "rating_count": 9278,
+          "rating_count": 9276,
           "rating_source": "app_store_page",
           "track_id": 1071744151,
           "track_name": "War and Order",
@@ -9898,6 +9898,6 @@
     "apple_total": 374
   },
   "errors": [],
-  "finished_at": "2026-12-09T18:57:07+08:00",
-  "duration_seconds": 693.3
+  "finished_at": "2026-12-09T21:35:16+08:00",
+  "duration_seconds": 695.3
 }

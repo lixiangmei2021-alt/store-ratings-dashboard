@@ -1,24 +1,16 @@
 {
-  "checked_at": "2026-12-09T19:01:38+08:00",
-  "data_updated_at": "2026-12-09T18:57:07+08:00",
-  "duration_seconds": 270.6,
+  "checked_at": "2026-12-09T21:39:06+08:00",
+  "data_updated_at": "2026-12-09T21:35:16+08:00",
+  "duration_seconds": 229.2,
   "ok": true,
   "links_checked": 760,
   "live_pages_checked": 754,
   "page_rows_checked": 380,
   "errors": [],
   "warnings": [
-    "War and Order HR App Store 页面未解析到评分，改用接口核对",
-    "War and Order IE App Store 页面未解析到评分，改用接口核对",
-    "War and Order IL App Store 页面未解析到评分，改用接口核对",
-    "War and Order IQ App Store 页面未解析到评分，改用接口核对",
-    "War and Order IS App Store 页面未解析到评分，改用接口核对",
-    "War and Order IT App Store 页面未解析到评分，改用接口核对",
-    "War and Order JM App Store 页面未解析到评分，改用接口核对",
-    "War and Order JO App Store 页面未解析到评分，改用接口核对",
-    "War and Order JP App Store 页面未解析到评分，改用接口核对",
-    "War and Order KE App Store 页面未解析到评分，改用接口核对",
-    "War and Order KG App Store 页面未解析到评分，改用接口核对",
-    "War and Order KW App Store 页面未解析到评分，改用接口核对"
+    "Vice Throne CA Google Play 评价条数已变化：表内 384，实际 385",
+    "Vice Throne UK Google Play 评价条数已变化：表内 385，实际 384",
+    "Vice Throne FR Google Play 评价条数已变化：表内 384，实际 385",
+    "Vice Throne KR Google Play 评价条数已变化：表内 385，实际 384"
   ]
 }
