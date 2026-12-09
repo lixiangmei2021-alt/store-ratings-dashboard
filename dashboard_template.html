@@ -254,7 +254,7 @@ function renderTrend(){
   const series=(product.rows||[]).map((row,index)=>{
     const points=[];
     snapshots.forEach((h,i)=>{
-      const values=h.ratings[key][row.country];
+      const values=((h.ratings||{})[key]||{})[row.country];
       const v=scoreValue(values,store);
       if(v!==null&&v!==undefined)points.push({i,at:h.at,v:Number(v),count:scoreCount(values,store)});
     });

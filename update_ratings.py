@@ -634,7 +634,21 @@ def build_changes(previous: dict, current: dict, key: str, items: list[dict] | N
         ru_text = f"Google Play {old_ru_g:.1f}→{new_ru_g:.1f}（{ru_count or 0} 条）"
     else:
         ru_text = f"Google Play {show_rating(new_ru_g)}（{ru_count or 0} 条）与上次一致"
-    ru_text += "；App Store 在 RU 区不可用。"
+    if market_available(game, "apple", "RU"):
+        old_ru_a = get_rating(previous_item(previous, key, "RU"), "apple")
+        new_ru_a = get_rating(new_ru, "apple")
+        ru_a_count = get_count(new_ru, "apple")
+        if old_ru_a is None and new_ru_a is not None:
+            ru_a_text = f"新增 {new_ru_a:.1f}（{ru_a_count or 0} 条）"
+        elif old_ru_a is not None and new_ru_a is None:
+            ru_a_text = "转为暂无评分"
+        elif old_ru_a is not None and new_ru_a is not None and abs(old_ru_a - new_ru_a) >= 0.05:
+            ru_a_text = f"{old_ru_a:.1f}→{new_ru_a:.1f}（{ru_a_count or 0} 条）"
+        else:
+            ru_a_text = f"{show_rating(new_ru_a)}（{ru_a_count or 0} 条）与上次一致"
+        ru_text += f"；App Store {ru_a_text}。"
+    else:
+        ru_text += "；App Store 在 RU 区不可用。"
 
     metrics = current["metrics"]
     status_text = f"Google Play {metrics['google_ok']}/{metrics['google_total']}、App Store {metrics['apple_ok']}/{metrics['apple_total']} 成功"
@@ -706,11 +720,15 @@ def style_workbook(wb: Workbook, changes: dict[str, list[str]], current: dict) -
             else:
                 cell = ws.cell(ridx, 3, a_value)
                 cell.number_format = "0.0"
-            dcell = ws.cell(ridx, 4, f"Google Play ({cc})")
-            dcell.hyperlink = item["google_url"]
-            dcell.font = link_font
-            if cc == "RU":
-                ecell = ws.cell(ridx, 5, "App Store（RU）不可用")
+            if market_available(game, "google", cc):
+                dcell = ws.cell(ridx, 4, f"Google Play ({cc})")
+                dcell.hyperlink = item.get("google_url")
+                dcell.font = link_font
+            else:
+                dcell = ws.cell(ridx, 4, "Google Play 不可用")
+                dcell.font = muted_font
+            if not market_available(game, "apple", cc):
+                ecell = ws.cell(ridx, 5, f"App Store（{cc}）不可用")
                 ecell.font = muted_font
             else:
                 ecell = ws.cell(ridx, 5, f"App Store ({cc})")
@@ -823,8 +841,9 @@ def _snapshot_ratings(current: dict) -> dict:
 
 def compact_snapshot(current: dict, change_items: dict[str, list[dict]]) -> dict:
     flat_items = []
-    for key in ("frontier", "vice"):
-        product_name = next(game["name"] for game in GAMES if game["key"] == key)
+    for game in GAMES:
+        key = game["key"]
+        product_name = game["name"]
         for item in change_items.get(key, []):
             flat_items.append({**item, "product": key, "product_name": product_name})
     return {
