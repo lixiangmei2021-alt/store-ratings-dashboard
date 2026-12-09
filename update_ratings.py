@@ -26,7 +26,7 @@ STATUS_JSON = DATA_DIR / "status.json"
 DASHBOARD = ROOT / os.environ.get("DASHBOARD_NAME", "评分看板.html")
 LATEST_XLSX = ROOT / "商店评分汇总_latest.xlsx"
 VERSION_JSON = ROOT / "version.json"
-PAGE_VERSION = "2026-12-07.2"
+PAGE_VERSION = "2026-12-09.1"
 TZ = ZoneInfo("Asia/Shanghai")
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -54,6 +54,25 @@ GAMES = [
         "ru_android": "com.camelgames.mnnew.ru",
         "countries": ["US", "CA", "AU", "SG", "MY", "UK", "DE", "FR", "ES", "MX", "BR", "JP", "KR", "TW", "HK", "MO", "UA", "BY"],
     },
+    {
+        "key": "aoo",
+        "name": "Age of Origins",
+        "android": "com.camelgames.aoz",
+        "ios_bundle": "com.camelgames.aoz",
+        "ios_id": "1376515087",
+        "ios_slug": "age-of-origins",
+        "ru_android": "com.camelgames.aoz",
+        "google_title_aliases": ["에이지 오브 제트"],
+    },
+    {
+        "key": "wao",
+        "name": "War and Order",
+        "android": "com.camelgames.superking",
+        "ios_bundle": "com.camelgames.superking",
+        "ios_id": "1071744151",
+        "ios_slug": "war-and-order",
+        "ru_android": "com.camelgames.superking",
+    },
 ]
 
 COUNTRY_NAMES = {
@@ -63,6 +82,15 @@ COUNTRY_NAMES = {
     "TW": "中国台湾", "HK": "中国香港", "MO": "中国澳门", "UA": "乌克兰",
     "BY": "白俄罗斯", "RU": "俄罗斯",
 }
+
+MARKET_CONFIG = json.loads((DATA_DIR / "markets.json").read_text(encoding="utf-8"))
+for country_code, country_name in MARKET_CONFIG.get("country_names", {}).items():
+    COUNTRY_NAMES.setdefault(country_code, country_name)
+for game in GAMES:
+    market_settings = MARKET_CONFIG.get("games", {}).get(game["key"])
+    if market_settings:
+        game.update(market_settings)
+
 GL = {"UK": "GB"}
 HL = {
     "US": "en", "UK": "en_GB", "CA": "en", "AU": "en", "SG": "en", "MY": "en",
@@ -279,6 +307,67 @@ def apple_url(game: dict, cc: str, result: dict | None = None) -> str:
     return f"https://apps.apple.com/{store_cc}/app/{game['ios_slug']}/id{game['ios_id']}"
 
 
+def market_available(game: dict, store: str, cc: str) -> bool:
+    if cc == "RU":
+        return store == "google" or bool(game.get("apple_ru"))
+    markets = game.get(f"{store}_countries", game["countries"])
+    return cc in markets
+
+
+def unavailable_apple(reason: str) -> dict:
+    return {
+        "ok": True,
+        "available": False,
+        "rating": None,
+        "rating_count": None,
+        "error": None,
+        "unavailable_reason": reason,
+    }
+
+
+def scrape_apple_rating(game: dict, cc: str, result: dict, logger: logging.Logger) -> dict:
+    apple_cc = APPLE_CC.get(cc, cc.lower())
+    iurl = (
+        f"https://itunes.apple.com/lookup?bundleId={urllib.parse.quote(game['ios_bundle'])}"
+        f"&country={urllib.parse.quote(apple_cc)}&entity=software"
+    )
+    result["metrics"]["apple_total"] += 1
+    ibody, imeta = fetch(iurl, timeout=25)
+    if ibody is None:
+        a_rec = {"ok": False, "available": False, "rating": None, "rating_count": None, "error": imeta["error"]}
+        result["errors"].append(f"{game['name']} {cc} App Store: {imeta['error']}")
+    else:
+        a_rec = parse_apple(ibody)
+        if a_rec.get("ok"):
+            result["metrics"]["apple_ok"] += 1
+            if a_rec.get("available"):
+                page_body, _ = fetch(apple_url(game, cc, a_rec), timeout=25)
+                if page_body is not None:
+                    page_rec = parse_apple_page(page_body)
+                    if page_rec.get("rating") is not None and int(page_rec.get("rating_count") or 0) > 0:
+                        lookup_rating = a_rec.get("rating")
+                        lookup_count = int(a_rec.get("rating_count") or 0)
+                        if lookup_rating is not None and (
+                            abs(float(lookup_rating) - float(page_rec["rating"])) >= 0.05
+                            or lookup_count != int(page_rec["rating_count"])
+                        ):
+                            logger.warning(
+                                "%s %s App Store Lookup 与页面不一致：接口 %s / %s，页面 %s / %s，采用页面",
+                                game["name"], cc, lookup_rating, lookup_count,
+                                page_rec["rating"], page_rec["rating_count"],
+                            )
+                        a_rec.update({
+                            "rating": page_rec["rating"],
+                            "rating_count": page_rec["rating_count"],
+                            "rating_source": "app_store_page",
+                        })
+                        a_rec.pop("stale", None)
+        else:
+            result["errors"].append(f"{game['name']} {cc} App Store: {a_rec.get('error')}")
+    logger.info("%s %s App Store: %s / %s", game["name"], cc, a_rec.get("rating"), a_rec.get("rating_count"))
+    return a_rec
+
+
 def scrape(logger: logging.Logger) -> dict:
     started = now_local()
     result = {
@@ -299,63 +388,35 @@ def scrape(logger: logging.Logger) -> dict:
         }
         logger.info("开始抓取 %s", game["name"])
         for cc in game["countries"]:
-            gurl = google_url(game["android"], cc)
-            result["metrics"]["google_total"] += 1
-            body, meta = fetch(gurl)
-            if body is None:
-                g_rec = {"ok": False, "rating": None, "rating_count": None, "rating_count_text": None, "error": meta["error"]}
-                result["errors"].append(f"{game['name']} {cc} Google Play: {meta['error']}")
-            else:
-                g_rec = parse_gplay(body)
-                if g_rec.get("ok"):
-                    result["metrics"]["google_ok"] += 1
+            if market_available(game, "google", cc):
+                gurl = google_url(game["android"], cc)
+                result["metrics"]["google_total"] += 1
+                body, meta = fetch(gurl)
+                if body is None:
+                    g_rec = {"ok": False, "rating": None, "rating_count": None, "rating_count_text": None, "error": meta["error"]}
+                    result["errors"].append(f"{game['name']} {cc} Google Play: {meta['error']}")
                 else:
-                    result["errors"].append(f"{game['name']} {cc} Google Play: {g_rec.get('error')}")
+                    g_rec = parse_gplay(body)
+                    if g_rec.get("ok"):
+                        result["metrics"]["google_ok"] += 1
+                    else:
+                        result["errors"].append(f"{game['name']} {cc} Google Play: {g_rec.get('error')}")
+                time.sleep(0.55)
+            else:
+                gurl = None
+                g_rec = {"ok": True, "available": False, "rating": None, "rating_count": None, "rating_count_text": None, "error": None}
             logger.info("%s %s Google Play: %s / %s", game["name"], cc, g_rec.get("rating"), g_rec.get("rating_count"))
-            time.sleep(0.55)
-
-            apple_cc = APPLE_CC.get(cc, cc.lower())
-            iurl = f"https://itunes.apple.com/lookup?bundleId={urllib.parse.quote(game['ios_bundle'])}&country={urllib.parse.quote(apple_cc)}&entity=software"
-            result["metrics"]["apple_total"] += 1
-            ibody, imeta = fetch(iurl, timeout=25)
-            if ibody is None:
-                a_rec = {"ok": False, "available": False, "rating": None, "rating_count": None, "error": imeta["error"]}
-                result["errors"].append(f"{game['name']} {cc} App Store: {imeta['error']}")
+            if market_available(game, "apple", cc):
+                a_rec = scrape_apple_rating(game, cc, result, logger)
+                a_url = apple_url(game, cc, a_rec)
             else:
-                a_rec = parse_apple(ibody)
-                if a_rec.get("ok"):
-                    result["metrics"]["apple_ok"] += 1
-                    if a_rec.get("available"):
-                        page_url = apple_url(game, cc, a_rec)
-                        page_body, _ = fetch(page_url, timeout=25)
-                        if page_body is not None:
-                            page_rec = parse_apple_page(page_body)
-                            if page_rec.get("rating") is not None and int(page_rec.get("rating_count") or 0) > 0:
-                                lookup_rating = a_rec.get("rating")
-                                lookup_count = int(a_rec.get("rating_count") or 0)
-                                if lookup_rating is not None and (
-                                    abs(float(lookup_rating) - float(page_rec["rating"])) >= 0.05
-                                    or lookup_count != int(page_rec["rating_count"])
-                                ):
-                                    logger.warning(
-                                        "%s %s App Store Lookup 与页面不一致：接口 %s / %s，页面 %s / %s，采用页面",
-                                        game["name"], cc, lookup_rating, lookup_count,
-                                        page_rec["rating"], page_rec["rating_count"],
-                                    )
-                                a_rec.update({
-                                    "rating": page_rec["rating"],
-                                    "rating_count": page_rec["rating_count"],
-                                    "rating_source": "app_store_page",
-                                })
-                                a_rec.pop("stale", None)
-                else:
-                    result["errors"].append(f"{game['name']} {cc} App Store: {a_rec.get('error')}")
-            logger.info("%s %s App Store: %s / %s", game["name"], cc, a_rec.get("rating"), a_rec.get("rating_count"))
+                a_rec = unavailable_apple("App Store 未在此地区上架")
+                a_url = None
             gdata["countries"][cc] = {
                 "country": cc,
                 "country_name": COUNTRY_NAMES.get(cc, cc),
                 "google_url": gurl,
-                "apple_url": apple_url(game, cc, a_rec),
+                "apple_url": a_url,
                 "google": g_rec,
                 "apple": a_rec,
             }
@@ -375,17 +436,24 @@ def scrape(logger: logging.Logger) -> dict:
             else:
                 result["errors"].append(f"{game['name']} RU Google Play: {ru_g.get('error')}")
         logger.info("%s RU Google Play: %s / %s", game["name"], ru_g.get("rating"), ru_g.get("rating_count"))
+        if market_available(game, "apple", "RU"):
+            ru_a = scrape_apple_rating(game, "RU", result, logger)
+            ru_apple_url = apple_url(game, "RU", ru_a)
+        else:
+            ru_a = unavailable_apple("App Store 在 RU 区不可用")
+            ru_apple_url = None
         gdata["ru"] = {
             "country": "RU",
             "country_name": COUNTRY_NAMES["RU"],
             "google_url": ru_gurl,
-            "apple_url": None,
+            "apple_url": ru_apple_url,
             "google": ru_g,
-            "apple": {"ok": True, "available": False, "rating": None, "rating_count": None, "error": None, "unavailable_reason": "App Store 在 RU 区不可用"},
+            "apple": ru_a,
         }
         result["games"][game["key"]] = gdata
         time.sleep(0.3)
     result["finished_at"] = now_local().isoformat(timespec="seconds")
+    result["fetched_at"] = result["finished_at"]
     result["duration_seconds"] = round((now_local() - started).total_seconds(), 1)
     return result
 
@@ -845,11 +913,12 @@ def html_data(current: dict, changes: dict[str, list[str]], history: list[dict],
                 "google_count": get_count(item, "google"),
                 "ios_rating": get_rating(item, "apple"),
                 "ios_count": get_count(item, "apple"),
+                "google_unavailable": not market_available(game, "google", cc),
+                "ios_unavailable": not market_available(game, "apple", cc),
                 "google_url": item.get("google_url"),
                 "apple_url": item.get("apple_url"),
                 "google_stale": bool((item.get("google") or {}).get("stale")),
                 "ios_stale": bool((item.get("apple") or {}).get("stale")),
-                "ios_unavailable": cc == "RU",
                 "google_change": change_lookup.get((cc, "google")),
                 "ios_change": change_lookup.get((cc, "apple")),
             })

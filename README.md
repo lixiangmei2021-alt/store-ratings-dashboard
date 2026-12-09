@@ -3,7 +3,7 @@
 公开网址：https://lixiangmei2021-alt.github.io/store-ratings-dashboard/
 
 
-Frontier City 与 Vice Throne 的逐国家/地区 Google Play、App Store 评分看板。
+Frontier City、Vice Throne、Age of Origins（AOO）与 War and Order（WAO）的逐国家/地区 Google Play、App Store 评分看板。AOO 与 WAO 的地区清单保存在 `data/markets.json`。
 
 - 公开网址由 GitHub Pages 提供。
 - GitHub Actions 每 4 小时自动抓取一次，并刷新页面与 Excel；每天 10:00（北京时间）额外执行一轮更新与全量自检。

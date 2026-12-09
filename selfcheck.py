@@ -77,8 +77,12 @@ def android_id(game: dict, cc: str) -> str:
     return game["ru_android"] if cc == "RU" else game["android"]
 
 
-def check_google_link(game: dict, cc: str, item: dict, report: Report) -> str:
+def check_google_link(game: dict, cc: str, item: dict, report: Report) -> str | None:
     url = item.get("google_url") or ""
+    if not U.market_available(game, "google", cc):
+        if url:
+            report.error(f"{game['name']} {cc} Google Play 不应有商店链接：{url}")
+        return None
     expected = U.google_url(android_id(game, cc), cc)
     report.checked_links += 1
     if url != expected:
@@ -90,9 +94,11 @@ def check_google_link(game: dict, cc: str, item: dict, report: Report) -> str:
 def check_apple_link(game: dict, cc: str, item: dict, report: Report) -> str | None:
     url = item.get("apple_url")
     report.checked_links += 1
-    if cc == "RU":
+    if not U.market_available(game, "apple", cc):
         if url:
-            report.error(f"{game['name']} RU 不应有 App Store 链接：{url}")
+            report.error(f"{game['name']} {cc} App Store 不应有商店链接：{url}")
+        if (item.get("apple") or {}).get("available"):
+            report.error(f"{game['name']} {cc} App Store 不应标记为可用")
         return None
     if not url:
         report.error(f"{game['name']} {cc} 缺少 App Store 链接")
@@ -114,7 +120,9 @@ def check_apple_link(game: dict, cc: str, item: dict, report: Report) -> str | N
     return url
 
 
-def check_google_live(game: dict, cc: str, item: dict, url: str, report: Report) -> None:
+def check_google_live(game: dict, cc: str, item: dict, url: str | None, report: Report) -> None:
+    if not U.market_available(game, "google", cc) or not url:
+        return
     stored = item.get("google") or {}
     stored_rating = U.r1(stored.get("rating"))
     stored_count = stored.get("rating_count")
@@ -134,7 +142,8 @@ def check_google_live(game: dict, cc: str, item: dict, url: str, report: Report)
         report.error(f"{game['name']} {cc} Google Play 跳转到了 {gl} 区：{final_url}")
     record = U.parse_gplay(body)
     title = (record.get("title") or "").strip()
-    suspicious = bool(title) and normalize_name(title) != normalize_name(game["name"])
+    title_aliases = [game["name"], *game.get("google_title_aliases", [])]
+    suspicious = bool(title) and not any(normalize_name(alias) in normalize_name(title) for alias in title_aliases)
     if suspicious:
         time.sleep(4)
         body, final_url, error = fetch_page(url)
@@ -143,7 +152,7 @@ def check_google_live(game: dict, cc: str, item: dict, url: str, report: Report)
             gl = (query.get("gl") or [""])[0]
             record = U.parse_gplay(body)
             title = (record.get("title") or "").strip()
-            suspicious = bool(title) and normalize_name(title) != normalize_name(game["name"])
+            suspicious = bool(title) and not any(normalize_name(alias) in normalize_name(title) for alias in title_aliases)
     if not record.get("ok"):
         report.error(f"{game['name']} {cc} Google Play 页面解析失败：{record.get('error')}")
         return
@@ -192,10 +201,12 @@ def apple_page_name(body: bytes) -> str | None:
 
 
 def check_apple_live(game: dict, cc: str, item: dict, url: str | None, report: Report) -> None:
-    if cc == "RU":
+    if not U.market_available(game, "apple", cc):
         apple = item.get("apple") or {}
         if apple.get("available"):
-            report.error(f"{game['name']} RU App Store 不应标记为可用")
+            report.error(f"{game['name']} {cc} App Store 不应标记为可用")
+        if U.r1(apple.get("rating")) is not None or apple.get("rating_count") is not None:
+            report.error(f"{game['name']} {cc} App Store 未上架却包含评分数据")
         return
     if not url:
         return
@@ -329,6 +340,10 @@ def check_page(expected: dict, report: Report) -> None:
                 report.error(f"{game['name']} {cc} 页面 Google Play 链接与数据不一致：{row.get('google_url')}")
             if row.get("apple_url") != base["apple_url"]:
                 report.error(f"{game['name']} {cc} 页面 App Store 链接与数据不一致：{row.get('apple_url')}")
+            if row.get("google_unavailable") != base["google_unavailable"]:
+                report.error(f"{game['name']} {cc} Google Play 上架状态与数据不一致")
+            if row.get("ios_unavailable") != base["ios_unavailable"]:
+                report.error(f"{game['name']} {cc} App Store 上架状态与数据不一致")
             if row.get("google_rating") != base["google_rating"]:
                 report.error(f"{game['name']} {cc} 页面谷歌评分 {row.get('google_rating')} 与数据 {base['google_rating']} 不一致")
             if row.get("ios_rating") != base["ios_rating"]:
@@ -359,6 +374,8 @@ def check_history(expected: dict, report: Report) -> None:
 
 
 def main() -> int:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
     started = datetime.now(U.TZ)
     report = Report()
     if not U.LATEST_JSON.exists():
@@ -383,6 +400,8 @@ def main() -> int:
                     "ios_count": (item.get("apple") or {}).get("rating_count"),
                     "google_url": google_url,
                     "apple_url": apple_url,
+                    "google_unavailable": not U.market_available(game, "google", cc),
+                    "ios_unavailable": not U.market_available(game, "apple", cc),
                 }
             )
             check_google_live(game, cc, item, google_url, report)
