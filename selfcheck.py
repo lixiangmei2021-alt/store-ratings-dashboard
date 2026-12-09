@@ -91,6 +91,20 @@ def check_google_link(game: dict, cc: str, item: dict, report: Report) -> str | 
     return url
 
 
+def check_google_count_text(game: dict, cc: str, item: dict, report: Report) -> None:
+    stored = item.get("google") or {}
+    count_text = stored.get("rating_count_text")
+    stored_count = stored.get("rating_count")
+    if not count_text or stored_count is None:
+        return
+    parsed_count = U.parse_count(count_text)
+    if parsed_count is not None and int(stored_count) != parsed_count:
+        report.error(
+            f"{game['name']} {cc} Google Play 评价条数解析不一致："
+            f"{count_text!r} 应为 {parsed_count}，表内为 {stored_count}"
+        )
+
+
 def check_apple_link(game: dict, cc: str, item: dict, report: Report) -> str | None:
     url = item.get("apple_url")
     report.checked_links += 1
@@ -394,6 +408,7 @@ def main() -> int:
         for cc in [*game["countries"], "RU"]:
             item = gdata["ru"] if cc == "RU" else gdata["countries"][cc]
             google_url = check_google_link(game, cc, item, report)
+            check_google_count_text(game, cc, item, report)
             apple_url = check_apple_link(game, cc, item, report)
             rows.append(
                 {

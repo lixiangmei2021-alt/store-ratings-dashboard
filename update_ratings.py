@@ -26,7 +26,7 @@ STATUS_JSON = DATA_DIR / "status.json"
 DASHBOARD = ROOT / os.environ.get("DASHBOARD_NAME", "评分看板.html")
 LATEST_XLSX = ROOT / "商店评分汇总_latest.xlsx"
 VERSION_JSON = ROOT / "version.json"
-PAGE_VERSION = "2026-12-09.4"
+PAGE_VERSION = "2026-12-09.5"
 TZ = ZoneInfo("Asia/Shanghai")
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -155,18 +155,71 @@ def fetch(url: str, retries: int = 4, timeout: int = 35) -> tuple[bytes | None, 
 def parse_count(text: str | None) -> int | None:
     if not text:
         return None
-    match = re.search(r"([0-9][0-9.,]*)\s*(千|万|亿|[KkMm])?", text)
+    normalized = text.replace("\u00a0", " ").replace("\u202f", " ")
+    match = re.search(r"([0-9][0-9.,]*)", normalized)
     if not match:
         return None
     raw = match.group(1).rstrip(".,")
-    unit = (match.group(2) or "").lower()
-    if unit:
-        try:
-            value = float(raw.replace(",", "."))
-        except ValueError:
-            return None
-        multiplier = {"k": 1_000, "m": 1_000_000, "千": 1_000, "万": 10_000, "亿": 100_000_000}[unit]
-        return int(round(value * multiplier))
+    suffix = normalized[match.end():].strip().casefold()
+    suffix = suffix.lstrip(" :：\t")
+
+    # Google Play localizes abbreviated review counts. Match whole textual
+    # units so Portuguese/Spanish "mil" means thousand, not the M in million.
+    units = {
+        "mil millones": 1_000_000_000,
+        "миллиард": 1_000_000_000,
+        "млрд": 1_000_000_000,
+        "billion": 1_000_000_000,
+        "миллион": 1_000_000,
+        "миллиона": 1_000_000,
+        "миллионов": 1_000_000,
+        "million": 1_000_000,
+        "millions": 1_000_000,
+        "millón": 1_000_000,
+        "millones": 1_000_000,
+        "milhão": 1_000_000,
+        "milhões": 1_000_000,
+        "млн": 1_000_000,
+        "тыс": 1_000,
+        "тис": 1_000,
+        "тысяч": 1_000,
+        "тысячи": 1_000,
+        "thousand": 1_000,
+        "mille": 1_000,
+        "mila": 1_000,
+        "mil": 1_000,
+        "ribu": 1_000,
+        "rb": 1_000,
+        "тыс.": 1_000,
+        "тис.": 1_000,
+        "tsd.": 1_000,
+        "tsd": 1_000,
+        "tys.": 1_000,
+        "tys": 1_000,
+        "tūkst.": 1_000,
+        "k": 1_000,
+        "千": 1_000,
+        "천": 1_000,
+        "万": 10_000,
+        "萬": 10_000,
+        "만": 10_000,
+        "亿": 100_000_000,
+        "億": 100_000_000,
+        "m": 1_000_000,
+    }
+    for unit, multiplier in sorted(units.items(), key=lambda item: len(item[0]), reverse=True):
+        if unit in {"千", "천", "万", "萬", "만", "亿", "億"}:
+            matched = suffix.startswith(unit)
+        else:
+            matched = re.match(rf"{re.escape(unit)}(?:$|[^\w])", suffix) is not None
+        if matched:
+            try:
+                value = float(raw.replace(",", "."))
+            except ValueError:
+                return None
+            return int(round(value * multiplier))
+
+    # Fall back to the digits for bare counts or unfamiliar suffixes.
     digits = re.sub(r"[^0-9]", "", raw)
     return int(digits) if digits else None
 
