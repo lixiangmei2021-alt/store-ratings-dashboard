@@ -118,6 +118,7 @@
 </dialog>
 <style>
 .table-wrap{overflow-x:auto}.table{width:100%;border-collapse:collapse;min-width:760px}.table th{padding:12px 16px;text-align:left;font-size:12px;color:#66768d;background:#f7f9fc;border-bottom:1px solid var(--line);white-space:nowrap}.table td{padding:12px 16px;border-bottom:1px solid #eef3f8;font-size:14px;vertical-align:middle}.table tr:last-child td{border-bottom:0}.table tbody tr:hover{background:#f8fbff}.country{font-weight:750;color:#172c49}.cn{display:block;font-size:11px;color:#8a97aa;font-weight:500;margin-top:2px}.rating{font-size:17px;font-weight:780;color:#193b65;white-space:nowrap}.rating.ios{color:#0b766f}.count{font-size:11px;color:#8491a4;margin-left:5px;font-weight:500}.none{font-size:12px;color:#9aa5b5}.stale{display:inline-block;font-size:10px;color:var(--warn);background:#fff7e6;border-radius:5px;padding:2px 5px;margin-left:5px}.links{display:flex;gap:7px}.mini{font-size:11px;text-decoration:none;padding:6px 8px;border-radius:7px;border:1px solid #d9e4f2;color:#3c608d;background:#fff;white-space:nowrap}.mini:hover{border-color:#9ebce5;background:#f5f9ff}.unavailable{font-size:11px;color:#9aa5b5;background:#f6f7f9;padding:6px 8px;border-radius:7px}
+.market-toggle-wrap{display:flex;justify-content:center;padding:12px;border-top:1px solid #edf2f8}.market-toggle{min-width:230px;justify-content:center;cursor:pointer}
 .notes{padding:16px 22px 21px;background:#f8fbff;border-top:1px solid #e9f0f8}.notes h3{font-size:13px;margin:0 0 8px;color:#355476}.notes p{margin:5px 0;color:#53657d;font-size:12.5px;line-height:1.65}
 .history{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin-top:20px}.history h2{font-size:17px;margin:0 0 12px}.history-list{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px}.hist{padding:8px 11px;border-radius:9px;background:#f4f8fd;min-width:145px;color:#61718a;font-size:11px;line-height:1.5}.hist b{display:block;color:#25486f;font-size:12px}
 .footer{color:#8a97aa;font-size:11px;margin-top:20px;text-align:center}.errorbox{display:none;background:#fff7e8;border:1px solid #f1d39b;color:#7c5b16;border-radius:12px;padding:11px 14px;margin:12px 0;font-size:12px}
@@ -166,9 +167,9 @@ function deltaBadge(change){
 }
 function ratingHtml(v,count,cls,stale,change){
   let html='';
-  if(v===null||v===undefined){html='<span class="none">暂无评分</span>';}
+  if(stale||v===null||v===undefined||Number(v)<=0||(count!==null&&count!==undefined&&Number(count)<=0)){html='<span class="none">暂无评分</span>';}
   else{html='<span class="rating '+cls+'">'+Number(v).toFixed(1)+'</span><span class="count">'+(count?count+' 条':'')+'</span>';}
-  return html+(stale?'<span class="stale">沿用上次</span>':'')+deltaBadge(change);
+  return html+(stale?'<span class="stale">待实时核验</span>':'')+(stale?'':deltaBadge(change));
 }
 function renderErrors(){
   const box=document.getElementById('errorbox');
@@ -211,16 +212,48 @@ function renderCards(){
     '<div class="card"><div class="label">当前有评分项</div><div class="value">'+products.reduce((a,p)=>a+p.rated_google+p.rated_ios,0)+'</div><div class="sub">谷歌评分 + iOS 评分</div></div>'+
     '<div class="card"><div class="label">本次变化</div><div class="value">'+changes+'</div><div class="sub">已记录 '+HISTORY.length+' 次刷新</div></div>';
 }
-function renderProducts(){
-  document.getElementById('products').innerHTML=(DATA.products||[]).map(p=>`
-    <section class="product">
-      <div class="product-head"><div><h2>${esc(p.name)}</h2><div class="desc">公开地区评分与商店直达链接</div></div><div class="badges"><span class="badge">谷歌 ${p.rated_google}/${p.total} 有评分</span><span class="badge ios">iOS ${p.rated_ios}/${p.total} 有评分</span></div></div>
-      <div class="table-wrap"><table class="table"><thead><tr><th>国家/地区</th><th>谷歌评分</th><th>iOS 评分</th><th>商店链接</th></tr></thead><tbody>
-      ${p.rows.map(r=>`<tr><td><span class="country">${esc(r.country)}</span><span class="cn">${esc(r.country_name)}</span></td><td>${ratingHtml(r.google_rating,r.google_count,'',r.google_stale,r.google_change)}</td><td>${ratingHtml(r.ios_rating,r.ios_count,'ios',r.ios_stale,r.ios_change)}</td><td><div class="links">${r.google_unavailable?'<span class="unavailable">Google Play 不可用</span>':`<a class="mini" target="_blank" rel="noopener" href="${esc(r.google_url)}">Google Play</a>`}${r.ios_unavailable?'<span class="unavailable">App Store 不可用</span>':`<a class="mini" target="_blank" rel="noopener" href="${esc(r.apple_url)}">App Store</a>`}</div></td></tr>`).join('')}
-      </tbody></table></div>
-      <div class="notes"><h3>本次数据变化</h3>${(p.changes||[]).map(x=>'<p>'+esc(x)+'</p>').join('')}</div>
-    </section>`).join('');
+const PRIORITY_MARKETS={
+  aoo:['US','UK','JP','KR','TW','HK','CA','AU','DE','FR','BR','IN','RU'],
+  wao:['US','UK','JP','KR','TW','HK','CA','AU','DE','FR','BR','IN','RU']
+};
+function productRowHtml(r){
+  return `<tr><td><span class="country">${esc(r.country)}</span><span class="cn">${esc(r.country_name)}</span></td><td>${ratingHtml(r.google_rating,r.google_count,'',r.google_stale,r.google_change)}</td><td>${ratingHtml(r.ios_rating,r.ios_count,'ios',r.ios_stale,r.ios_change)}</td><td><div class="links">${r.google_unavailable?'<span class="unavailable">Google Play 不可用</span>':`<a class="mini" target="_blank" rel="noopener" href="${esc(r.google_url)}">Google Play</a>`}${r.ios_unavailable?'<span class="unavailable">App Store 不可用</span>':`<a class="mini" target="_blank" rel="noopener" href="${esc(r.apple_url)}">App Store</a>`}</div></td></tr>`;
 }
+function renderProducts(){
+  document.getElementById('products').innerHTML=(DATA.products||[]).map(p=>{
+    const rows=p.rows||[];
+    const priority=PRIORITY_MARKETS[p.key];
+    let tableRows, toggle='';
+    if(priority){
+      const prioritySet=new Set(priority);
+      const featured=priority.map(cc=>rows.find(r=>r.country===cc)).filter(Boolean);
+      const remaining=rows.filter(r=>!prioritySet.has(r.country));
+      const extraId='extra-markets-'+p.key;
+      tableRows=`<tbody>${featured.map(productRowHtml).join('')}</tbody><tbody id="${extraId}" hidden>${remaining.map(productRowHtml).join('')}</tbody>`;
+      if(remaining.length){
+        const expandText=`查看全部国家/地区（剩余 ${remaining.length} 个）`;
+        toggle=`<div class="market-toggle-wrap"><button class="button secondary market-toggle" type="button" aria-controls="${extraId}" aria-expanded="false" data-expand-text="${esc(expandText)}" data-collapse-text="收起其他国家/地区">${esc(expandText)}</button></div>`;
+      }
+    }else{
+      tableRows=`<tbody>${rows.map(productRowHtml).join('')}</tbody>`;
+    }
+    return `<section class="product">
+      <div class="product-head"><div><h2>${esc(p.name)}</h2><div class="desc">各地区显示对应商店的公开评分，不跨地区汇总</div></div><div class="badges"><span class="badge">谷歌 ${p.rated_google}/${p.total} 有评分</span><span class="badge ios">iOS ${p.rated_ios}/${p.total} 有评分</span></div></div>
+      <div class="table-wrap"><table class="table"><thead><tr><th>国家/地区</th><th>Google Play 本地评分</th><th>App Store 本地评分</th><th>商店链接</th></tr></thead>${tableRows}</table></div>${toggle}
+      <div class="notes"><h3>本次数据变化</h3>${(p.changes||[]).map(x=>'<p>'+esc(x)+'</p>').join('')}</div>
+    </section>`;
+  }).join('');
+}
+document.getElementById('products').addEventListener('click',event=>{
+  const button=event.target.closest('.market-toggle');
+  if(!button)return;
+  const extra=document.getElementById(button.getAttribute('aria-controls'));
+  if(!extra)return;
+  const expanded=button.getAttribute('aria-expanded')!=='true';
+  extra.hidden=!expanded;
+  button.setAttribute('aria-expanded',String(expanded));
+  button.textContent=expanded?button.dataset.collapseText:button.dataset.expandText;
+});
 function renderHistory(){
   const rows=HISTORY.slice().reverse();
   document.getElementById('history').innerHTML=rows.map(h=>{

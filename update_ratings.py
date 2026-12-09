@@ -26,7 +26,7 @@ STATUS_JSON = DATA_DIR / "status.json"
 DASHBOARD = ROOT / os.environ.get("DASHBOARD_NAME", "评分看板.html")
 LATEST_XLSX = ROOT / "商店评分汇总_latest.xlsx"
 VERSION_JSON = ROOT / "version.json"
-PAGE_VERSION = "2026-12-09.1"
+PAGE_VERSION = "2026-12-09.2"
 TZ = ZoneInfo("Asia/Shanghai")
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -216,6 +216,10 @@ def parse_gplay(body: bytes) -> dict:
     if rating is None:
         count = None
         count_text = None
+    elif count == 0:
+        rating = None
+        count = None
+        count_text = None
 
     if not title and "<html" not in source.lower():
         return {"ok": False, "rating": None, "rating_count": None, "rating_count_text": None, "title": None, "error": "Google Play 页面内容无法识别"}
@@ -233,6 +237,8 @@ def parse_apple(body: bytes) -> dict:
     item = results[0]
     count = int(item.get("userRatingCount") or 0)
     rating = item.get("averageUserRating")
+    if count <= 0 or rating is None or float(rating) <= 0:
+        rating = None
     return {
         "ok": True,
         "available": True,
@@ -543,12 +549,12 @@ def r1(value) -> float | None:
     if value is None:
         return None
     try:
-        value = float(value)
+        decimal_value = Decimal(str(value))
     except Exception:
         return None
-    if value <= 0:
+    if not decimal_value.is_finite() or decimal_value <= 0:
         return None
-    return float(Decimal(str(value)).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP))
+    return float(decimal_value.quantize(Decimal("0.1"), rounding=ROUND_HALF_UP))
 
 
 def show_rating(value) -> str:
@@ -562,6 +568,28 @@ def get_rating(item: dict | None, store: str):
 
 def get_count(item: dict | None, store: str):
     return ((item or {}).get(store) or {}).get("rating_count")
+
+
+def display_rating(item: dict | None, store: str) -> float | None:
+    """Show only a positive current rating backed by at least one review."""
+    record = ((item or {}).get(store) or {})
+    if record.get("stale"):
+        return None
+    rating = get_rating(item, store)
+    if rating is None:
+        return None
+    count = get_count(item, store)
+    if count is not None:
+        try:
+            if int(count) <= 0:
+                return None
+        except (TypeError, ValueError):
+            return None
+    return rating
+
+
+def display_count(item: dict | None, store: str):
+    return get_count(item, store) if display_rating(item, store) is not None else None
 
 
 
@@ -928,10 +956,10 @@ def html_data(current: dict, changes: dict[str, list[str]], history: list[dict],
             rows.append({
                 "country": cc,
                 "country_name": COUNTRY_NAMES.get(cc, cc),
-                "google_rating": get_rating(item, "google"),
-                "google_count": get_count(item, "google"),
-                "ios_rating": get_rating(item, "apple"),
-                "ios_count": get_count(item, "apple"),
+                "google_rating": display_rating(item, "google"),
+                "google_count": display_count(item, "google"),
+                "ios_rating": display_rating(item, "apple"),
+                "ios_count": display_count(item, "apple"),
                 "google_unavailable": not market_available(game, "google", cc),
                 "ios_unavailable": not market_available(game, "apple", cc),
                 "google_url": item.get("google_url"),

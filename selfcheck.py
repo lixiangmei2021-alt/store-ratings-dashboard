@@ -369,7 +369,11 @@ def check_history(expected: dict, report: Report) -> None:
         rows = {row["country"]: row for row in expected["rows"][key]}
         for row in rows.values():
             values = snapshot.get(row["country"])
-            if values != [row["google_rating"], row["google_count"], row["ios_rating"], row["ios_count"]]:
+            history_values = [
+                row["history_google_rating"], row["history_google_count"],
+                row["history_ios_rating"], row["history_ios_count"],
+            ]
+            if values != history_values:
                 report.error(f"{game['name']} {row['country']} 历史快照与最新数据不一致：{values}")
 
 
@@ -394,10 +398,14 @@ def main() -> int:
             rows.append(
                 {
                     "country": cc,
-                    "google_rating": U.r1((item.get("google") or {}).get("rating")),
-                    "google_count": (item.get("google") or {}).get("rating_count"),
-                    "ios_rating": U.r1((item.get("apple") or {}).get("rating")),
-                    "ios_count": (item.get("apple") or {}).get("rating_count"),
+                    "google_rating": U.display_rating(item, "google"),
+                    "google_count": U.display_count(item, "google"),
+                    "ios_rating": U.display_rating(item, "apple"),
+                    "ios_count": U.display_count(item, "apple"),
+                    "history_google_rating": U.get_rating(item, "google"),
+                    "history_google_count": U.get_count(item, "google"),
+                    "history_ios_rating": U.get_rating(item, "apple"),
+                    "history_ios_count": U.get_count(item, "apple"),
                     "google_url": google_url,
                     "apple_url": apple_url,
                     "google_unavailable": not U.market_available(game, "google", cc),
