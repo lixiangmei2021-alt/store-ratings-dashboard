@@ -1,16 +1,13 @@
 {
-  "checked_at": "2026-12-09T21:39:06+08:00",
-  "data_updated_at": "2026-12-09T21:35:16+08:00",
-  "duration_seconds": 229.2,
+  "checked_at": "2026-12-10T01:40:51+08:00",
+  "data_updated_at": "2026-12-10T01:36:11+08:00",
+  "duration_seconds": 280.3,
   "ok": true,
   "links_checked": 760,
   "live_pages_checked": 754,
   "page_rows_checked": 380,
   "errors": [],
   "warnings": [
-    "Vice Throne CA Google Play 评价条数已变化：表内 384，实际 385",
-    "Vice Throne UK Google Play 评价条数已变化：表内 385，实际 384",
-    "Vice Throne FR Google Play 评价条数已变化：表内 384，实际 385",
-    "Vice Throne KR Google Play 评价条数已变化：表内 385，实际 384"
+    "War and Order FI App Store 页面未解析到评分，改用接口核对"
   ]
 }
