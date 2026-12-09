@@ -47,6 +47,7 @@
       </div>
     </div>
     <div class="trend-stats" id="trendStats"></div>
+    <div class="trend-market-toggle-wrap" id="trendMarketToggle" hidden></div>
     <div class="trend-legend" id="trendLegend"></div>
     <div class="chart-wrap" id="trendChart"></div>
     <div class="trend-help" id="trendHelp">点击图例可单独查看该国，再次点击恢复全部；悬停图例可突出对应曲线。</div>
@@ -129,7 +130,7 @@
 .panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 22px;margin:18px 0;box-shadow:0 12px 36px rgba(29,58,94,.065)}
 .panel-head{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;margin-bottom:14px}.panel-head h2{font-size:20px;margin:0 0 4px;letter-spacing:-.2px}.panel-head p{margin:0;color:var(--muted);font-size:12.5px}.filters{display:flex;gap:8px;flex-wrap:wrap}.filters select{border:1px solid #cfdcf0;background:#f8fbff;color:#27476c;border-radius:9px;padding:8px 11px;font-size:12px;font-weight:650;outline:none;cursor:pointer}
 .tool-actions{display:flex;gap:8px;flex-wrap:wrap}.button.secondary{color:#405a7a;border-color:#d6e1ef;box-shadow:none}button.button{font:inherit;cursor:pointer}.button.strong{background:#2563eb;color:#fff;border-color:#2563eb;box-shadow:0 5px 14px rgba(37,99,235,.2)}.button:disabled{opacity:.55;cursor:wait;box-shadow:none}.update-dialog{border:0;border-radius:20px;padding:0;width:min(560px,calc(100vw - 28px));max-height:calc(100vh - 36px);overflow:auto;background:#fff;color:var(--ink);box-shadow:0 28px 90px rgba(12,31,56,.32)}.update-dialog::backdrop{background:rgba(12,28,48,.52);backdrop-filter:blur(3px)}.dialog-body{padding:22px}.dialog-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;margin-bottom:18px}.dialog-head h2{font-size:20px;margin:0 0 4px}.dialog-head p{margin:0;color:var(--muted);font-size:12px;line-height:1.5}.icon-button{appearance:none;border:0;background:#f1f5fa;color:#60718a;width:32px;height:32px;border-radius:50%;font-size:22px;line-height:1;cursor:pointer}.icon-button:hover{background:#e6edf7;color:#263f60}.field-label{display:block;font-size:12px;font-weight:700;color:#324e70;margin:0 0 7px}.token-input{width:100%;box-sizing:border-box;border:1px solid #cbd9ea;border-radius:10px;background:#f9fbfe;padding:11px 12px;color:#193554;font:inherit;font-size:13px;outline:none}.token-input:focus{border-color:#7aa6dd;box-shadow:0 0 0 3px #e6f0fd}.field-help{margin:9px 0 0;color:#73839a;font-size:11.5px;line-height:1.65}.dialog-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.dialog-actions .button{font-size:12px;padding:9px 12px}.update-status{margin-top:16px;padding:10px 12px;border-radius:10px;background:#f3f6fa;color:#687991;font-size:12px;line-height:1.6;white-space:pre-line}.update-status.working{background:#eef6ff;border:1px solid #d5e6fb;color:#35618f}.update-status.ok{background:#eaf8f1;border:1px solid #caecd9;color:#08714e}.update-status.error{background:#fff0ef;border:1px solid #f3d0cd;color:#963d38}.delta{display:inline-block;margin-left:6px;padding:2px 5px;border-radius:5px;font-size:10px;font-weight:750;vertical-align:1px}.delta.up{color:#087951;background:#e7f8ef}.delta.down{color:#a24444;background:#fdeeee}.delta.flat{color:#6f7e92;background:#eef2f7}
-.trend-stats{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.trend-stat{background:#f5f9ff;border:1px solid #e4edf8;border-radius:10px;padding:8px 11px;color:#687a92;font-size:11px}.trend-stat b{display:block;color:#1c3b60;font-size:16px;margin-top:2px}.trend-stat small{font-size:11px;color:#6d7f95;font-weight:600;margin-left:3px}.trend-legend{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}.legend-item{appearance:none;display:inline-flex;align-items:center;gap:6px;border:1px solid #dfe9f5;background:#fff;border-radius:8px;padding:6px 9px;font:inherit;font-size:11.5px;font-weight:600;color:#456079;cursor:pointer;line-height:1;transition:border-color .15s,background .15s,opacity .15s}.legend-item:hover,.legend-item:focus-visible{border-color:#96b8e4;background:#f4f9ff;outline:none}.legend-item.selected{border-color:#2563eb;background:#eef5ff;box-shadow:0 0 0 2px #dbeafe}.legend-item.no-data{color:#9aa5b5;background:#f8f9fb}.legend-swatch{width:14px;height:3px;border-radius:2px;flex:0 0 auto}.legend-score{font-weight:800;color:#183b62;margin-left:2px}.chart-wrap{min-height:390px;background:linear-gradient(#fbfdff,#f7faff);border:1px solid #e9f0f8;border-radius:13px;padding:8px;overflow-x:auto}.chart-wrap svg{display:block;min-width:760px;width:100%;height:auto}.trend-series{transition:opacity .12s}.trend-series.dim{opacity:.07}.trend-help{margin-top:8px;color:#8190a4;font-size:11px;line-height:1.6}.trend-help strong{color:#5a6f89}
+.trend-stats{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.trend-stat{background:#f5f9ff;border:1px solid #e4edf8;border-radius:10px;padding:8px 11px;color:#687a92;font-size:11px}.trend-stat b{display:block;color:#1c3b60;font-size:16px;margin-top:2px}.trend-stat small{font-size:11px;color:#6d7f95;font-weight:600;margin-left:3px}.trend-market-toggle-wrap{margin:0 0 12px}.trend-legend{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}.legend-item{appearance:none;display:inline-flex;align-items:center;gap:6px;border:1px solid #dfe9f5;background:#fff;border-radius:8px;padding:6px 9px;font:inherit;font-size:11.5px;font-weight:600;color:#456079;cursor:pointer;line-height:1;transition:border-color .15s,background .15s,opacity .15s}.legend-item:hover,.legend-item:focus-visible{border-color:#96b8e4;background:#f4f9ff;outline:none}.legend-item.selected{border-color:#2563eb;background:#eef5ff;box-shadow:0 0 0 2px #dbeafe}.legend-item.no-data{color:#9aa5b5;background:#f8f9fb}.legend-swatch{width:14px;height:3px;border-radius:2px;flex:0 0 auto}.legend-score{font-weight:800;color:#183b62;margin-left:2px}.chart-wrap{min-height:390px;background:linear-gradient(#fbfdff,#f7faff);border:1px solid #e9f0f8;border-radius:13px;padding:8px;overflow-x:auto}.chart-wrap svg{display:block;min-width:760px;width:100%;height:auto}.trend-series{transition:opacity .12s}.trend-series.dim{opacity:.07}.trend-help{margin-top:8px;color:#8190a4;font-size:11px;line-height:1.6}.trend-help strong{color:#5a6f89}
 .data-table{width:100%;border-collapse:collapse;min-width:760px}.data-table th{padding:11px 14px;text-align:left;font-size:11px;color:#66768d;background:#f7f9fc;border-bottom:1px solid var(--line);white-space:nowrap}.data-table td{padding:11px 14px;border-bottom:1px solid #eef3f8;font-size:12.5px;vertical-align:middle}.data-table tr:last-child td{border-bottom:0}.data-table tbody tr:hover{background:#f8fbff}.storetag{display:inline-flex;padding:4px 7px;border-radius:6px;background:#edf5ff;color:#2c5f9c;font-size:10px;font-weight:700}.storetag.apple{background:#eefaf8;color:#087e73}.old{color:#8290a3}.arrow{padding:0 7px;color:#95a3b6}.newval{font-weight:780;color:#193b65}.newval.up{color:#087951}.newval.down{color:#a24444}.empty{display:none;color:#8a97aa;font-size:12px;padding:20px 4px;text-align:center}
 .history{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin-top:20px}.timeline{display:flex;flex-direction:column;gap:8px;max-height:520px;overflow:auto}.hist{display:grid;grid-template-columns:150px 1fr auto;gap:12px;align-items:center;padding:10px 12px;border-radius:10px;background:#f7faff;color:#61718a;font-size:11.5px;line-height:1.5;border:1px solid #edf3fa}.hist b{color:#25486f;font-size:12.5px}.hist .count{font-size:11px;color:#6c7e96}.hist .badge-mini{font-weight:700;padding:3px 7px;border-radius:6px;background:#eaf8f2;color:#0b7a56}.hist .badge-mini.zero{background:#eef2f7;color:#6d7b8e}.hist .badge-mini.err{background:#fff2df;color:#9b5a00}
 @media(max-width:900px){.panel-head{flex-direction:column}.chart-wrap svg{min-width:650px}.hist{grid-template-columns:1fr auto}.hist .count{grid-column:1/-1}}
@@ -269,6 +270,7 @@ function scoreCount(arr,store){return arr?(store==='google'?arr[1]:arr[3]):null;
 const TREND_COLORS=['#2563eb','#0b8f85','#d97706','#7c3aed','#dc2626','#0891b2','#65a30d','#db2777','#4f46e5','#ea580c','#0d9488','#ca8a04','#9333ea','#e11d48','#0284c7','#16a34a','#c026d3','#b45309','#475569'];
 let selectedTrendCountry=null;
 let trendHoverCountry=null;
+let showAllTrendMarkets=false;
 function updateTrendHighlight(){
   const focus=trendHoverCountry||selectedTrendCountry;
   document.querySelectorAll('#trendChart .trend-series').forEach(g=>{
@@ -305,19 +307,34 @@ function renderTrend(){
     });
     return {country:row.country,name:row.country_name,color:TREND_COLORS[index%TREND_COLORS.length],points,last:points.length?points[points.length-1]:null,dodge:0};
   });
-  const withData=series.filter(s=>s.points.length);
+  const priority=PRIORITY_MARKETS[key];
+  const prioritySet=priority?new Set(priority):null;
+  const priorityCount=prioritySet?series.filter(s=>prioritySet.has(s.country)).length:0;
+  const remainingCount=series.length-priorityCount;
+  const hiddenCount=prioritySet&&!showAllTrendMarkets?remainingCount:0;
+  const displaySeries=prioritySet&&!showAllTrendMarkets?series.filter(s=>prioritySet.has(s.country)):series;
+  const withData=displaySeries.filter(s=>s.points.length);
   const stats=document.getElementById('trendStats');const chart=document.getElementById('trendChart');const legend=document.getElementById('trendLegend');
-  if(!snapshots.length||!withData.length){stats.innerHTML='';legend.innerHTML='';chart.innerHTML='<div class="empty" style="display:block">暂无可用历史评分，下一次刷新后会开始记录。</div>';return;}
+  const marketToggle=document.getElementById('trendMarketToggle');
+  if(prioritySet&&series.length>prioritySet.size){
+    const expanded=showAllTrendMarkets;
+    const label=expanded?'收起其他国家/地区':`查看全部国家/地区（剩余 ${remainingCount} 个）`;
+    marketToggle.hidden=false;
+    marketToggle.innerHTML=`<button class="button secondary market-toggle" type="button" aria-controls="trendLegend trendChart" aria-expanded="${expanded}">${label}</button>`;
+  }else{
+    marketToggle.hidden=true;marketToggle.innerHTML='';
+  }
+  if(!snapshots.length||!withData.length){stats.innerHTML='';legend.innerHTML='';chart.innerHTML='<div class="empty" style="display:block">所选时间范围内暂无可用历史评分。</div>';document.getElementById('trendHelp').textContent='下一次数据刷新后会显示趋势。';return;}
   const ranked=withData.slice().sort((a,b)=>b.last.v-a.last.v);
   const high=ranked[0],low=ranked[ranked.length-1];
   const sameValueGroups=new Map();
   withData.forEach(s=>{const score=s.last.v.toFixed(2);if(!sameValueGroups.has(score))sameValueGroups.set(score,[]);sameValueGroups.get(score).push(s);});
   sameValueGroups.forEach(group=>{if(group.length<2)return;group.sort((a,b)=>series.indexOf(a)-series.indexOf(b));group.forEach((s,i)=>s.dodge=(i-(group.length-1)/2)*0.05);});
-  stats.innerHTML='<span class="trend-stat">有评分地区<b>'+withData.length+' / '+series.length+'</b></span><span class="trend-stat">当前最高<b>'+high.last.v.toFixed(1)+'</b><small>'+esc(high.country)+'</small></span><span class="trend-stat">当前最低<b>'+low.last.v.toFixed(1)+'</b><small>'+esc(low.country)+'</small></span><span class="trend-stat">刷新记录<b>'+snapshots.length+'</b><small>次</small></span>';
-  const missing=series.filter(s=>!s.last).map(s=>s.country);
+  stats.innerHTML='<span class="trend-stat">有评分地区<b>'+withData.length+' / '+displaySeries.length+'</b></span>'+(prioritySet?'<span class="trend-stat">当前显示地区<b>'+displaySeries.length+' / '+series.length+'</b></span>':'')+'<span class="trend-stat">当前最高<b>'+high.last.v.toFixed(1)+'</b><small>'+esc(high.country)+'</small></span><span class="trend-stat">当前最低<b>'+low.last.v.toFixed(1)+'</b><small>'+esc(low.country)+'</small></span><span class="trend-stat">刷新记录<b>'+snapshots.length+'</b><small>次</small></span>';
+  const missing=displaySeries.filter(s=>!s.last).map(s=>s.country);
   const help=document.getElementById('trendHelp');
-  help.innerHTML='重合评分采用轻微纵向错位，精确值以悬停提示为准。'+(missing.length?' <strong>暂无公开评分：</strong>'+esc(missing.join('、'))+'。':'');
-  legend.innerHTML=series.map(s=>'<button type="button" class="legend-item'+(s.last?'':' no-data')+'" data-country="'+esc(s.country)+'" aria-pressed="false" title="'+esc(s.last?s.country+' '+s.name+'，点击单独查看，再次点击恢复全部':s.country+' '+s.name+'，当前暂无公开评分')+'"><span class="legend-swatch" style="background:'+s.color+'"></span><span>'+esc(s.country)+' '+esc(s.name)+'</span><span class="legend-score">'+(s.last?s.last.v.toFixed(1):'暂无')+'</span></button>').join('');
+  help.innerHTML='曲线上的标记只表示评分相对上次记录发生变化的时点；悬停标记可查看准确数据。'+(hiddenCount?' 目前只展示主要市场，可点上方按钮查询其他国家。':'')+(missing.length?' <strong>暂无公开评分：</strong>'+esc(missing.join('、'))+'。':'');
+  legend.innerHTML=displaySeries.map(s=>'<button type="button" class="legend-item'+(s.last?'':' no-data')+'" data-country="'+esc(s.country)+'" aria-pressed="false" title="'+esc(s.last?s.country+' '+s.name+'，点击单独查看，再次点击恢复全部':s.country+' '+s.name+'，当前暂无公开评分')+'"><span class="legend-swatch" style="background:'+s.color+'"></span><span>'+esc(s.country)+' '+esc(s.name)+'</span><span class="legend-score">'+(s.last?s.last.v.toFixed(1):'暂无')+'</span></button>').join('');
   legend.querySelectorAll('.legend-item').forEach(btn=>{
     const cc=btn.dataset.country;
     btn.addEventListener('mouseenter',()=>{trendHoverCountry=cc;updateTrendHighlight();});
@@ -334,15 +351,17 @@ function renderTrend(){
   const tickIndices=[...new Set(Array.from({length:tickCount},(_,i)=>Math.round(i*(snapshots.length-1)/Math.max(1,tickCount-1))))];
   const xLabels=tickIndices.map(i=>{const anchor=i===0?'start':(i===snapshots.length-1?'end':'middle');return '<text x="'+x(i).toFixed(1)+'" y="'+(H-16)+'" text-anchor="'+anchor+'" font-size="10.5" fill="#7d8ba0">'+fmtTime(snapshots[i].at)+'</text>';}).join('');
   const xTicks=tickIndices.map(i=>'<line x1="'+x(i).toFixed(1)+'" y1="'+T+'" x2="'+x(i).toFixed(1)+'" y2="'+(H-B)+'" stroke="#eef3f9" stroke-width="1"/>').join('');
-  const paths=series.map(s=>{
+  const paths=displaySeries.map(s=>{
     const segments=[];let current=[];
     s.points.forEach(p=>{if(current.length&&p.i!==current[current.length-1].i+1){if(current.length>1)segments.push(current);current=[];}current.push(p);});
     if(current.length>1)segments.push(current);
     const path=segments.map(seg=>'<path d="'+seg.map((p,i)=>(i?'L':'M')+x(p.i).toFixed(1)+' '+y(p.v+s.dodge).toFixed(1)).join(' ')+'" fill="none" stroke="'+s.color+'" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>').join('');
-    const dots=s.points.map(p=>'<circle cx="'+x(p.i).toFixed(1)+'" cy="'+y(p.v+s.dodge).toFixed(1)+'" r="'+(s.points.length===1?3.2:2.2)+'" fill="#fff" stroke="'+s.color+'" stroke-width="1.8"><title>'+esc(s.country+' '+s.name+' · '+fmtTime(p.at)+' · '+p.v.toFixed(1)+(p.count!==null&&p.count!==undefined?'（'+p.count+' 条）':''))+'</title></circle>').join('');
+    const changedPoints=s.points.filter((p,i)=>i>0&&p.v.toFixed(1)!==s.points[i-1].v.toFixed(1));
+    const dots=changedPoints.map(p=>'<circle cx="'+x(p.i).toFixed(1)+'" cy="'+y(p.v+s.dodge).toFixed(1)+'" r="2.8" fill="#fff" stroke="'+s.color+'" stroke-width="1.8"><title>'+esc(s.country+' '+s.name+' · '+fmtTime(p.at)+' · '+p.v.toFixed(1)+(p.count!==null&&p.count!==undefined?'（'+p.count+' 条）':''))+'</title></circle>').join('');
     return '<g class="trend-series" data-country="'+esc(s.country)+'">'+path+dots+'</g>';
   }).join('');
-  chart.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(product.name+' 全部国家地区评分趋势')+'">'+grid+xTicks+paths+xLabels+'</svg>';
+  const chartScope=hiddenCount?'主要市场':'全部展示地区';
+  chart.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(product.name+' '+chartScope+'评分趋势')+'">'+grid+xTicks+paths+xLabels+'</svg>';
   updateTrendHighlight();
 }
 function allChangeEvents(){
@@ -376,9 +395,10 @@ async function loadFullHistory(){
     }
   }catch(e){console.warn('历史数据加载失败',e);}
 }
-document.getElementById('trendProduct').addEventListener('change',()=>{selectedTrendCountry=null;trendHoverCountry=null;renderTrend();});
+document.getElementById('trendProduct').addEventListener('change',()=>{selectedTrendCountry=null;trendHoverCountry=null;showAllTrendMarkets=false;renderTrend();});
 document.getElementById('trendStore').addEventListener('change',()=>{selectedTrendCountry=null;trendHoverCountry=null;renderTrend();});
 document.getElementById('trendRange').addEventListener('change',()=>{selectedTrendCountry=null;trendHoverCountry=null;renderTrend();});
+document.getElementById('trendMarketToggle').addEventListener('click',()=>{showAllTrendMarkets=!showAllTrendMarkets;renderTrend();});
 document.getElementById('changeProduct').addEventListener('change',renderChangeLog);
 document.getElementById('changeStore').addEventListener('change',renderChangeLog);
 document.getElementById('changeDays').addEventListener('change',renderChangeLog);
