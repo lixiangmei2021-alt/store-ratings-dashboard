@@ -1,11 +1,13 @@
 {
-  "checked_at": "2026-12-10T13:53:48+08:00",
-  "data_updated_at": "2026-12-10T13:48:54+08:00",
-  "duration_seconds": 293.9,
+  "checked_at": "2026-12-10T18:12:38+08:00",
+  "data_updated_at": "2026-12-10T18:09:31+08:00",
+  "duration_seconds": 186.9,
   "ok": true,
   "links_checked": 760,
   "live_pages_checked": 754,
   "page_rows_checked": 380,
   "errors": [],
-  "warnings": []
+  "warnings": [
+    "Age of Origins US App Store 评价条数已变化：表内 62222，实际 62224"
+  ]
 }
