@@ -1,17 +1,11 @@
 {
-  "checked_at": "2026-12-10T05:18:30+08:00",
-  "data_updated_at": "2026-12-10T05:14:07+08:00",
-  "duration_seconds": 262.8,
+  "checked_at": "2026-12-10T09:39:18+08:00",
+  "data_updated_at": "2026-12-10T09:36:31+08:00",
+  "duration_seconds": 166.7,
   "ok": true,
   "links_checked": 760,
   "live_pages_checked": 754,
   "page_rows_checked": 380,
   "errors": [],
-  "warnings": [
-    "Vice Throne CA Google Play 评价条数已变化：表内 391，实际 389",
-    "Vice Throne MX Google Play 评价条数已变化：表内 389，实际 391",
-    "Vice Throne BR Google Play 评价条数已变化：表内 391，实际 389",
-    "Vice Throne JP Google Play 评价条数已变化：表内 389，实际 391",
-    "Vice Throne KR Google Play 评价条数已变化：表内 389，实际 391"
-  ]
+  "warnings": []
 }
