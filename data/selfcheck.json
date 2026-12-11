@@ -1,19 +1,11 @@
 {
-  "checked_at": "2026-12-11T11:51:41+08:00",
-  "data_updated_at": "2026-12-11T11:47:06+08:00",
-  "duration_seconds": 274.0,
+  "checked_at": "2026-12-11T13:49:47+08:00",
+  "data_updated_at": "2026-12-11T13:44:17+08:00",
+  "duration_seconds": 330.6,
   "ok": true,
   "links_checked": 760,
   "live_pages_checked": 754,
   "page_rows_checked": 380,
   "errors": [],
-  "warnings": [
-    "Frontier City US Google Play 评价条数已变化：表内 459，实际 460",
-    "Frontier City MX Google Play 评价条数已变化：表内 459，实际 460",
-    "Frontier City BR Google Play 评价条数已变化：表内 459，实际 460",
-    "Frontier City ID Google Play 评价条数已变化：表内 459，实际 460",
-    "Frontier City PH Google Play 评价条数已变化：表内 459，实际 460",
-    "Frontier City UA Google Play 评价条数已变化：表内 459，实际 460",
-    "Frontier City BY Google Play 评价条数已变化：表内 459，实际 460"
-  ]
+  "warnings": []
 }

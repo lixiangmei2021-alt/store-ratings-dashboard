@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-11T11:47:06+08:00",
+  "fetched_at": "2026-12-11T13:44:17+08:00",
   "games": {
     "frontier": {
       "name": "Frontier City",
@@ -16,8 +16,8 @@
           "google": {
             "ok": true,
             "rating": 3.6,
-            "rating_count": 459,
-            "rating_count_text": "459 reviews",
+            "rating_count": 460,
+            "rating_count_text": "460 reviews",
             "title": "Frontier City",
             "error": null
           },
@@ -198,8 +198,8 @@
           "google": {
             "ok": true,
             "rating": 3.0,
-            "rating_count": 459,
-            "rating_count_text": "459 reseñas",
+            "rating_count": 460,
+            "rating_count_text": "460 reseñas",
             "title": "Frontier City",
             "error": null
           },
@@ -224,8 +224,8 @@
           "google": {
             "ok": true,
             "rating": 3.5,
-            "rating_count": 459,
-            "rating_count_text": "459 avaliações",
+            "rating_count": 460,
+            "rating_count_text": "460 avaliações",
             "title": "Frontier City",
             "error": null
           },
@@ -276,8 +276,8 @@
           "google": {
             "ok": true,
             "rating": 4.3,
-            "rating_count": 459,
-            "rating_count_text": "459 ulasan",
+            "rating_count": 460,
+            "rating_count_text": "460 ulasan",
             "title": "Frontier City",
             "error": null
           },
@@ -302,8 +302,8 @@
           "google": {
             "ok": true,
             "rating": 4.3,
-            "rating_count": 459,
-            "rating_count_text": "459 reviews",
+            "rating_count": 460,
+            "rating_count_text": "460 reviews",
             "title": "Frontier City",
             "error": null
           },
@@ -328,8 +328,8 @@
           "google": {
             "ok": true,
             "rating": 2.4,
-            "rating_count": 459,
-            "rating_count_text": "Відгуки: 459",
+            "rating_count": 460,
+            "rating_count_text": "Відгуки: 460",
             "title": "Frontier City",
             "error": null
           },
@@ -354,8 +354,8 @@
           "google": {
             "ok": true,
             "rating": 3.6,
-            "rating_count": 459,
-            "rating_count_text": "Отзывы: 459",
+            "rating_count": 460,
+            "rating_count_text": "Отзывы: 460",
             "title": "Frontier City",
             "error": null
           },
@@ -8217,7 +8217,7 @@
           "apple_url": "https://apps.apple.com/my/app/war-and-order/id1071744151",
           "google": {
             "ok": true,
-            "rating": 4.2,
+            "rating": 4.1,
             "rating_count": 539000,
             "rating_count_text": "539K reviews",
             "title": "War and Order",
@@ -9898,6 +9898,6 @@
     "apple_total": 374
   },
   "errors": [],
-  "finished_at": "2026-12-11T11:47:06+08:00",
-  "duration_seconds": 668.2
+  "finished_at": "2026-12-11T13:44:17+08:00",
+  "duration_seconds": 792.9
 }
