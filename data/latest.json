@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-11T21:33:40+08:00",
+  "fetched_at": "2026-12-12T01:31:47+08:00",
   "games": {
     "frontier": {
       "name": "Frontier City",
@@ -16,8 +16,8 @@
           "google": {
             "ok": true,
             "rating": 3.6,
-            "rating_count": 460,
-            "rating_count_text": "460 reviews",
+            "rating_count": 461,
+            "rating_count_text": "461 reviews",
             "title": "Frontier City",
             "error": null
           },
@@ -120,8 +120,8 @@
           "google": {
             "ok": true,
             "rating": 2.4,
-            "rating_count": 460,
-            "rating_count_text": "460 Rezensionen",
+            "rating_count": 461,
+            "rating_count_text": "461 Rezensionen",
             "title": "Frontier City",
             "error": null
           },
@@ -146,8 +146,8 @@
           "google": {
             "ok": true,
             "rating": 2.5,
-            "rating_count": 460,
-            "rating_count_text": "460 avis",
+            "rating_count": 461,
+            "rating_count_text": "461 avis",
             "title": "Frontier City",
             "error": null
           },
@@ -172,8 +172,8 @@
           "google": {
             "ok": true,
             "rating": 3.0,
-            "rating_count": 460,
-            "rating_count_text": "460 reseñas",
+            "rating_count": 461,
+            "rating_count_text": "461 reseñas",
             "title": "Frontier City",
             "error": null
           },
@@ -198,8 +198,8 @@
           "google": {
             "ok": true,
             "rating": 3.0,
-            "rating_count": 460,
-            "rating_count_text": "460 reseñas",
+            "rating_count": 461,
+            "rating_count_text": "461 reseñas",
             "title": "Frontier City",
             "error": null
           },
@@ -224,8 +224,8 @@
           "google": {
             "ok": true,
             "rating": 3.5,
-            "rating_count": 460,
-            "rating_count_text": "460 avaliações",
+            "rating_count": 461,
+            "rating_count_text": "461 avaliações",
             "title": "Frontier City",
             "error": null
           },
@@ -250,8 +250,8 @@
           "google": {
             "ok": true,
             "rating": 3.2,
-            "rating_count": 460,
-            "rating_count_text": "460 reviews",
+            "rating_count": 461,
+            "rating_count_text": "461 reviews",
             "title": "Frontier City",
             "error": null
           },
@@ -276,8 +276,8 @@
           "google": {
             "ok": true,
             "rating": 4.3,
-            "rating_count": 460,
-            "rating_count_text": "460 ulasan",
+            "rating_count": 461,
+            "rating_count_text": "461 ulasan",
             "title": "Frontier City",
             "error": null
           },
@@ -302,8 +302,8 @@
           "google": {
             "ok": true,
             "rating": 4.3,
-            "rating_count": 460,
-            "rating_count_text": "460 reviews",
+            "rating_count": 461,
+            "rating_count_text": "461 reviews",
             "title": "Frontier City",
             "error": null
           },
@@ -328,8 +328,8 @@
           "google": {
             "ok": true,
             "rating": 2.4,
-            "rating_count": 460,
-            "rating_count_text": "Відгуки: 460",
+            "rating_count": 461,
+            "rating_count_text": "Відгуки: 461",
             "title": "Frontier City",
             "error": null
           },
@@ -354,8 +354,8 @@
           "google": {
             "ok": true,
             "rating": 3.6,
-            "rating_count": 460,
-            "rating_count_text": "Отзывы: 460",
+            "rating_count": 461,
+            "rating_count_text": "Отзывы: 461",
             "title": "Frontier City",
             "error": null
           },
@@ -879,8 +879,8 @@
         "google": {
           "ok": true,
           "rating": 3.9,
-          "rating_count": 47,
-          "rating_count_text": "Отзывы: 47",
+          "rating_count": 48,
+          "rating_count_text": "Отзывы: 48",
           "title": "Vice Throne",
           "error": null
         },
@@ -9898,6 +9898,6 @@
     "apple_total": 374
   },
   "errors": [],
-  "finished_at": "2026-12-11T21:33:40+08:00",
-  "duration_seconds": 677.8
+  "finished_at": "2026-12-12T01:31:47+08:00",
+  "duration_seconds": 781.0
 }
