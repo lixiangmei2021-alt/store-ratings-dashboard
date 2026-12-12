@@ -1,11 +1,17 @@
 {
-  "checked_at": "2026-12-12T17:30:54+08:00",
-  "data_updated_at": "2026-12-12T17:27:15+08:00",
-  "duration_seconds": 218.6,
+  "checked_at": "2026-12-12T18:33:35+08:00",
+  "data_updated_at": "2026-12-12T18:29:13+08:00",
+  "duration_seconds": 261.6,
   "ok": true,
   "links_checked": 760,
   "live_pages_checked": 754,
   "page_rows_checked": 380,
   "errors": [],
-  "warnings": []
+  "warnings": [
+    "Vice Throne US Google Play 评价条数已变化：表内 395，实际 396",
+    "Vice Throne ES Google Play 评价条数已变化：表内 395，实际 396",
+    "Vice Throne MO Google Play 评价条数已变化：表内 395，实际 396",
+    "Vice Throne UA Google Play 评价条数已变化：表内 395，实际 396",
+    "War and Order ZM App Store 页面未解析到评分，改用接口核对"
+  ]
 }

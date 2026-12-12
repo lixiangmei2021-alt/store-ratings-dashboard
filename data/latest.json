@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-12T17:27:15+08:00",
+  "fetched_at": "2026-12-12T18:29:13+08:00",
   "games": {
     "frontier": {
       "name": "Frontier City",
@@ -436,8 +436,8 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 395,
-            "rating_count_text": "395 reviews",
+            "rating_count": 396,
+            "rating_count_text": "396 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -514,8 +514,8 @@
           "google": {
             "ok": true,
             "rating": 3.5,
-            "rating_count": 395,
-            "rating_count_text": "395 reviews",
+            "rating_count": 396,
+            "rating_count_text": "396 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -540,8 +540,8 @@
           "google": {
             "ok": true,
             "rating": 4.3,
-            "rating_count": 395,
-            "rating_count_text": "395 reviews",
+            "rating_count": 396,
+            "rating_count_text": "396 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -566,8 +566,8 @@
           "google": {
             "ok": true,
             "rating": 4.1,
-            "rating_count": 395,
-            "rating_count_text": "395 Rezensionen",
+            "rating_count": 396,
+            "rating_count_text": "396 Rezensionen",
             "title": "Vice Throne",
             "error": null
           },
@@ -592,8 +592,8 @@
           "google": {
             "ok": true,
             "rating": 4.1,
-            "rating_count": 395,
-            "rating_count_text": "395 avis",
+            "rating_count": 396,
+            "rating_count_text": "396 avis",
             "title": "Vice Throne",
             "error": null
           },
@@ -644,8 +644,8 @@
           "google": {
             "ok": true,
             "rating": 3.9,
-            "rating_count": 395,
-            "rating_count_text": "395 reseñas",
+            "rating_count": 396,
+            "rating_count_text": "396 reseñas",
             "title": "Vice Throne",
             "error": null
           },
@@ -670,8 +670,8 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 395,
-            "rating_count_text": "395 avaliações",
+            "rating_count": 396,
+            "rating_count_text": "396 avaliações",
             "title": "Vice Throne",
             "error": null
           },
@@ -696,8 +696,8 @@
           "google": {
             "ok": true,
             "rating": 3.7,
-            "rating_count": 395,
-            "rating_count_text": "395 件のレビュー",
+            "rating_count": 396,
+            "rating_count_text": "396 件のレビュー",
             "title": "Vice Throne",
             "error": null
           },
@@ -722,8 +722,8 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 395,
-            "rating_count_text": "리뷰 395개",
+            "rating_count": 396,
+            "rating_count_text": "리뷰 396개",
             "title": "Vice Throne",
             "error": null
           },
@@ -748,8 +748,8 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 395,
-            "rating_count_text": "395則評論",
+            "rating_count": 396,
+            "rating_count_text": "396則評論",
             "title": "Vice Throne",
             "error": null
           },
@@ -9830,9 +9830,9 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 4.1,
+            "rating": 4.05556,
             "rating_count": 18,
-            "rating_source": "app_store_page",
+            "rating_source": "itunes_lookup",
             "track_id": 1071744151,
             "track_name": "War and Order",
             "bundle_id": "com.camelgames.superking",
@@ -9898,6 +9898,6 @@
     "apple_total": 374
   },
   "errors": [],
-  "finished_at": "2026-12-12T17:27:15+08:00",
-  "duration_seconds": 635.1
+  "finished_at": "2026-12-12T18:29:13+08:00",
+  "duration_seconds": 737.1
 }
