@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-13T05:08:16+08:00",
+  "fetched_at": "2026-12-13T11:52:37+08:00",
   "games": {
     "frontier": {
       "name": "Frontier City",
@@ -16,8 +16,8 @@
           "google": {
             "ok": true,
             "rating": 3.6,
-            "rating_count": 463,
-            "rating_count_text": "463 reviews",
+            "rating_count": 464,
+            "rating_count_text": "464 reviews",
             "title": "Frontier City",
             "error": null
           },
@@ -120,8 +120,8 @@
           "google": {
             "ok": true,
             "rating": 2.3,
-            "rating_count": 463,
-            "rating_count_text": "463 Rezensionen",
+            "rating_count": 464,
+            "rating_count_text": "464 Rezensionen",
             "title": "Frontier City",
             "error": null
           },
@@ -146,8 +146,8 @@
           "google": {
             "ok": true,
             "rating": 2.5,
-            "rating_count": 463,
-            "rating_count_text": "463 avis",
+            "rating_count": 464,
+            "rating_count_text": "464 avis",
             "title": "Frontier City",
             "error": null
           },
@@ -172,8 +172,8 @@
           "google": {
             "ok": true,
             "rating": 3.0,
-            "rating_count": 463,
-            "rating_count_text": "463 reseñas",
+            "rating_count": 464,
+            "rating_count_text": "464 reseñas",
             "title": "Frontier City",
             "error": null
           },
@@ -198,8 +198,8 @@
           "google": {
             "ok": true,
             "rating": 3.0,
-            "rating_count": 463,
-            "rating_count_text": "463 reseñas",
+            "rating_count": 464,
+            "rating_count_text": "464 reseñas",
             "title": "Frontier City",
             "error": null
           },
@@ -224,8 +224,8 @@
           "google": {
             "ok": true,
             "rating": 3.5,
-            "rating_count": 463,
-            "rating_count_text": "463 avaliações",
+            "rating_count": 464,
+            "rating_count_text": "464 avaliações",
             "title": "Frontier City",
             "error": null
           },
@@ -250,8 +250,8 @@
           "google": {
             "ok": true,
             "rating": 3.2,
-            "rating_count": 463,
-            "rating_count_text": "463 reviews",
+            "rating_count": 464,
+            "rating_count_text": "464 reviews",
             "title": "Frontier City",
             "error": null
           },
@@ -276,8 +276,8 @@
           "google": {
             "ok": true,
             "rating": 4.3,
-            "rating_count": 463,
-            "rating_count_text": "463 ulasan",
+            "rating_count": 464,
+            "rating_count_text": "464 ulasan",
             "title": "Frontier City",
             "error": null
           },
@@ -302,8 +302,8 @@
           "google": {
             "ok": true,
             "rating": 4.3,
-            "rating_count": 463,
-            "rating_count_text": "463 reviews",
+            "rating_count": 464,
+            "rating_count_text": "464 reviews",
             "title": "Frontier City",
             "error": null
           },
@@ -328,8 +328,8 @@
           "google": {
             "ok": true,
             "rating": 2.4,
-            "rating_count": 463,
-            "rating_count_text": "Відгуки: 463",
+            "rating_count": 464,
+            "rating_count_text": "Відгуки: 464",
             "title": "Frontier City",
             "error": null
           },
@@ -354,8 +354,8 @@
           "google": {
             "ok": true,
             "rating": 3.6,
-            "rating_count": 463,
-            "rating_count_text": "Отзывы: 463",
+            "rating_count": 464,
+            "rating_count_text": "Отзывы: 464",
             "title": "Frontier City",
             "error": null
           },
@@ -409,9 +409,9 @@
           "apple_url": "https://apps.apple.com/us/app/vice-throne/id6798176762",
           "google": {
             "ok": true,
-            "rating": 4.2,
-            "rating_count": 403,
-            "rating_count_text": "403 reviews",
+            "rating": 4.3,
+            "rating_count": 406,
+            "rating_count_text": "406 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -436,8 +436,8 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 403,
-            "rating_count_text": "403 reviews",
+            "rating_count": 406,
+            "rating_count_text": "406 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -514,8 +514,8 @@
           "google": {
             "ok": true,
             "rating": 3.5,
-            "rating_count": 403,
-            "rating_count_text": "403 reviews",
+            "rating_count": 406,
+            "rating_count_text": "406 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -540,8 +540,8 @@
           "google": {
             "ok": true,
             "rating": 4.3,
-            "rating_count": 403,
-            "rating_count_text": "403 reviews",
+            "rating_count": 406,
+            "rating_count_text": "406 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -566,8 +566,8 @@
           "google": {
             "ok": true,
             "rating": 4.1,
-            "rating_count": 403,
-            "rating_count_text": "403 Rezensionen",
+            "rating_count": 406,
+            "rating_count_text": "406 Rezensionen",
             "title": "Vice Throne",
             "error": null
           },
@@ -592,8 +592,8 @@
           "google": {
             "ok": true,
             "rating": 4.1,
-            "rating_count": 403,
-            "rating_count_text": "403 avis",
+            "rating_count": 406,
+            "rating_count_text": "406 avis",
             "title": "Vice Throne",
             "error": null
           },
@@ -618,8 +618,8 @@
           "google": {
             "ok": true,
             "rating": 4.6,
-            "rating_count": 403,
-            "rating_count_text": "403 reseñas",
+            "rating_count": 406,
+            "rating_count_text": "406 reseñas",
             "title": "Vice Throne",
             "error": null
           },
@@ -644,8 +644,8 @@
           "google": {
             "ok": true,
             "rating": 3.9,
-            "rating_count": 403,
-            "rating_count_text": "403 reseñas",
+            "rating_count": 406,
+            "rating_count_text": "406 reseñas",
             "title": "Vice Throne",
             "error": null
           },
@@ -670,8 +670,8 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 403,
-            "rating_count_text": "403 avaliações",
+            "rating_count": 406,
+            "rating_count_text": "406 avaliações",
             "title": "Vice Throne",
             "error": null
           },
@@ -696,8 +696,8 @@
           "google": {
             "ok": true,
             "rating": 3.7,
-            "rating_count": 403,
-            "rating_count_text": "403 件のレビュー",
+            "rating_count": 406,
+            "rating_count_text": "406 件のレビュー",
             "title": "Vice Throne",
             "error": null
           },
@@ -722,8 +722,8 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 403,
-            "rating_count_text": "리뷰 403개",
+            "rating_count": 406,
+            "rating_count_text": "리뷰 406개",
             "title": "Vice Throne",
             "error": null
           },
@@ -747,9 +747,9 @@
           "apple_url": "https://apps.apple.com/tw/app/vice-throne/id6798176762",
           "google": {
             "ok": true,
-            "rating": 4.2,
-            "rating_count": 403,
-            "rating_count_text": "403則評論",
+            "rating": 4.0,
+            "rating_count": 406,
+            "rating_count_text": "406則評論",
             "title": "Vice Throne",
             "error": null
           },
@@ -800,8 +800,8 @@
           "google": {
             "ok": true,
             "rating": 4.8,
-            "rating_count": 403,
-            "rating_count_text": "403則評論",
+            "rating_count": 406,
+            "rating_count_text": "406則評論",
             "title": "Vice Throne",
             "error": null
           },
@@ -826,8 +826,8 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 403,
-            "rating_count_text": "Відгуки: 403",
+            "rating_count": 406,
+            "rating_count_text": "Відгуки: 406",
             "title": "Vice Throne",
             "error": null
           },
@@ -1463,7 +1463,7 @@
             "ok": true,
             "available": true,
             "rating": 4.0,
-            "rating_count": 3041,
+            "rating_count": 3042,
             "rating_source": "app_store_page",
             "track_id": 1376515087,
             "track_name": "Age of Origins:Tower Defense",
@@ -1801,7 +1801,7 @@
             "ok": true,
             "available": true,
             "rating": 4.1,
-            "rating_count": 833,
+            "rating_count": 832,
             "rating_source": "app_store_page",
             "track_id": 1376515087,
             "track_name": "Age of Origins:Tower Defense",
@@ -4895,7 +4895,7 @@
             "ok": true,
             "available": true,
             "rating": 4.4,
-            "rating_count": 7234,
+            "rating_count": 7235,
             "rating_source": "app_store_page",
             "track_id": 1376515087,
             "track_name": "Age of Origins:Tower Defense",
@@ -4947,7 +4947,7 @@
             "ok": true,
             "available": true,
             "rating": 4.4,
-            "rating_count": 6407,
+            "rating_count": 6408,
             "rating_source": "app_store_page",
             "track_id": 1376515087,
             "track_name": "Age of Origins:Tower Defense",
@@ -4999,7 +4999,7 @@
             "ok": true,
             "available": true,
             "rating": 4.4,
-            "rating_count": 2739,
+            "rating_count": 2740,
             "rating_source": "app_store_page",
             "track_id": 1376515087,
             "track_name": "Age of Origins:Tower Defense",
@@ -5077,7 +5077,7 @@
             "ok": true,
             "available": true,
             "rating": 4.2,
-            "rating_count": 62225,
+            "rating_count": 62226,
             "rating_source": "app_store_page",
             "track_id": 1376515087,
             "track_name": "Age of Origins:Tower Defense",
@@ -5969,7 +5969,7 @@
             "ok": true,
             "available": true,
             "rating": 4.6,
-            "rating_count": 3467,
+            "rating_count": 3466,
             "rating_source": "app_store_page",
             "track_id": 1071744151,
             "track_name": "War and Order",
@@ -9571,7 +9571,7 @@
             "ok": true,
             "available": true,
             "rating": 4.5,
-            "rating_count": 49094,
+            "rating_count": 49093,
             "rating_source": "app_store_page",
             "track_id": 1071744151,
             "track_name": "War and Order",
@@ -9880,7 +9880,7 @@
           "ok": true,
           "available": true,
           "rating": 4.2,
-          "rating_count": 9279,
+          "rating_count": 9278,
           "rating_source": "app_store_page",
           "track_id": 1071744151,
           "track_name": "War and Order",
@@ -9898,6 +9898,6 @@
     "apple_total": 374
   },
   "errors": [],
-  "finished_at": "2026-12-13T05:08:16+08:00",
-  "duration_seconds": 742.0
+  "finished_at": "2026-12-13T11:52:37+08:00",
+  "duration_seconds": 617.6
 }
