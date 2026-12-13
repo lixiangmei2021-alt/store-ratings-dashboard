@@ -1,11 +1,19 @@
 {
-  "checked_at": "2026-12-13T11:55:09+08:00",
-  "data_updated_at": "2026-12-13T11:52:37+08:00",
-  "duration_seconds": 152.3,
+  "checked_at": "2026-12-13T14:14:06+08:00",
+  "data_updated_at": "2026-12-13T14:08:55+08:00",
+  "duration_seconds": 310.5,
   "ok": true,
   "links_checked": 760,
   "live_pages_checked": 754,
   "page_rows_checked": 380,
   "errors": [],
-  "warnings": []
+  "warnings": [
+    "Frontier City ID Google Play 评价条数已变化：表内 464，实际 463",
+    "Frontier City BY Google Play 评价条数已变化：表内 464，实际 463",
+    "Vice Throne CA Google Play 评价条数已变化：表内 407，实际 408",
+    "Vice Throne FR Google Play 评价条数已变化：表内 407，实际 408",
+    "Vice Throne ES Google Play 评价条数已变化：表内 407，实际 408",
+    "Vice Throne BR Google Play 评价条数已变化：表内 407，实际 408",
+    "Vice Throne KR Google Play 评价条数已变化：表内 407，实际 408"
+  ]
 }
