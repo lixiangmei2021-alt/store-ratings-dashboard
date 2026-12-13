@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-13T14:08:55+08:00",
+  "fetched_at": "2026-12-13T17:51:39+08:00",
   "games": {
     "frontier": {
       "name": "Frontier City",
@@ -16,8 +16,8 @@
           "google": {
             "ok": true,
             "rating": 3.6,
-            "rating_count": 464,
-            "rating_count_text": "464 reviews",
+            "rating_count": 463,
+            "rating_count_text": "463 reviews",
             "title": "Frontier City",
             "error": null
           },
@@ -120,8 +120,8 @@
           "google": {
             "ok": true,
             "rating": 2.3,
-            "rating_count": 464,
-            "rating_count_text": "464 Rezensionen",
+            "rating_count": 463,
+            "rating_count_text": "463 Rezensionen",
             "title": "Frontier City",
             "error": null
           },
@@ -146,8 +146,8 @@
           "google": {
             "ok": true,
             "rating": 2.5,
-            "rating_count": 464,
-            "rating_count_text": "464 avis",
+            "rating_count": 463,
+            "rating_count_text": "463 avis",
             "title": "Frontier City",
             "error": null
           },
@@ -172,8 +172,8 @@
           "google": {
             "ok": true,
             "rating": 3.0,
-            "rating_count": 464,
-            "rating_count_text": "464 reseñas",
+            "rating_count": 463,
+            "rating_count_text": "463 reseñas",
             "title": "Frontier City",
             "error": null
           },
@@ -198,8 +198,8 @@
           "google": {
             "ok": true,
             "rating": 3.0,
-            "rating_count": 464,
-            "rating_count_text": "464 reseñas",
+            "rating_count": 463,
+            "rating_count_text": "463 reseñas",
             "title": "Frontier City",
             "error": null
           },
@@ -223,9 +223,9 @@
           "apple_url": "https://apps.apple.com/br/app/frontier-city/id6751943304",
           "google": {
             "ok": true,
-            "rating": 3.5,
-            "rating_count": 464,
-            "rating_count_text": "464 avaliações",
+            "rating": 3.4,
+            "rating_count": 463,
+            "rating_count_text": "463 avaliações",
             "title": "Frontier City",
             "error": null
           },
@@ -250,8 +250,8 @@
           "google": {
             "ok": true,
             "rating": 3.2,
-            "rating_count": 464,
-            "rating_count_text": "464 reviews",
+            "rating_count": 463,
+            "rating_count_text": "463 reviews",
             "title": "Frontier City",
             "error": null
           },
@@ -276,8 +276,8 @@
           "google": {
             "ok": true,
             "rating": 4.3,
-            "rating_count": 464,
-            "rating_count_text": "464 ulasan",
+            "rating_count": 463,
+            "rating_count_text": "463 ulasan",
             "title": "Frontier City",
             "error": null
           },
@@ -302,8 +302,8 @@
           "google": {
             "ok": true,
             "rating": 4.3,
-            "rating_count": 464,
-            "rating_count_text": "464 reviews",
+            "rating_count": 463,
+            "rating_count_text": "463 reviews",
             "title": "Frontier City",
             "error": null
           },
@@ -328,8 +328,8 @@
           "google": {
             "ok": true,
             "rating": 2.4,
-            "rating_count": 464,
-            "rating_count_text": "Відгуки: 464",
+            "rating_count": 463,
+            "rating_count_text": "Відгуки: 463",
             "title": "Frontier City",
             "error": null
           },
@@ -354,8 +354,8 @@
           "google": {
             "ok": true,
             "rating": 3.6,
-            "rating_count": 464,
-            "rating_count_text": "Отзывы: 464",
+            "rating_count": 463,
+            "rating_count_text": "Отзывы: 463",
             "title": "Frontier City",
             "error": null
           },
@@ -410,8 +410,8 @@
           "google": {
             "ok": true,
             "rating": 4.3,
-            "rating_count": 407,
-            "rating_count_text": "407 reviews",
+            "rating_count": 408,
+            "rating_count_text": "408 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -436,8 +436,8 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 407,
-            "rating_count_text": "407 reviews",
+            "rating_count": 408,
+            "rating_count_text": "408 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -514,8 +514,8 @@
           "google": {
             "ok": true,
             "rating": 3.5,
-            "rating_count": 407,
-            "rating_count_text": "407 reviews",
+            "rating_count": 408,
+            "rating_count_text": "408 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -540,8 +540,8 @@
           "google": {
             "ok": true,
             "rating": 4.3,
-            "rating_count": 407,
-            "rating_count_text": "407 reviews",
+            "rating_count": 408,
+            "rating_count_text": "408 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -566,8 +566,8 @@
           "google": {
             "ok": true,
             "rating": 4.1,
-            "rating_count": 407,
-            "rating_count_text": "407 Rezensionen",
+            "rating_count": 408,
+            "rating_count_text": "408 Rezensionen",
             "title": "Vice Throne",
             "error": null
           },
@@ -592,8 +592,8 @@
           "google": {
             "ok": true,
             "rating": 4.1,
-            "rating_count": 407,
-            "rating_count_text": "407 avis",
+            "rating_count": 408,
+            "rating_count_text": "408 avis",
             "title": "Vice Throne",
             "error": null
           },
@@ -618,8 +618,8 @@
           "google": {
             "ok": true,
             "rating": 4.6,
-            "rating_count": 407,
-            "rating_count_text": "407 reseñas",
+            "rating_count": 408,
+            "rating_count_text": "408 reseñas",
             "title": "Vice Throne",
             "error": null
           },
@@ -644,8 +644,8 @@
           "google": {
             "ok": true,
             "rating": 3.9,
-            "rating_count": 407,
-            "rating_count_text": "407 reseñas",
+            "rating_count": 408,
+            "rating_count_text": "408 reseñas",
             "title": "Vice Throne",
             "error": null
           },
@@ -670,8 +670,8 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 407,
-            "rating_count_text": "407 avaliações",
+            "rating_count": 408,
+            "rating_count_text": "408 avaliações",
             "title": "Vice Throne",
             "error": null
           },
@@ -696,8 +696,8 @@
           "google": {
             "ok": true,
             "rating": 3.7,
-            "rating_count": 407,
-            "rating_count_text": "407 件のレビュー",
+            "rating_count": 408,
+            "rating_count_text": "408 件のレビュー",
             "title": "Vice Throne",
             "error": null
           },
@@ -722,8 +722,8 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 407,
-            "rating_count_text": "리뷰 407개",
+            "rating_count": 408,
+            "rating_count_text": "리뷰 408개",
             "title": "Vice Throne",
             "error": null
           },
@@ -748,8 +748,8 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 407,
-            "rating_count_text": "407則評論",
+            "rating_count": 408,
+            "rating_count_text": "408則評論",
             "title": "Vice Throne",
             "error": null
           },
@@ -800,8 +800,8 @@
           "google": {
             "ok": true,
             "rating": 4.8,
-            "rating_count": 407,
-            "rating_count_text": "407則評論",
+            "rating_count": 408,
+            "rating_count_text": "408則評論",
             "title": "Vice Throne",
             "error": null
           },
@@ -826,8 +826,8 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 407,
-            "rating_count_text": "Відгуки: 407",
+            "rating_count": 408,
+            "rating_count_text": "Відгуки: 408",
             "title": "Vice Throne",
             "error": null
           },
@@ -9898,6 +9898,6 @@
     "apple_total": 374
   },
   "errors": [],
-  "finished_at": "2026-12-13T14:08:55+08:00",
-  "duration_seconds": 764.2
+  "finished_at": "2026-12-13T17:51:39+08:00",
+  "duration_seconds": 644.9
 }
