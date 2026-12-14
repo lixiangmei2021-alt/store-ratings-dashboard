@@ -181,11 +181,12 @@ function renderErrors(){
 }
 function renderMeta(){
   const m=DATA.metrics||{};const ok=(m.google_ok===m.google_total)&&(m.apple_ok===m.apple_total);
+  const scopeText=DATA.update_scope==='major'?'本轮重点地区':'本轮全部地区';
   document.getElementById('meta').innerHTML =
     '<span class="pill"><span class="dot'+(ok?'':' warn')+'"></span>最近更新 '+fmtTime(DATA.updated_at)+'</span>'+
-    '<span class="pill">自动刷新 · 每 4 小时</span>'+
-    '<span class="pill">Google Play '+(m.google_ok||0)+'/'+(m.google_total||0)+'</span>'+
-    '<span class="pill">App Store '+(m.apple_ok||0)+'/'+(m.apple_total||0)+'</span>'+
+    '<span class="pill">自动更新 · 大国每 4 小时；AOO/WAO 全地区每日 12:00</span>'+
+    '<span class="pill">'+scopeText+' · Google Play '+(m.google_ok||0)+'/'+(m.google_total||0)+'</span>'+
+    '<span class="pill">'+scopeText+' · App Store '+(m.apple_ok||0)+'/'+(m.apple_total||0)+'</span>'+
     '<span class="pill" id="selfcheckPill" title="逐条核对地区链接与线上实时评分">自检 …</span>';
   document.getElementById('xlsx').href=encodeURIComponent(DATA.xlsx_file);
 }
@@ -198,7 +199,8 @@ async function loadSelfCheck(){
     const info=await response.json();
     if(info.ok){
       pill.innerHTML='<span class="dot"></span>自检通过 '+fmtTime(info.checked_at).slice(-5);
-      pill.title='已核对链接 '+(info.links_checked||0)+' 条、线上页面 '+(info.live_pages_checked||0)+' 个、页面数据 '+(info.page_rows_checked||0)+' 行，全部一致。';
+      const scopeText=info.scope==='staged'?'重点地区评分与链接通过后，继续核对 AOO/WAO 小国链接。':(info.scope==='major'?'已核对各产品重点地区链接与评分。':'已核对全部地区链接与评分。');
+      pill.title=scopeText+' 链接 '+(info.links_checked||0)+' 条、线上页面 '+(info.live_pages_checked||0)+' 个、页面数据 '+(info.page_rows_checked||0)+' 行，全部一致。';
     }else{
       const errors=info.errors||[];
       pill.innerHTML='<span class="dot warn"></span>自检异常 '+errors.length+' 项';
@@ -219,7 +221,8 @@ const PRIORITY_MARKETS={
   wao:['US','UK','JP','KR','TW','HK','CA','AU','DE','FR','BR','IN','RU']
 };
 function productRowHtml(r){
-  return `<tr><td><span class="country">${esc(r.country)}</span><span class="cn">${esc(r.country_name)}</span></td><td>${ratingHtml(r.google_rating,r.google_count,'',r.google_stale,r.google_change)}</td><td>${ratingHtml(r.ios_rating,r.ios_count,'ios',r.ios_stale,r.ios_change)}</td><td><div class="links">${r.google_unavailable?'<span class="unavailable">Google Play 不可用</span>':`<a class="mini" target="_blank" rel="noopener" href="${esc(r.google_url)}">Google Play</a>`}${r.ios_unavailable?'<span class="unavailable">App Store 不可用</span>':`<a class="mini" target="_blank" rel="noopener" href="${esc(r.apple_url)}">App Store</a>`}</div></td></tr>`;
+  const updated=r.rating_updated_at?'评分最近更新：'+fmtTime(r.rating_updated_at):'';
+  return `<tr><td><span class="country" title="${esc(updated)}">${esc(r.country)}</span><span class="cn">${esc(r.country_name)}</span></td><td>${ratingHtml(r.google_rating,r.google_count,'',r.google_stale,r.google_change)}</td><td>${ratingHtml(r.ios_rating,r.ios_count,'ios',r.ios_stale,r.ios_change)}</td><td><div class="links">${r.google_unavailable?'<span class="unavailable">Google Play 不可用</span>':`<a class="mini" target="_blank" rel="noopener" href="${esc(r.google_url)}">Google Play</a>`}${r.ios_unavailable?'<span class="unavailable">App Store 不可用</span>':`<a class="mini" target="_blank" rel="noopener" href="${esc(r.apple_url)}">App Store</a>`}</div></td></tr>`;
 }
 function renderProducts(){
   document.getElementById('products').innerHTML=(DATA.products||[]).map(p=>{

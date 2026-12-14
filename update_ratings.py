@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 import html
+import argparse
+import copy
 import json
 import logging
 import os
@@ -26,7 +28,7 @@ STATUS_JSON = DATA_DIR / "status.json"
 DASHBOARD = ROOT / os.environ.get("DASHBOARD_NAME", "index.html")
 LATEST_XLSX = ROOT / "商店评分汇总_latest.xlsx"
 VERSION_JSON = ROOT / "version.json"
-PAGE_VERSION = "2026-12-09.5"
+PAGE_VERSION = "2026-12-14.1"
 TZ = ZoneInfo("Asia/Shanghai")
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -90,6 +92,23 @@ for game in GAMES:
     market_settings = MARKET_CONFIG.get("games", {}).get(game["key"])
     if market_settings:
         game.update(market_settings)
+
+PRIORITY_MARKETS = {
+    "aoo": ["US", "UK", "JP", "KR", "TW", "HK", "CA", "AU", "DE", "FR", "BR", "IN", "RU"],
+    "wao": ["US", "UK", "JP", "KR", "TW", "HK", "CA", "AU", "DE", "FR", "BR", "IN", "RU"],
+}
+
+
+def countries_for_scope(game: dict, scope: str) -> list[str]:
+    countries = list(game["countries"])
+    priority = PRIORITY_MARKETS.get(game["key"], countries)
+    if scope == "all":
+        return countries
+    if scope == "major":
+        return [cc for cc in countries if cc in priority]
+    if scope == "minor":
+        return [cc for cc in countries if cc not in priority]
+    raise ValueError(f"未知市场范围：{scope}")
 
 GL = {"UK": "GB"}
 HL = {
@@ -427,26 +446,49 @@ def scrape_apple_rating(game: dict, cc: str, result: dict, logger: logging.Logge
     return a_rec
 
 
-def scrape(logger: logging.Logger) -> dict:
+def scrape(logger: logging.Logger, scope: str = "all", previous: dict | None = None) -> dict:
+    previous = previous or {}
+    if scope == "major" and not previous.get("games"):
+        raise RuntimeError("首次数据抓取必须使用 --scope all，先建立完整地区基线")
     started = now_local()
     result = {
         "version": 1,
         "fetched_at": started.isoformat(timespec="seconds"),
+        "update_scope": scope,
+        "update_schedule_note": (
+            "本轮更新各产品重点地区；AOO 与 WAO 其他地区每天 12:00 更新"
+            if scope == "major"
+            else "本轮更新全部上架地区"
+        ),
         "games": {},
         "metrics": {"google_ok": 0, "google_total": 0, "apple_ok": 0, "apple_total": 0},
         "errors": [],
     }
     for game in GAMES:
+        target_countries = countries_for_scope(game, scope)
+        target_set = set(target_countries)
+        old_game = (previous.get("games") or {}).get(game["key"]) or {}
+        preserved_countries = {}
+        if scope == "major":
+            for cc in game["countries"]:
+                if cc in target_set:
+                    continue
+                old_item = (old_game.get("countries") or {}).get(cc)
+                if not old_item:
+                    raise RuntimeError(f"缺少 {game['name']} {cc} 旧数据，不能执行重点地区增量更新")
+                preserved = copy.deepcopy(old_item)
+                preserved.setdefault("rating_updated_at", previous.get("fetched_at"))
+                preserved_countries[cc] = preserved
         gdata = {
             "name": game["name"],
             "android_id": game["android"],
             "ios_bundle": game["ios_bundle"],
             "ios_id": game["ios_id"],
-            "countries": {},
+            "countries": preserved_countries,
             "ru": {},
         }
         logger.info("开始抓取 %s", game["name"])
-        for cc in game["countries"]:
+        for cc in target_countries:
             if market_available(game, "google", cc):
                 gurl = google_url(game["android"], cc)
                 result["metrics"]["google_total"] += 1
@@ -478,6 +520,7 @@ def scrape(logger: logging.Logger) -> dict:
                 "apple_url": a_url,
                 "google": g_rec,
                 "apple": a_rec,
+                "rating_updated_at": started.isoformat(timespec="seconds"),
             }
             time.sleep(0.2)
 
@@ -508,12 +551,18 @@ def scrape(logger: logging.Logger) -> dict:
             "apple_url": ru_apple_url,
             "google": ru_g,
             "apple": ru_a,
+            "rating_updated_at": started.isoformat(timespec="seconds"),
         }
         result["games"][game["key"]] = gdata
         time.sleep(0.3)
     result["finished_at"] = now_local().isoformat(timespec="seconds")
     result["fetched_at"] = result["finished_at"]
     result["duration_seconds"] = round((now_local() - started).total_seconds(), 1)
+    for game in GAMES:
+        game_data = result["games"][game["key"]]
+        for cc in [*countries_for_scope(game, scope), "RU"]:
+            item = game_data["ru"] if cc == "RU" else game_data["countries"][cc]
+            item["rating_updated_at"] = result["fetched_at"]
     return result
 
 
@@ -862,14 +911,14 @@ def style_workbook(wb: Workbook, changes: dict[str, list[str]], current: dict) -
     metrics = current["metrics"]
     info = [
         ("更新时间", current["fetched_at"][:16].replace("T", " ") + "（Asia/Shanghai）"),
-        ("更新频率", "每 4 小时自动抓取并刷新 Excel 与本地评分看板。"),
+        ("更新频率", "大国每 4 小时更新；AOO 与 WAO 全部上架地区每天 12:00（北京时间）更新。" + current.get("update_schedule_note", "本轮更新全部上架地区")),
         ("Google Play 评分", "取对应国家/地区 Google Play 商店页面公开显示的星级；没有公开地区评分时填“暂无评分”，不使用全球评分或默认评分回退。"),
-        ("App Store 评分", "取 Apple iTunes Lookup 对应国家/地区的平均用户评分；0 条评分时填“暂无评分”。"),
+        ("App Store 评分", "以对应国家/地区 App Store 页面为准；页面无法读取评分时才用 iTunes Lookup 兜底；0 条评分时填“暂无评分”。"),
         ("链接核对", "Google Play 和 App Store 链接逐行对应当前国家/地区：Google Play 使用对应 gl 参数（UK 使用 GB），App Store 使用对应国家商店路径。"),
         ("抓取状态", f"Google Play {metrics['google_ok']}/{metrics['google_total']}、App Store {metrics['apple_ok']}/{metrics['apple_total']} 成功；失败项会沿用上次数据并在看板中标记。"),
         ("Frontier City", "Android 包名：com.camelgames.xcity（RU：com.camelgames.xcityru）；App Store ID：6751943304。"),
         ("Vice Throne", "Android 包名：com.camelgames.mnnew（RU：com.camelgames.mnnew.ru）；App Store ID：6798176762。"),
-        ("注意事项", "评分会随商店数据更新；没有公开地区评分的地区不能用其他地区或总量推算。本地看板文件：评分看板.html。"),
+        ("注意事项", "未刷新的 AOO/WAO 小国行保留上次值，并保留各地区评分更新时间；没有公开评分时填“暂无评分”。当前看板文件：index.html。"),
     ]
     for row, (label, text) in enumerate(info, start=3):
         a = notes.cell(row, 1, label)
@@ -929,6 +978,7 @@ def compact_snapshot(current: dict, change_items: dict[str, list[dict]]) -> dict
             flat_items.append({**item, "product": key, "product_name": product_name})
     return {
         "at": current["fetched_at"],
+        "update_scope": current.get("update_scope", "all"),
         "changes": len(flat_items),
         "change_items": flat_items,
         "metrics": current["metrics"],
@@ -990,6 +1040,8 @@ def change_summary(change_items: dict[str, list[dict]]) -> int:
 def html_data(current: dict, changes: dict[str, list[str]], history: list[dict], day_path: Path, status: dict, change_items: dict[str, list[dict]]) -> dict:
     payload = {
         "updated_at": current["fetched_at"],
+        "update_scope": current.get("update_scope", "all"),
+        "update_schedule_note": current.get("update_schedule_note", "本轮更新全部上架地区"),
         "metrics": current["metrics"],
         "errors": current.get("errors", []),
         "changes": changes,
@@ -1017,6 +1069,7 @@ def html_data(current: dict, changes: dict[str, list[str]], history: list[dict],
                 "ios_unavailable": not market_available(game, "apple", cc),
                 "google_url": item.get("google_url"),
                 "apple_url": item.get("apple_url"),
+                "rating_updated_at": item.get("rating_updated_at", current["fetched_at"]),
                 "google_stale": bool((item.get("google") or {}).get("stale")),
                 "ios_stale": bool((item.get("apple") or {}).get("stale")),
                 "google_change": change_lookup.get((cc, "google")),
@@ -1053,12 +1106,20 @@ def write_dashboard(payload: dict) -> None:
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser(description="刷新双端商店地区评分")
+    parser.add_argument(
+        "--scope",
+        choices=("major", "all"),
+        default="all",
+        help="major=各产品重点地区；all=全部上架地区",
+    )
+    args = parser.parse_args()
     logger = log_setup()
     started = now_local()
-    logger.info("========== 自动更新开始 ==========")
+    logger.info("========== 自动更新开始（范围：%s）==========", args.scope)
     previous = load_previous()
     try:
-        current = scrape(logger)
+        current = scrape(logger, scope=args.scope, previous=previous)
         metrics = current["metrics"]
         if metrics["google_ok"] == 0 and metrics["apple_ok"] == 0:
             raise RuntimeError("Google Play 与 App Store 全部抓取失败，保留上次结果")
@@ -1078,6 +1139,8 @@ def main() -> int:
         status = {
             "ok": True,
             "updated_at": current["fetched_at"],
+            "update_scope": current.get("update_scope", "all"),
+            "update_schedule_note": current.get("update_schedule_note"),
             "duration_seconds": current.get("duration_seconds"),
             "google_ok": metrics["google_ok"],
             "google_total": metrics["google_total"],
@@ -1089,8 +1152,8 @@ def main() -> int:
         }
         atomic_json(STATUS_JSON, status)
         write_dashboard(html_data(current, changes, history, day_path, status, change_items))
-        logger.info("完成：%s；变化 %s 项；耗时 %.1fs", day_path, change_summary(change_items), current.get("duration_seconds") or 0)
-        print(json.dumps({"ok": True, "xlsx": str(day_path), "dashboard": str(DASHBOARD), "changes": change_summary(change_items), "errors": len(current.get("errors", []))}, ensure_ascii=False))
+        logger.info("完成：%s；范围 %s；变化 %s 项；耗时 %.1fs", day_path, current.get("update_scope"), change_summary(change_items), current.get("duration_seconds") or 0)
+        print(json.dumps({"ok": True, "scope": current.get("update_scope"), "xlsx": str(day_path), "dashboard": str(DASHBOARD), "changes": change_summary(change_items), "errors": len(current.get("errors", []))}, ensure_ascii=False))
         return 0
     except Exception as exc:
         logger.exception("自动更新失败：%s", exc)

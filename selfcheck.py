@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Full self-check for the store ratings dashboard.
+"""Self-check for the store ratings dashboard.
 
-Verifies, for every product and every country:
+Verifies the selected products and countries:
   1. Google Play / App Store URLs are the canonical per-country links.
   2. The links do not redirect to a different storefront.
   3. Ratings and counts embedded in the page match the live store pages.
@@ -12,6 +12,7 @@ Exit code 1 when any hard error is found. Writes data/selfcheck.json.
 from __future__ import annotations
 
 import json
+import argparse
 import re
 import sys
 import time
@@ -134,18 +135,27 @@ def check_apple_link(game: dict, cc: str, item: dict, report: Report) -> str | N
     return url
 
 
-def check_google_live(game: dict, cc: str, item: dict, url: str | None, report: Report) -> None:
+def check_google_live(
+    game: dict,
+    cc: str,
+    item: dict,
+    url: str | None,
+    report: Report,
+    verify_rating: bool = True,
+) -> None:
     if not U.market_available(game, "google", cc) or not url:
         return
     stored = item.get("google") or {}
     stored_rating = U.r1(stored.get("rating"))
     stored_count = stored.get("rating_count")
-    if stored.get("stale"):
+    if verify_rating and stored.get("stale"):
         report.error(f"{game['name']} {cc} Google Play 使用了上次的旧数据")
     body, final_url, error = fetch_page(url)
     report.checked_live += 1
     if body is None:
-        if stored_rating is None:
+        if not verify_rating:
+            report.error(f"{game['name']} {cc} Google Play 链接无法打开（{error}）")
+        elif stored_rating is None:
             report.warn(f"{game['name']} {cc} Google Play 打不开（{error}），表内为暂无评分")
         else:
             report.error(f"{game['name']} {cc} Google Play 打不开（{error}），但表内有评分 {stored_rating}")
@@ -167,11 +177,15 @@ def check_google_live(game: dict, cc: str, item: dict, url: str | None, report: 
             record = U.parse_gplay(body)
             title = (record.get("title") or "").strip()
             suspicious = bool(title) and not any(normalize_name(alias) in normalize_name(title) for alias in title_aliases)
-    if not record.get("ok"):
+    if not record.get("ok") and verify_rating:
         report.error(f"{game['name']} {cc} Google Play 页面解析失败：{record.get('error')}")
         return
     if suspicious:
         report.error(f"{game['name']} {cc} Google Play 链接指向其他应用：{title}")
+        return
+    if not verify_rating:
+        if not title:
+            report.error(f"{game['name']} {cc} Google Play 页面未能确认应用标题")
         return
     live_rating = U.r1(record.get("rating"))
     live_count = record.get("rating_count")
@@ -214,7 +228,14 @@ def apple_page_name(body: bytes) -> str | None:
     return None
 
 
-def check_apple_live(game: dict, cc: str, item: dict, url: str | None, report: Report) -> None:
+def check_apple_live(
+    game: dict,
+    cc: str,
+    item: dict,
+    url: str | None,
+    report: Report,
+    verify_rating: bool = True,
+) -> None:
     if not U.market_available(game, "apple", cc):
         apple = item.get("apple") or {}
         if apple.get("available"):
@@ -227,7 +248,7 @@ def check_apple_live(game: dict, cc: str, item: dict, url: str | None, report: R
     stored = item.get("apple") or {}
     stored_rating = U.r1(stored.get("rating"))
     stored_count = stored.get("rating_count")
-    if stored.get("stale"):
+    if verify_rating and stored.get("stale"):
         report.error(f"{game['name']} {cc} App Store 使用了上次的旧数据")
     expected_cc = U.APPLE_CC.get(cc, cc.lower())
     body = final_url = error = None
@@ -245,7 +266,9 @@ def check_apple_live(game: dict, cc: str, item: dict, url: str | None, report: R
             continue
         break
     if body is None:
-        if stored_rating is None:
+        if not verify_rating:
+            report.error(f"{game['name']} {cc} App Store 链接无法打开（{error}）")
+        elif stored_rating is None:
             report.warn(f"{game['name']} {cc} App Store 打不开（{error}），表内为暂无评分")
         else:
             report.error(f"{game['name']} {cc} App Store 打不开（{error}），但表内有评分 {stored_rating}")
@@ -253,13 +276,17 @@ def check_apple_live(game: dict, cc: str, item: dict, url: str | None, report: R
     segments = [segment for segment in urllib.parse.urlsplit(final_url).path.split("/") if segment]
     is_app_page = len(segments) >= 2 and segments[1] == "app"
     if not is_app_page:
-        report.warn(f"{game['name']} {cc} Apple 返回了非应用页（{final_url}），本次未能在线核验；链接地址本身为该地区地址")
+        report.error(f"{game['name']} {cc} App Store 链接未打开应用页（{final_url}）")
         return
     if segments[0] != expected_cc:
         report.error(f"{game['name']} {cc} App Store 跳转到了 {segments[0]} 区：{final_url}")
     name = apple_page_name(body)
     if name and normalize_name(game["name"]) not in normalize_name(name):
         report.error(f"{game['name']} {cc} App Store 链接指向其他应用：{name}")
+        return
+    if not verify_rating:
+        if not name:
+            report.warn(f"{game['name']} {cc} App Store 页面无法确认应用标题")
         return
     page = U.parse_apple_page(body)
     live_rating = U.r1(page.get("rating"))
@@ -366,6 +393,8 @@ def check_page(expected: dict, report: Report) -> None:
                 report.error(f"{game['name']} {cc} 页面谷歌条数 {row.get('google_count')} 与数据 {base['google_count']} 不一致")
             if row.get("ios_count") != base["ios_count"]:
                 report.error(f"{game['name']} {cc} 页面 iOS 条数 {row.get('ios_count')} 与数据 {base['ios_count']} 不一致")
+            if row.get("rating_updated_at") != base["rating_updated_at"]:
+                report.error(f"{game['name']} {cc} 页面评分更新时间与地区数据不一致")
 
 
 def check_history(expected: dict, report: Report) -> None:
@@ -391,15 +420,7 @@ def check_history(expected: dict, report: Report) -> None:
                 report.error(f"{game['name']} {row['country']} 历史快照与最新数据不一致：{values}")
 
 
-def main() -> int:
-    if hasattr(sys.stdout, "reconfigure"):
-        sys.stdout.reconfigure(encoding="utf-8")
-    started = datetime.now(U.TZ)
-    report = Report()
-    if not U.LATEST_JSON.exists():
-        print("缺少 data/latest.json")
-        return 1
-    latest = json.loads(U.LATEST_JSON.read_text(encoding="utf-8"))
+def build_expected(latest: dict) -> dict:
     expected = {"fetched_at": latest["fetched_at"], "rows": {}}
     for game in U.GAMES:
         key = game["key"]
@@ -407,9 +428,6 @@ def main() -> int:
         rows = []
         for cc in [*game["countries"], "RU"]:
             item = gdata["ru"] if cc == "RU" else gdata["countries"][cc]
-            google_url = check_google_link(game, cc, item, report)
-            check_google_count_text(game, cc, item, report)
-            apple_url = check_apple_link(game, cc, item, report)
             rows.append(
                 {
                     "country": cc,
@@ -421,19 +439,93 @@ def main() -> int:
                     "history_google_count": U.get_count(item, "google"),
                     "history_ios_rating": U.get_rating(item, "apple"),
                     "history_ios_count": U.get_count(item, "apple"),
-                    "google_url": google_url,
-                    "apple_url": apple_url,
+                    "google_url": item.get("google_url"),
+                    "apple_url": item.get("apple_url"),
                     "google_unavailable": not U.market_available(game, "google", cc),
                     "ios_unavailable": not U.market_available(game, "apple", cc),
+                    "rating_updated_at": item.get("rating_updated_at", latest["fetched_at"]),
                 }
             )
-            check_google_live(game, cc, item, google_url, report)
-            check_apple_live(game, cc, item, apple_url, report)
         expected["rows"][key] = rows
+    return expected
+
+
+def check_live_scope(scope: str, latest: dict, report: Report, verify_ratings: bool) -> dict:
+    before_errors = len(report.errors)
+    before_warnings = len(report.warnings)
+    before_links = report.checked_links
+    before_live = report.checked_live
+    for game in U.GAMES:
+        countries = U.countries_for_scope(game, scope)
+        if scope != "minor":
+            countries = [*countries, "RU"]
+        gdata = latest["games"][game["key"]]
+        for cc in countries:
+            item = gdata["ru"] if cc == "RU" else gdata["countries"][cc]
+            google_url = check_google_link(game, cc, item, report)
+            apple_url = check_apple_link(game, cc, item, report)
+            if verify_ratings:
+                check_google_count_text(game, cc, item, report)
+            check_google_live(game, cc, item, google_url, report, verify_rating=verify_ratings)
+            check_apple_live(game, cc, item, apple_url, report, verify_rating=verify_ratings)
+    return {
+        "scope": scope,
+        "check_type": "links_and_ratings" if verify_ratings else "links_only",
+        "ok": len(report.errors) == before_errors,
+        "links_checked": report.checked_links - before_links,
+        "live_pages_checked": report.checked_live - before_live,
+        "errors": report.errors[before_errors:],
+        "warnings": report.warnings[before_warnings:],
+    }
+
+
+def main() -> int:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+    parser = argparse.ArgumentParser(description="核对看板数据、地区链接与商店评分")
+    parser.add_argument(
+        "--scope",
+        choices=("major", "minor", "all", "staged"),
+        default="all",
+        help="major=各产品重点地区；minor=AOO/WAO小国链接；all=全地区；staged=重点地区成功后再查小国链接",
+    )
+    args = parser.parse_args()
+    started = datetime.now(U.TZ)
+    report = Report()
+    if not U.LATEST_JSON.exists():
+        print("缺少 data/latest.json")
+        return 1
+    latest = json.loads(U.LATEST_JSON.read_text(encoding="utf-8"))
+    expected = build_expected(latest)
+    stage_results = []
+    preflight_errors = len(report.errors)
+    preflight_warnings = len(report.warnings)
     check_page(expected, report)
     check_history(expected, report)
+    stage_results.append(
+        {
+            "scope": "page_and_history",
+            "check_type": "local_consistency",
+            "ok": len(report.errors) == preflight_errors,
+            "errors": report.errors[preflight_errors:],
+            "warnings": report.warnings[preflight_warnings:],
+        }
+    )
+
+    if report.ok:
+        scopes = [("major", True), ("minor", False)] if args.scope == "staged" else [(args.scope, args.scope != "minor")]
+        for scope, verify_ratings in scopes:
+            stage = check_live_scope(scope, latest, report, verify_ratings)
+            stage_results.append(stage)
+            if args.scope == "staged" and scope == "major" and not stage["ok"]:
+                stage_results.append({"scope": "minor", "check_type": "links_only", "ok": False, "skipped": "重点地区自检未通过"})
+                break
+    elif args.scope == "staged":
+        stage_results.append({"scope": "major", "check_type": "links_and_ratings", "ok": False, "skipped": "页面或历史一致性预检未通过"})
+        stage_results.append({"scope": "minor", "check_type": "links_only", "ok": False, "skipped": "页面或历史一致性预检未通过"})
 
     result = {
+        "scope": args.scope,
         "checked_at": datetime.now(U.TZ).isoformat(timespec="seconds"),
         "data_updated_at": latest["fetched_at"],
         "duration_seconds": round((datetime.now(U.TZ) - started).total_seconds(), 1),
@@ -441,6 +533,7 @@ def main() -> int:
         "links_checked": report.checked_links,
         "live_pages_checked": report.checked_live,
         "page_rows_checked": report.checked_page_rows,
+        "stages": stage_results,
         "errors": report.errors,
         "warnings": report.warnings,
     }
