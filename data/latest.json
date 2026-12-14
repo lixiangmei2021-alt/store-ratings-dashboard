@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-15T01:33:17+08:00",
+  "fetched_at": "2026-12-15T05:12:41+08:00",
   "update_scope": "major",
   "update_schedule_note": "本轮更新各产品重点地区；AOO 与 WAO 其他地区每天 12:00 更新",
   "games": {
@@ -35,7 +35,7 @@
             "url": "https://apps.apple.com/us/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "UK": {
           "country": "UK",
@@ -62,7 +62,7 @@
             "url": "https://apps.apple.com/gb/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "CA": {
           "country": "CA",
@@ -89,7 +89,7 @@
             "url": "https://apps.apple.com/ca/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "AU": {
           "country": "AU",
@@ -116,7 +116,7 @@
             "url": "https://apps.apple.com/au/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "DE": {
           "country": "DE",
@@ -143,7 +143,7 @@
             "url": "https://apps.apple.com/de/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "FR": {
           "country": "FR",
@@ -170,7 +170,7 @@
             "url": "https://apps.apple.com/fr/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "ES": {
           "country": "ES",
@@ -197,7 +197,7 @@
             "url": "https://apps.apple.com/es/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "MX": {
           "country": "MX",
@@ -224,7 +224,7 @@
             "url": "https://apps.apple.com/mx/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "BR": {
           "country": "BR",
@@ -251,7 +251,7 @@
             "url": "https://apps.apple.com/br/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "MY": {
           "country": "MY",
@@ -278,7 +278,7 @@
             "url": "https://apps.apple.com/my/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "ID": {
           "country": "ID",
@@ -305,7 +305,7 @@
             "url": "https://apps.apple.com/id/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "PH": {
           "country": "PH",
@@ -332,7 +332,7 @@
             "url": "https://apps.apple.com/ph/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "UA": {
           "country": "UA",
@@ -359,7 +359,7 @@
             "url": "https://apps.apple.com/ua/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "BY": {
           "country": "BY",
@@ -386,7 +386,7 @@
             "url": "https://apps.apple.com/by/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         }
       },
       "ru": {
@@ -410,7 +410,7 @@
           "error": null,
           "unavailable_reason": "App Store 在 RU 区不可用"
         },
-        "rating_updated_at": "2026-12-15T01:33:17+08:00"
+        "rating_updated_at": "2026-12-15T05:12:41+08:00"
       }
     },
     "vice": {
@@ -426,9 +426,9 @@
           "apple_url": "https://apps.apple.com/us/app/vice-throne/id6798176762",
           "google": {
             "ok": true,
-            "rating": 4.5,
-            "rating_count": 424,
-            "rating_count_text": "424 reviews",
+            "rating": 4.6,
+            "rating_count": 426,
+            "rating_count_text": "426 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -444,7 +444,7 @@
             "url": "https://apps.apple.com/us/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "CA": {
           "country": "CA",
@@ -454,8 +454,8 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 424,
-            "rating_count_text": "424 reviews",
+            "rating_count": 426,
+            "rating_count_text": "426 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -471,7 +471,7 @@
             "url": "https://apps.apple.com/ca/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "AU": {
           "country": "AU",
@@ -498,7 +498,7 @@
             "url": "https://apps.apple.com/au/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "SG": {
           "country": "SG",
@@ -525,7 +525,7 @@
             "url": "https://apps.apple.com/sg/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "MY": {
           "country": "MY",
@@ -535,8 +535,8 @@
           "google": {
             "ok": true,
             "rating": 3.7,
-            "rating_count": 424,
-            "rating_count_text": "424 reviews",
+            "rating_count": 426,
+            "rating_count_text": "426 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -552,7 +552,7 @@
             "url": "https://apps.apple.com/my/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "UK": {
           "country": "UK",
@@ -562,8 +562,8 @@
           "google": {
             "ok": true,
             "rating": 4.3,
-            "rating_count": 424,
-            "rating_count_text": "424 reviews",
+            "rating_count": 426,
+            "rating_count_text": "426 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -579,7 +579,7 @@
             "url": "https://apps.apple.com/gb/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "DE": {
           "country": "DE",
@@ -589,8 +589,8 @@
           "google": {
             "ok": true,
             "rating": 4.1,
-            "rating_count": 424,
-            "rating_count_text": "424 Rezensionen",
+            "rating_count": 426,
+            "rating_count_text": "426 Rezensionen",
             "title": "Vice Throne",
             "error": null
           },
@@ -606,7 +606,7 @@
             "url": "https://apps.apple.com/de/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "FR": {
           "country": "FR",
@@ -616,8 +616,8 @@
           "google": {
             "ok": true,
             "rating": 4.1,
-            "rating_count": 424,
-            "rating_count_text": "424 avis",
+            "rating_count": 426,
+            "rating_count_text": "426 avis",
             "title": "Vice Throne",
             "error": null
           },
@@ -633,7 +633,7 @@
             "url": "https://apps.apple.com/fr/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "ES": {
           "country": "ES",
@@ -643,8 +643,8 @@
           "google": {
             "ok": true,
             "rating": 4.6,
-            "rating_count": 424,
-            "rating_count_text": "424 reseñas",
+            "rating_count": 426,
+            "rating_count_text": "426 reseñas",
             "title": "Vice Throne",
             "error": null
           },
@@ -660,7 +660,7 @@
             "url": "https://apps.apple.com/es/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "MX": {
           "country": "MX",
@@ -670,8 +670,8 @@
           "google": {
             "ok": true,
             "rating": 3.9,
-            "rating_count": 424,
-            "rating_count_text": "424 reseñas",
+            "rating_count": 426,
+            "rating_count_text": "426 reseñas",
             "title": "Vice Throne",
             "error": null
           },
@@ -687,7 +687,7 @@
             "url": "https://apps.apple.com/mx/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "BR": {
           "country": "BR",
@@ -697,8 +697,8 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 424,
-            "rating_count_text": "424 avaliações",
+            "rating_count": 426,
+            "rating_count_text": "426 avaliações",
             "title": "Vice Throne",
             "error": null
           },
@@ -714,7 +714,7 @@
             "url": "https://apps.apple.com/br/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "JP": {
           "country": "JP",
@@ -724,8 +724,8 @@
           "google": {
             "ok": true,
             "rating": 3.7,
-            "rating_count": 424,
-            "rating_count_text": "424 件のレビュー",
+            "rating_count": 426,
+            "rating_count_text": "426 件のレビュー",
             "title": "Vice Throne",
             "error": null
           },
@@ -741,7 +741,7 @@
             "url": "https://apps.apple.com/jp/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "KR": {
           "country": "KR",
@@ -751,8 +751,8 @@
           "google": {
             "ok": true,
             "rating": 4.3,
-            "rating_count": 424,
-            "rating_count_text": "리뷰 424개",
+            "rating_count": 426,
+            "rating_count_text": "리뷰 426개",
             "title": "Vice Throne",
             "error": null
           },
@@ -768,7 +768,7 @@
             "url": "https://apps.apple.com/kr/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "TW": {
           "country": "TW",
@@ -778,8 +778,8 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 424,
-            "rating_count_text": "424則評論",
+            "rating_count": 426,
+            "rating_count_text": "426則評論",
             "title": "Vice Throne",
             "error": null
           },
@@ -795,7 +795,7 @@
             "url": "https://apps.apple.com/tw/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "HK": {
           "country": "HK",
@@ -822,7 +822,7 @@
             "url": "https://apps.apple.com/hk/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "MO": {
           "country": "MO",
@@ -832,8 +832,8 @@
           "google": {
             "ok": true,
             "rating": 4.8,
-            "rating_count": 424,
-            "rating_count_text": "424則評論",
+            "rating_count": 426,
+            "rating_count_text": "426則評論",
             "title": "Vice Throne",
             "error": null
           },
@@ -849,7 +849,7 @@
             "url": "https://apps.apple.com/mo/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "UA": {
           "country": "UA",
@@ -859,8 +859,8 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 424,
-            "rating_count_text": "Відгуки: 424",
+            "rating_count": 426,
+            "rating_count_text": "Відгуки: 426",
             "title": "Vice Throne",
             "error": null
           },
@@ -876,7 +876,7 @@
             "url": "https://apps.apple.com/ua/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "BY": {
           "country": "BY",
@@ -903,7 +903,7 @@
             "url": "https://apps.apple.com/by/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         }
       },
       "ru": {
@@ -914,8 +914,8 @@
         "google": {
           "ok": true,
           "rating": 4.0,
-          "rating_count": 51,
-          "rating_count_text": "Отзывы: 51",
+          "rating_count": 52,
+          "rating_count_text": "Отзывы: 52",
           "title": "Vice Throne",
           "error": null
         },
@@ -927,7 +927,7 @@
           "error": null,
           "unavailable_reason": "App Store 在 RU 区不可用"
         },
-        "rating_updated_at": "2026-12-15T01:33:17+08:00"
+        "rating_updated_at": "2026-12-15T05:12:41+08:00"
       }
     },
     "aoo": {
@@ -5281,7 +5281,7 @@
             "url": "https://apps.apple.com/au/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "BR": {
           "country": "BR",
@@ -5308,7 +5308,7 @@
             "url": "https://apps.apple.com/br/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "CA": {
           "country": "CA",
@@ -5335,7 +5335,7 @@
             "url": "https://apps.apple.com/ca/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "DE": {
           "country": "DE",
@@ -5362,7 +5362,7 @@
             "url": "https://apps.apple.com/de/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "FR": {
           "country": "FR",
@@ -5389,7 +5389,7 @@
             "url": "https://apps.apple.com/fr/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "HK": {
           "country": "HK",
@@ -5416,7 +5416,7 @@
             "url": "https://apps.apple.com/hk/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "IN": {
           "country": "IN",
@@ -5443,7 +5443,7 @@
             "url": "https://apps.apple.com/in/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "JP": {
           "country": "JP",
@@ -5470,7 +5470,7 @@
             "url": "https://apps.apple.com/jp/app/age-of-origins-%E3%82%BE%E3%83%B3%E3%83%93-%E6%9C%AB%E6%97%A5%E6%88%A6%E8%A8%98/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "KR": {
           "country": "KR",
@@ -5497,7 +5497,7 @@
             "url": "https://apps.apple.com/kr/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "TW": {
           "country": "TW",
@@ -5524,7 +5524,7 @@
             "url": "https://apps.apple.com/tw/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "UK": {
           "country": "UK",
@@ -5551,7 +5551,7 @@
             "url": "https://apps.apple.com/gb/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "US": {
           "country": "US",
@@ -5578,7 +5578,7 @@
             "url": "https://apps.apple.com/us/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         }
       },
       "ru": {
@@ -5606,7 +5606,7 @@
           "url": "https://apps.apple.com/ru/app/age-of-origins-tower-defense/id1376515087?uo=4",
           "error": null
         },
-        "rating_updated_at": "2026-12-15T01:33:17+08:00"
+        "rating_updated_at": "2026-12-15T05:12:41+08:00"
       }
     },
     "wao": {
@@ -9948,7 +9948,7 @@
             "url": "https://apps.apple.com/au/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "BR": {
           "country": "BR",
@@ -9975,7 +9975,7 @@
             "url": "https://apps.apple.com/br/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "CA": {
           "country": "CA",
@@ -10002,7 +10002,7 @@
             "url": "https://apps.apple.com/ca/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "DE": {
           "country": "DE",
@@ -10029,7 +10029,7 @@
             "url": "https://apps.apple.com/de/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "FR": {
           "country": "FR",
@@ -10056,7 +10056,7 @@
             "url": "https://apps.apple.com/fr/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "HK": {
           "country": "HK",
@@ -10083,7 +10083,7 @@
             "url": "https://apps.apple.com/hk/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "IN": {
           "country": "IN",
@@ -10106,7 +10106,7 @@
             "error": null,
             "unavailable_reason": "App Store 未在此地区上架"
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "JP": {
           "country": "JP",
@@ -10133,7 +10133,7 @@
             "url": "https://apps.apple.com/jp/app/war-and-order-%E3%82%A6%E3%82%A9%E3%83%BC-%E3%82%A2%E3%83%B3%E3%83%89-%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "KR": {
           "country": "KR",
@@ -10160,7 +10160,7 @@
             "url": "https://apps.apple.com/kr/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "TW": {
           "country": "TW",
@@ -10187,7 +10187,7 @@
             "url": "https://apps.apple.com/tw/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "UK": {
           "country": "UK",
@@ -10214,7 +10214,7 @@
             "url": "https://apps.apple.com/gb/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         },
         "US": {
           "country": "US",
@@ -10241,7 +10241,7 @@
             "url": "https://apps.apple.com/us/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-15T01:33:17+08:00"
+          "rating_updated_at": "2026-12-15T05:12:41+08:00"
         }
       },
       "ru": {
@@ -10269,7 +10269,7 @@
           "url": "https://apps.apple.com/ru/app/war-and-order/id1071744151?uo=4",
           "error": null
         },
-        "rating_updated_at": "2026-12-15T01:33:17+08:00"
+        "rating_updated_at": "2026-12-15T05:12:41+08:00"
       }
     }
   },
@@ -10280,6 +10280,6 @@
     "apple_total": 57
   },
   "errors": [],
-  "finished_at": "2026-12-15T01:33:17+08:00",
-  "duration_seconds": 107.3
+  "finished_at": "2026-12-15T05:12:41+08:00",
+  "duration_seconds": 105.7
 }
