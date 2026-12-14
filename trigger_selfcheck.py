@@ -62,7 +62,7 @@ def github_token() -> str:
             fields[key] = value
     token = fields.get("password")
     if result.returncode != 0 or not token:
-        raise RuntimeError("未能从 Git Credential Manager 取得 GitHub 凭据；没有输出或保存令牌。")
+        raise RuntimeError("Git Credential Manager did not return a GitHub credential; the token was not displayed or saved.")
     return token
 
 
@@ -72,11 +72,11 @@ def slot_for(hour: int) -> datetime:
     if now < target:
         seconds = (target - now).total_seconds()
         if seconds > 5 * 60:
-            raise RuntimeError(f"调用时间过早（距 {hour:02d}:00 还有 {int(seconds)} 秒），拒绝错误时段触发。")
-        print(f"等待到北京时间 {hour:02d}:00 再触发。", flush=True)
+            raise RuntimeError(f"Invocation was too early; {int(seconds)} seconds remain until the {hour:02d}:00 China Standard Time slot.")
+        print(f"Waiting for the {hour:02d}:00 China Standard Time slot.", flush=True)
         time.sleep(seconds)
     elif now - target > timedelta(minutes=30):
-        raise RuntimeError(f"已超过北京时间 {hour:02d}:00 三十分钟，拒绝迟到触发。")
+        raise RuntimeError(f"More than 30 minutes late for the {hour:02d}:00 China Standard Time slot; refusing stale dispatch.")
     return target
 
 
@@ -96,7 +96,7 @@ def find_or_dispatch(token: str, slot_label: str, title: str) -> dict:
         method="POST",
         body={"ref": "main", "inputs": {"task": "staged-selfcheck", "slot": slot_label}},
     )
-    print(f"已在北京时间 {datetime.now(LOCAL_TZ).isoformat(timespec='seconds')} 触发 {title}。", flush=True)
+    print(f"Dispatched {title} at {datetime.now(LOCAL_TZ).isoformat(timespec='seconds')}.", flush=True)
 
     deadline = time.monotonic() + 2 * 60
     while time.monotonic() < deadline:
@@ -115,11 +115,11 @@ def await_run(token: str, run: dict, title: str) -> dict:
         _, current = request(f"{API}/actions/runs/{run_id}", token)
         status = current.get("status")
         if status != last_status:
-            print(f"Actions 状态：{status}；{current.get('html_url')}", flush=True)
+            print(f"Actions status: {status}; {current.get('html_url')}", flush=True)
             last_status = status
         if status == "completed":
             if current.get("conclusion") != "success":
-                raise RuntimeError(f"分阶段自检运行失败（{current.get('conclusion')}）：{current.get('html_url')}")
+                raise RuntimeError(f"Staged self-check Action failed ({current.get('conclusion')}): {current.get('html_url')}")
             return current
         time.sleep(POLL_SECONDS)
     raise TimeoutError(f"等待 Actions 超时：{title}；{run.get('html_url')}")
@@ -137,22 +137,22 @@ def verify_published_result(slot: datetime) -> dict:
             stage_map = {item.get("scope"): item for item in result.get("stages", [])}
             required = ("page_and_history", "major", "minor")
             if checked.date() != slot.date() or checked < slot - timedelta(minutes=1):
-                last_reason = f"线上 checked_at 仍不是本时段：{result.get('checked_at')}"
+                last_reason = f"Published checked_at is still from a different slot: {result.get('checked_at')}"
             elif result.get("scope") != "staged":
-                last_reason = f"线上 scope 不是 staged：{result.get('scope')}"
+                last_reason = f"Published self-check scope is not staged: {result.get('scope')}"
             elif not result.get("ok") or any(not stage_map.get(name, {}).get("ok") for name in required):
-                last_reason = f"线上分阶段自检未全部通过：{json.dumps(result.get('stages', []), ensure_ascii=False)}"
+                last_reason = f"Published staged self-check did not pass all stages: {json.dumps(result.get('stages', []))}"
                 raise RuntimeError(last_reason)
             else:
                 return result
         except (KeyError, ValueError, URLError, TimeoutError, json.JSONDecodeError) as error:
-            last_reason = f"暂时无法读取线上自检结果：{error}"
+            last_reason = f"Unable to read the published self-check yet: {error}"
         time.sleep(POLL_SECONDS)
     raise TimeoutError(last_reason)
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="在指定北京时间时段触发并核实分阶段自检")
+    parser = argparse.ArgumentParser(description="Dispatch and verify the staged self-check at a China Standard Time slot")
     parser.add_argument("--target-hour", type=int, choices=(10, 17))
     parser.add_argument("--check-only", action="store_true", help="只检查 GitHub 凭据与工作流，不触发运行")
     args = parser.parse_args()
@@ -163,7 +163,7 @@ def main() -> int:
             _, workflow = request(f"{API}/actions/workflows/{WORKFLOW}", token)
             if workflow.get("state") != "active":
                 raise RuntimeError(f"GitHub 工作流未启用：{workflow.get('state')}")
-            print(f"GitHub 凭据与工作流可用：{workflow.get('html_url')}", flush=True)
+            print(f"GitHub credential and workflow are available: {workflow.get('html_url')}", flush=True)
             return 0
         if args.target_hour is None:
             parser.error("请指定 --target-hour 10 或 17")
@@ -175,17 +175,17 @@ def main() -> int:
         run = await_run(token, run, title)
         check = verify_published_result(slot)
         if not check.get("ok"):
-            raise RuntimeError(f"线上分阶段自检未通过：{json.dumps(check.get('stages', []), ensure_ascii=False)}")
+            raise RuntimeError(f"Published staged self-check failed: {json.dumps(check.get('stages', []))}")
         print(
-            "自检与 Pages 部署通过："
-            f"checked_at={check.get('checked_at')}；"
+            "SELF_CHECK_OK "
+            f"checked_at={check.get('checked_at')} "
             f"Actions={run.get('html_url')}",
             flush=True,
         )
         return 0 if check.get("ok") else 1
     except (HTTPError, URLError, RuntimeError, TimeoutError, subprocess.SubprocessError) as error:
         # Deliberately do not print request headers, which contain the GitHub token.
-        print(f"定时自检触发或核验失败：{error}", file=sys.stderr, flush=True)
+        print(f"SCHEDULED_SELF_CHECK_FAILED: {error}", file=sys.stderr, flush=True)
         return 1
 
 
