@@ -153,8 +153,10 @@ def verify_published_result(slot: datetime) -> dict:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Dispatch and verify the staged self-check at a China Standard Time slot")
-    parser.add_argument("--target-hour", type=int, choices=(10, 17))
-    parser.add_argument("--check-only", action="store_true", help="只检查 GitHub 凭据与工作流，不触发运行")
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--target-hour", type=int, choices=(10, 17))
+    mode.add_argument("--run-now", action="store_true", help="dispatch one staged self-check immediately")
+    mode.add_argument("--check-only", action="store_true", help="only verify GitHub credentials and workflow; do not dispatch")
     args = parser.parse_args()
 
     try:
@@ -165,10 +167,12 @@ def main() -> int:
                 raise RuntimeError(f"GitHub 工作流未启用：{workflow.get('state')}")
             print(f"GitHub credential and workflow are available: {workflow.get('html_url')}", flush=True)
             return 0
-        if args.target_hour is None:
-            parser.error("请指定 --target-hour 10 或 17")
-        slot = slot_for(args.target_hour)
-        slot_label = slot.isoformat(timespec="minutes")
+        if args.run_now:
+            slot = datetime.now(LOCAL_TZ).replace(second=0, microsecond=0)
+            slot_label = f"manual-{slot.isoformat(timespec='minutes')}"
+        else:
+            slot = slot_for(args.target_hour)
+            slot_label = slot.isoformat(timespec="minutes")
         title = f"staged-selfcheck:{slot_label}"
         token = github_token()
         run = find_or_dispatch(token, slot_label, title)
