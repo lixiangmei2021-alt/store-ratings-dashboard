@@ -7,7 +7,7 @@ Frontier City、Vice Throne、Age of Origins（AOO）与 War and Order（WAO）�
 
 - 公开网址由 GitHub Pages 提供。
 - GitHub Actions 每 4 小时更新各产品重点地区评分；AOO 与 WAO 的全部上架地区每天 12:00（北京时间）更新一次。
-- 每天 10:00、17:00（北京时间）运行分阶段自检：先核对所有游戏重点地区的商店链接与评分，全部通过后再核对 AOO 与 WAO 其他地区的链接。
+- 每天 10:00、17:00（北京时间）由本聊天的定时任务直接触发 GitHub Actions 分阶段自检，避免依赖 GitHub 整点计划事件的延迟；先核对所有游戏重点地区的商店链接与评分，全部通过后再核对 AOO 与 WAO 其他地区的链接。
 - 每次刷新都会保存逐国评分快照，可查看趋势图、评分涨跌和完整刷新时间线。
 - 无公开地区评分时显示“暂无评分”，不使用全球评分或默认评分回退。
 - Google Play 只采用应用标题区的主评分；页面下方“评分和评论”模块的聚合值不会当作地区评分。
@@ -44,7 +44,7 @@ Frontier City、Vice Throne、Age of Origins（AOO）与 War and Order（WAO）�
 
 ## 自检
 
-每天 10:00、17:00 自动运行 `selfcheck.py --scope staged`，逐项核对：
+每天 10:00、17:00，本聊天定时任务触发 GitHub Actions 运行 `selfcheck.py --scope staged`，并等待 Actions 和 Pages 核验完成：
 
 - 先核对所有游戏重点地区的商店链接、线上评分与评价条数；
 - 上述重点地区检查通过后，再核对 AOO 与 WAO 其他地区的商店链接及落地页面；

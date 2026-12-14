@@ -1,4 +1,6 @@
 name: Update store ratings
+run-name: >-
+  ${{ github.event_name == 'workflow_dispatch' && inputs.task == 'staged-selfcheck' && format('staged-selfcheck:{0}', inputs.slot) || 'Update store ratings' }}
 
 on:
   schedule:
@@ -6,15 +8,30 @@ on:
     - cron: "0 0,8,12,16,20 * * *"
     # 北京时间 12:00：更新全部上架地区（含 AOO/WAO 小国）。
     - cron: "0 4 * * *"
-    # 北京时间 10:00、17:00：先检查重点地区，再检查 AOO/WAO 小国链接。
-    - cron: "0 2,9 * * *"
   workflow_dispatch:
+    inputs:
+      task:
+        description: 要执行的任务
+        required: true
+        type: choice
+        options:
+          - all
+          - major
+          - staged-selfcheck
+        default: all
+      slot:
+        description: 自检时段标识
+        required: false
+        type: string
   push:
     branches: [main]
     paths-ignore:
       - "data/**"
       - "index.html"
       - "商店评分汇总_latest.xlsx"
+      - ".github/workflows/**"
+      - "README.md"
+      - "trigger_selfcheck.py"
 
 permissions:
   contents: write
@@ -47,6 +64,7 @@ jobs:
         id: scope
         env:
           SCHEDULE: ${{ github.event.schedule }}
+          TASK: ${{ inputs.task }}
         shell: bash
         run: |
           if [[ "$GITHUB_EVENT_NAME" == "schedule" ]]; then
@@ -59,18 +77,30 @@ jobs:
                 echo "update_scope=major" >> "$GITHUB_OUTPUT"
                 echo "selfcheck_scope=none" >> "$GITHUB_OUTPUT"
                 ;;
-              "0 2,9 * * *")
-                echo "update_scope=none" >> "$GITHUB_OUTPUT"
-                echo "selfcheck_scope=staged" >> "$GITHUB_OUTPUT"
-                ;;
               *)
                 echo "Unrecognized schedule: $SCHEDULE" >&2
                 exit 1
                 ;;
             esac
           elif [[ "$GITHUB_EVENT_NAME" == "workflow_dispatch" ]]; then
-            echo "update_scope=all" >> "$GITHUB_OUTPUT"
-            echo "selfcheck_scope=all" >> "$GITHUB_OUTPUT"
+            case "$TASK" in
+              "staged-selfcheck")
+                echo "update_scope=none" >> "$GITHUB_OUTPUT"
+                echo "selfcheck_scope=staged" >> "$GITHUB_OUTPUT"
+                ;;
+              "major")
+                echo "update_scope=major" >> "$GITHUB_OUTPUT"
+                echo "selfcheck_scope=none" >> "$GITHUB_OUTPUT"
+                ;;
+              "all"|"")
+                echo "update_scope=all" >> "$GITHUB_OUTPUT"
+                echo "selfcheck_scope=all" >> "$GITHUB_OUTPUT"
+                ;;
+              *)
+                echo "Unrecognized task: $TASK" >&2
+                exit 1
+                ;;
+            esac
           else
             echo "update_scope=major" >> "$GITHUB_OUTPUT"
             echo "selfcheck_scope=none" >> "$GITHUB_OUTPUT"
