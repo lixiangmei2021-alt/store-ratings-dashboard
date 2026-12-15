@@ -76,11 +76,7 @@ def scheduled_slot() -> datetime:
     now = datetime.now(LOCAL_TZ)
     today = now.replace(minute=0, second=0, microsecond=0)
     candidates = [today.replace(hour=10), today.replace(hour=17)]
-    target = min(candidates, key=lambda candidate: abs((candidate - now).total_seconds()))
-    seconds = (target - now).total_seconds()
-    if seconds > 5 * 60 or seconds < -30 * 60:
-        raise RuntimeError("Current time is outside the 5-minute early / 30-minute late window for a scheduled slot.")
-    return wait_until_slot(target)
+    return min(candidates, key=lambda candidate: abs((candidate - now).total_seconds()))
 
 
 def wait_until_slot(target: datetime) -> datetime:
@@ -101,11 +97,13 @@ def runs_for_slot(token: str, title: str) -> list[dict]:
     return [run for run in data.get("workflow_runs", []) if run.get("display_title") == title]
 
 
-def find_or_dispatch(token: str, slot_label: str, title: str) -> dict:
+def find_or_dispatch(token: str, slot_label: str, title: str, scheduled_target: datetime | None = None) -> dict:
     existing = runs_for_slot(token, title)
     if existing:
         return max(existing, key=lambda run: run.get("run_attempt", 1))
 
+    if scheduled_target is not None:
+        wait_until_slot(scheduled_target)
     request(
         f"{API}/actions/workflows/{WORKFLOW}/dispatches",
         token,
@@ -120,7 +118,7 @@ def find_or_dispatch(token: str, slot_label: str, title: str) -> dict:
         existing = runs_for_slot(token, title)
         if existing:
             return max(existing, key=lambda run: run.get("run_attempt", 1))
-    raise TimeoutError(f"Actions API 已接受触发请求，但两分钟内没有出现运行记录：{title}")
+    raise TimeoutError(f"Actions API accepted the dispatch, but no run appeared within two minutes: {title}")
 
 
 def await_run(token: str, run: dict, title: str) -> dict:
@@ -184,18 +182,20 @@ def main() -> int:
                 raise RuntimeError(f"GitHub 工作流未启用：{workflow.get('state')}")
             print(f"GitHub credential and workflow are available: {workflow.get('html_url')}", flush=True)
             return 0
+        scheduled_target = None
         if args.run_now:
             slot = datetime.now(LOCAL_TZ).replace(second=0, microsecond=0)
             slot_label = f"manual-{slot.isoformat(timespec='minutes')}"
         elif args.scheduled:
             slot = scheduled_slot()
+            scheduled_target = slot
             slot_label = slot.isoformat(timespec="minutes")
         else:
             slot = slot_for(args.target_hour)
             slot_label = slot.isoformat(timespec="minutes")
         title = f"staged-selfcheck:{slot_label}"
         token = github_token()
-        run = find_or_dispatch(token, slot_label, title)
+        run = find_or_dispatch(token, slot_label, title, scheduled_target=scheduled_target)
         run = await_run(token, run, title)
         check = verify_published_result(slot)
         if not check.get("ok"):
