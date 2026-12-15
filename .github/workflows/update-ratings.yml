@@ -1,13 +1,8 @@
 name: Update store ratings
 run-name: >-
-  ${{ github.event_name == 'workflow_dispatch' && inputs.task == 'staged-selfcheck' && format('staged-selfcheck:{0}', inputs.slot) || 'Update store ratings' }}
+  ${{ github.event_name == 'workflow_dispatch' && format('{0}:{1}', inputs.task, inputs.slot) || 'Update store ratings' }}
 
 on:
-  schedule:
-    # 北京时间 00:00、04:00、08:00、16:00、20:00：更新各产品重点地区。
-    - cron: "0 0,8,12,16,20 * * *"
-    # 北京时间 12:00：更新全部上架地区（含 AOO/WAO 小国）。
-    - cron: "0 4 * * *"
   workflow_dispatch:
     inputs:
       task:
@@ -16,6 +11,7 @@ on:
         type: choice
         options:
           - all
+          - all-update
           - major
           - staged-selfcheck
         default: all
@@ -63,26 +59,10 @@ jobs:
       - name: Select update and self-check scopes
         id: scope
         env:
-          SCHEDULE: ${{ github.event.schedule }}
           TASK: ${{ inputs.task }}
         shell: bash
         run: |
-          if [[ "$GITHUB_EVENT_NAME" == "schedule" ]]; then
-            case "$SCHEDULE" in
-              "0 4 * * *")
-                echo "update_scope=all" >> "$GITHUB_OUTPUT"
-                echo "selfcheck_scope=none" >> "$GITHUB_OUTPUT"
-                ;;
-              "0 0,8,12,16,20 * * *")
-                echo "update_scope=major" >> "$GITHUB_OUTPUT"
-                echo "selfcheck_scope=none" >> "$GITHUB_OUTPUT"
-                ;;
-              *)
-                echo "Unrecognized schedule: $SCHEDULE" >&2
-                exit 1
-                ;;
-            esac
-          elif [[ "$GITHUB_EVENT_NAME" == "workflow_dispatch" ]]; then
+          if [[ "$GITHUB_EVENT_NAME" == "workflow_dispatch" ]]; then
             case "$TASK" in
               "staged-selfcheck")
                 echo "update_scope=none" >> "$GITHUB_OUTPUT"
@@ -90,6 +70,10 @@ jobs:
                 ;;
               "major")
                 echo "update_scope=major" >> "$GITHUB_OUTPUT"
+                echo "selfcheck_scope=none" >> "$GITHUB_OUTPUT"
+                ;;
+              "all-update")
+                echo "update_scope=all" >> "$GITHUB_OUTPUT"
                 echo "selfcheck_scope=none" >> "$GITHUB_OUTPUT"
                 ;;
               "all"|"")
