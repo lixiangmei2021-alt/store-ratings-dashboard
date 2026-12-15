@@ -1,8 +1,8 @@
 {
   "scope": "staged",
-  "checked_at": "2026-12-14T17:36:42+08:00",
-  "data_updated_at": "2026-12-14T15:01:36+08:00",
-  "duration_seconds": 315.8,
+  "checked_at": "2026-12-15T10:13:09+08:00",
+  "data_updated_at": "2026-12-15T09:25:39+08:00",
+  "duration_seconds": 405.8,
   "ok": true,
   "links_checked": 760,
   "live_pages_checked": 754,
@@ -23,16 +23,10 @@
       "live_pages_checked": 117,
       "errors": [],
       "warnings": [
-        "Vice Throne US App Store 评价条数已变化：表内 43，实际 44",
-        "Age of Origins JP App Store 评价条数已变化：表内 13606，实际 13605",
-        "Age of Origins TW App Store 评价条数已变化：表内 6408，实际 6409",
-        "Age of Origins US App Store 评价条数已变化：表内 62229，实际 62230",
-        "War and Order CA App Store 评价条数已变化：表内 4266，实际 4267",
-        "War and Order DE App Store 评价条数已变化：表内 6772，实际 6773",
-        "War and Order TW App Store 评价条数已变化：表内 6692，实际 6693",
-        "War and Order UK App Store 评价条数已变化：表内 9412，实际 9411",
-        "War and Order US App Store 评价条数已变化：表内 49092，实际 49095",
-        "War and Order RU App Store 评价条数已变化：表内 9278，实际 9277"
+        "Vice Throne MY Google Play 评价条数已变化：表内 429，实际 430",
+        "Vice Throne DE Google Play 评价条数已变化：表内 429，实际 430",
+        "Vice Throne MO Google Play 评价条数已变化：表内 429，实际 430",
+        "Vice Throne UA Google Play 评价条数已变化：表内 429，实际 430"
       ]
     },
     {
@@ -47,15 +41,9 @@
   ],
   "errors": [],
   "warnings": [
-    "Vice Throne US App Store 评价条数已变化：表内 43，实际 44",
-    "Age of Origins JP App Store 评价条数已变化：表内 13606，实际 13605",
-    "Age of Origins TW App Store 评价条数已变化：表内 6408，实际 6409",
-    "Age of Origins US App Store 评价条数已变化：表内 62229，实际 62230",
-    "War and Order CA App Store 评价条数已变化：表内 4266，实际 4267",
-    "War and Order DE App Store 评价条数已变化：表内 6772，实际 6773",
-    "War and Order TW App Store 评价条数已变化：表内 6692，实际 6693",
-    "War and Order UK App Store 评价条数已变化：表内 9412，实际 9411",
-    "War and Order US App Store 评价条数已变化：表内 49092，实际 49095",
-    "War and Order RU App Store 评价条数已变化：表内 9278，实际 9277"
+    "Vice Throne MY Google Play 评价条数已变化：表内 429，实际 430",
+    "Vice Throne DE Google Play 评价条数已变化：表内 429，实际 430",
+    "Vice Throne MO Google Play 评价条数已变化：表内 429，实际 430",
+    "Vice Throne UA Google Play 评价条数已变化：表内 429，实际 430"
   ]
 }
