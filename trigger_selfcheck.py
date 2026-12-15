@@ -69,14 +69,30 @@ def github_token() -> str:
 def slot_for(hour: int) -> datetime:
     now = datetime.now(LOCAL_TZ)
     target = now.replace(hour=hour, minute=0, second=0, microsecond=0)
+    return wait_until_slot(target)
+
+
+def scheduled_slot() -> datetime:
+    now = datetime.now(LOCAL_TZ)
+    today = now.replace(minute=0, second=0, microsecond=0)
+    candidates = [today.replace(hour=10), today.replace(hour=17)]
+    target = min(candidates, key=lambda candidate: abs((candidate - now).total_seconds()))
+    seconds = (target - now).total_seconds()
+    if seconds > 5 * 60 or seconds < -30 * 60:
+        raise RuntimeError("Current time is outside the 5-minute early / 30-minute late window for a scheduled slot.")
+    return wait_until_slot(target)
+
+
+def wait_until_slot(target: datetime) -> datetime:
+    now = datetime.now(LOCAL_TZ)
     if now < target:
         seconds = (target - now).total_seconds()
         if seconds > 5 * 60:
-            raise RuntimeError(f"Invocation was too early; {int(seconds)} seconds remain until the {hour:02d}:00 China Standard Time slot.")
-        print(f"Waiting for the {hour:02d}:00 China Standard Time slot.", flush=True)
+            raise RuntimeError(f"Invocation was too early; {int(seconds)} seconds remain until the {target.hour:02d}:00 China Standard Time slot.")
+        print(f"Waiting for the {target.hour:02d}:00 China Standard Time slot.", flush=True)
         time.sleep(seconds)
     elif now - target > timedelta(minutes=30):
-        raise RuntimeError(f"More than 30 minutes late for the {hour:02d}:00 China Standard Time slot; refusing stale dispatch.")
+        raise RuntimeError(f"More than 30 minutes late for the {target.hour:02d}:00 China Standard Time slot; refusing stale dispatch.")
     return target
 
 
@@ -154,6 +170,7 @@ def verify_published_result(slot: datetime) -> dict:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Dispatch and verify the staged self-check at a China Standard Time slot")
     mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--scheduled", action="store_true", help="select the nearest 10:00 or 17:00 slot")
     mode.add_argument("--target-hour", type=int, choices=(10, 17))
     mode.add_argument("--run-now", action="store_true", help="dispatch one staged self-check immediately")
     mode.add_argument("--check-only", action="store_true", help="only verify GitHub credentials and workflow; do not dispatch")
@@ -170,6 +187,9 @@ def main() -> int:
         if args.run_now:
             slot = datetime.now(LOCAL_TZ).replace(second=0, microsecond=0)
             slot_label = f"manual-{slot.isoformat(timespec='minutes')}"
+        elif args.scheduled:
+            slot = scheduled_slot()
+            slot_label = slot.isoformat(timespec="minutes")
         else:
             slot = slot_for(args.target_hour)
             slot_label = slot.isoformat(timespec="minutes")
