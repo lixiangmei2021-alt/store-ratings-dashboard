@@ -1,8 +1,18 @@
 name: Update store ratings
 run-name: >-
-  ${{ github.event_name == 'workflow_dispatch' && format('{0}:{1}', inputs.task, inputs.slot) || 'Update store ratings' }}
+  ${{ github.event_name == 'workflow_dispatch' && format('{0}:{1}', inputs.task, inputs.slot) || (github.event_name == 'schedule' && format('Scheduled {0}', github.event.schedule)) || 'Update store ratings' }}
 
 on:
+  schedule:
+    # Runs begin three minutes before each China Standard Time slot and wait until the hour.
+    - cron: "57 15 * * *" # 00:00 CST, previous UTC day
+    - cron: "57 19 * * *" # 04:00 CST, previous UTC day
+    - cron: "57 23 * * *" # 08:00 CST, previous UTC day
+    - cron: "57 1 * * *"  # 10:00 CST
+    - cron: "57 3 * * *"  # 12:00 CST
+    - cron: "57 7 * * *"  # 16:00 CST
+    - cron: "57 8 * * *"  # 17:00 CST
+    - cron: "57 11 * * *" # 20:00 CST
   workflow_dispatch:
     inputs:
       task:
@@ -60,6 +70,7 @@ jobs:
         id: scope
         env:
           TASK: ${{ inputs.task }}
+          SCHEDULE: ${{ github.event.schedule || '' }}
         shell: bash
         run: |
           if [[ "$GITHUB_EVENT_NAME" == "workflow_dispatch" ]]; then
@@ -86,9 +97,47 @@ jobs:
                 ;;
             esac
           else
-            echo "update_scope=major" >> "$GITHUB_OUTPUT"
-            echo "selfcheck_scope=none" >> "$GITHUB_OUTPUT"
+            case "$SCHEDULE" in
+              "57 15 * * *"|"57 19 * * *"|"57 23 * * *"|"57 7 * * *"|"57 11 * * *")
+                echo "update_scope=major" >> "$GITHUB_OUTPUT"
+                echo "selfcheck_scope=none" >> "$GITHUB_OUTPUT"
+                ;;
+              "57 3 * * *")
+                echo "update_scope=all" >> "$GITHUB_OUTPUT"
+                echo "selfcheck_scope=none" >> "$GITHUB_OUTPUT"
+                ;;
+              "57 1 * * *"|"57 8 * * *")
+                echo "update_scope=none" >> "$GITHUB_OUTPUT"
+                echo "selfcheck_scope=staged" >> "$GITHUB_OUTPUT"
+                ;;
+              *)
+                echo "Unrecognized schedule: $SCHEDULE" >&2
+                exit 1
+                ;;
+            esac
           fi
+
+      - name: Wait until scheduled China time
+        if: github.event_name == 'schedule'
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          python - <<'PY'
+          from datetime import datetime, timedelta, timezone
+          import os
+          import time
+
+          cron_hour = int(os.environ["SCHEDULE"].split()[1])
+          target_hour = (cron_hour + 1) % 24
+          now = datetime.now(timezone.utc)
+          target = now.replace(hour=target_hour, minute=0, second=0, microsecond=0)
+          if cron_hour == 23 and now.hour == 23:
+              target += timedelta(days=1)
+          delay = max(0.0, (target - now).total_seconds())
+          print(f"Scheduled slot target: {target.isoformat(timespec='seconds')}; waiting {int(delay)} seconds.", flush=True)
+          if delay:
+              time.sleep(delay)
+          PY
 
       - name: Update ratings
         if: steps.scope.outputs.update_scope != 'none'
@@ -97,6 +146,30 @@ jobs:
       - name: Verify links and ratings
         if: steps.scope.outputs.selfcheck_scope != 'none'
         run: python selfcheck.py --scope "${{ steps.scope.outputs.selfcheck_scope }}"
+
+      - name: Summarize self-check results
+        if: always() && steps.scope.outputs.selfcheck_scope != 'none' && hashFiles('data/selfcheck.json') != ''
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          report = json.loads(Path("data/selfcheck.json").read_text(encoding="utf-8"))
+          lines = [
+              "## Staged self-check",
+              f"- Result: {'PASS' if report.get('ok') else 'FAIL'}",
+              f"- Checked at: {report.get('checked_at')}",
+          ]
+          for stage in report.get("stages", []):
+              lines.append(f"- {stage.get('scope')}: {'PASS' if stage.get('ok') else 'FAIL'}")
+              lines.extend(f"  - ERROR: {error}" for error in stage.get("errors", []))
+              lines.extend(f"  - WARNING: {warning}" for warning in stage.get("warnings", []))
+          summary = "\n".join(lines) + "\n"
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as output:
+              output.write(summary)
+          print(summary, end="")
+          PY
 
       - name: Commit refreshed data
         run: |
