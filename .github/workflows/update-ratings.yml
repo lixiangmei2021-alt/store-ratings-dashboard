@@ -139,6 +139,10 @@ jobs:
               time.sleep(delay)
           PY
 
+      - name: Clear previous self-check report
+        if: steps.scope.outputs.selfcheck_scope != 'none'
+        run: rm -f data/selfcheck.json
+
       - name: Check self-check data freshness
         id: freshness
         if: steps.scope.outputs.update_scope == 'none' && steps.scope.outputs.selfcheck_scope != 'none'
@@ -167,18 +171,17 @@ jobs:
           PY
 
       - name: Refresh stale major ratings before self-check
+        id: refresh_stale
         if: steps.freshness.outputs.refresh == 'true'
         run: python update_ratings.py --scope major
 
       - name: Update ratings
+        id: ratings_update
         if: steps.scope.outputs.update_scope != 'none'
         run: python update_ratings.py --scope "${{ steps.scope.outputs.update_scope }}"
 
-      - name: Clear previous self-check report
-        if: steps.scope.outputs.selfcheck_scope != 'none'
-        run: rm -f data/selfcheck.json
-
       - name: Verify links and ratings
+        id: selfcheck
         if: steps.scope.outputs.selfcheck_scope != 'none'
         run: python selfcheck.py --scope "${{ steps.scope.outputs.selfcheck_scope }}"
 
@@ -198,7 +201,10 @@ jobs:
           ]
           for stage in report.get("stages", []):
               lines.append(f"- {stage.get('scope')}: {'PASS' if stage.get('ok') else 'FAIL'}")
-              lines.extend(f"  - ERROR: {error}" for error in stage.get("errors", []))
+              for error in stage.get("errors", []):
+                  lines.append(f"  - ERROR: {error}")
+                  safe_error = str(error).replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
+                  print(f"::error title=Self-check {stage.get('scope')}::{safe_error}")
               lines.extend(f"  - WARNING: {warning}" for warning in stage.get("warnings", []))
           summary = "\n".join(lines) + "\n"
           with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as output:
@@ -206,12 +212,21 @@ jobs:
           print(summary, end="")
           PY
 
-      - name: Commit refreshed data
+      - name: Commit refreshed data and self-check report
+        if: always()
+        env:
+          UPDATE_SCOPE: ${{ steps.scope.outputs.update_scope }}
+          REFRESH_REQUIRED: ${{ steps.freshness.outputs.refresh }}
+          UPDATE_OUTCOME: ${{ steps.ratings_update.outcome }}
+          REFRESH_OUTCOME: ${{ steps.refresh_stale.outcome }}
+          SELFCHECK_OUTCOME: ${{ steps.selfcheck.outcome }}
         run: |
           git config user.name "store-ratings-bot"
           git config user.email "store-ratings-bot@users.noreply.github.com"
-          git add data/selfcheck.json
-          if [[ "${{ steps.scope.outputs.update_scope }}" != "none" || "${{ steps.freshness.outputs.refresh }}" == "true" ]]; then
+          if [[ -f data/selfcheck.json ]]; then
+            git add data/selfcheck.json
+          fi
+          if [[ "$UPDATE_OUTCOME" != "failure" && "$REFRESH_OUTCOME" != "failure" && "$SELFCHECK_OUTCOME" != "failure" ]] && [[ "$UPDATE_SCOPE" != "none" || "$REFRESH_REQUIRED" == "true" ]]; then
             git add data/latest.json data/history.json 商店评分汇总_latest.xlsx index.html version.json
           fi
           if git diff --cached --quiet; then
