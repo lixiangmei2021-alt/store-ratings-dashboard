@@ -1,11 +1,11 @@
 {
   "scope": "staged",
-  "checked_at": "2026-12-16T11:45:05+08:00",
-  "data_updated_at": "2026-12-16T11:42:22+08:00",
-  "duration_seconds": 162.9,
-  "ok": false,
-  "links_checked": 120,
-  "live_pages_checked": 117,
+  "checked_at": "2026-12-16T13:13:39+08:00",
+  "data_updated_at": "2026-12-16T12:48:34+08:00",
+  "duration_seconds": 412.9,
+  "ok": true,
+  "links_checked": 760,
+  "live_pages_checked": 754,
   "page_rows_checked": 380,
   "stages": [
     {
@@ -18,87 +18,32 @@
     {
       "scope": "major",
       "check_type": "links_and_ratings",
-      "ok": false,
+      "ok": true,
       "links_checked": 120,
       "live_pages_checked": 117,
-      "errors": [
-        "Frontier City US App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.3",
-        "Frontier City UK App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 5.0",
-        "Frontier City CA App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 1.0",
-        "Frontier City BR App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 5.0",
-        "Vice Throne US App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.1",
-        "Vice Throne CA App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.7",
-        "Vice Throne AU App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 3.0",
-        "Vice Throne SG App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 1.0",
-        "Vice Throne MY App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 3.7",
-        "Vice Throne UK App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 3.7",
-        "Vice Throne DE App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.2",
-        "Vice Throne FR App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.4",
-        "Vice Throne BR App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.7",
-        "Age of Origins AU App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.1",
-        "Age of Origins HK App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.2",
-        "Age of Origins IN App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 3.7",
-        "Age of Origins JP App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 3.7",
-        "Age of Origins KR App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.3",
-        "Age of Origins TW App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.4",
-        "Age of Origins UK App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.2",
-        "Age of Origins US App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.2",
-        "Age of Origins RU App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 3.9",
-        "War and Order AU App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.4",
-        "War and Order BR App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.6",
-        "War and Order HK App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.5",
-        "War and Order JP App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.3"
-      ],
-      "warnings": [
-        "Frontier City AU App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），表内为暂无评分",
-        "Frontier City DE App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），表内为暂无评分",
-        "Frontier City ES App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），表内为暂无评分",
-        "Frontier City MX App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），表内为暂无评分",
-        "Frontier City PH App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），表内为暂无评分",
-        "Vice Throne UA App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），表内为暂无评分"
-      ]
+      "errors": [],
+      "warnings": []
     },
     {
       "scope": "minor",
       "check_type": "links_only",
-      "ok": false,
-      "skipped": "重点地区自检未通过"
+      "ok": true,
+      "links_checked": 640,
+      "live_pages_checked": 637,
+      "errors": [],
+      "warnings": [
+        "Age of Origins LR App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+        "Age of Origins LT App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+        "Age of Origins MA App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+        "War and Order GT App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分"
+      ]
     }
   ],
-  "errors": [
-    "Frontier City US App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.3",
-    "Frontier City UK App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 5.0",
-    "Frontier City CA App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 1.0",
-    "Frontier City BR App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 5.0",
-    "Vice Throne US App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.1",
-    "Vice Throne CA App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.7",
-    "Vice Throne AU App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 3.0",
-    "Vice Throne SG App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 1.0",
-    "Vice Throne MY App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 3.7",
-    "Vice Throne UK App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 3.7",
-    "Vice Throne DE App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.2",
-    "Vice Throne FR App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.4",
-    "Vice Throne BR App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.7",
-    "Age of Origins AU App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.1",
-    "Age of Origins HK App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.2",
-    "Age of Origins IN App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 3.7",
-    "Age of Origins JP App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 3.7",
-    "Age of Origins KR App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.3",
-    "Age of Origins TW App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.4",
-    "Age of Origins UK App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.2",
-    "Age of Origins US App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.2",
-    "Age of Origins RU App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 3.9",
-    "War and Order AU App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.4",
-    "War and Order BR App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.6",
-    "War and Order HK App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.5",
-    "War and Order JP App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），但表内有评分 4.3"
-  ],
+  "errors": [],
   "warnings": [
-    "Frontier City AU App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），表内为暂无评分",
-    "Frontier City DE App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），表内为暂无评分",
-    "Frontier City ES App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），表内为暂无评分",
-    "Frontier City MX App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），表内为暂无评分",
-    "Frontier City PH App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），表内为暂无评分",
-    "Vice Throne UA App Store 打不开（HTTPError: HTTP Error 429: Too Many Requests），表内为暂无评分"
+    "Age of Origins LR App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+    "Age of Origins LT App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+    "Age of Origins MA App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+    "War and Order GT App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分"
   ]
 }
