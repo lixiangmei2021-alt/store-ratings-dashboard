@@ -217,6 +217,31 @@ def apple_lookup_rating(game: dict, cc: str) -> dict | None:
     return record if record.get("ok") and record.get("available") else None
 
 
+def validate_apple_lookup_result(game: dict, cc: str, record: dict, report: Report) -> bool:
+    """Confirm an official Lookup fallback resolves to the expected app and storefront."""
+    errors_before = len(report.errors)
+    if str(record.get("track_id") or "") != str(game["ios_id"]):
+        report.error(
+            f"{game['name']} {cc} App Store Lookup app id 不正确："
+            f"{record.get('track_id')}（应为 {game['ios_id']}）"
+        )
+    if (record.get("bundle_id") or "").casefold() != game["ios_bundle"].casefold():
+        report.error(
+            f"{game['name']} {cc} App Store Lookup bundle id 不正确："
+            f"{record.get('bundle_id')}（应为 {game['ios_bundle']}）"
+        )
+    track_name = (record.get("track_name") or "").strip()
+    if not track_name or normalize_name(game["name"]) not in normalize_name(track_name):
+        report.error(f"{game['name']} {cc} App Store Lookup 指向其他应用：{track_name or '无应用名称'}")
+    track_url = record.get("url") or ""
+    parts = urllib.parse.urlsplit(track_url)
+    segments = [segment for segment in parts.path.split("/") if segment]
+    expected_cc = U.APPLE_CC.get(cc, cc.lower())
+    if parts.netloc != "apps.apple.com" or not segments or segments[0] != expected_cc:
+        report.error(f"{game['name']} {cc} App Store Lookup 区域不正确：{track_url or '缺少商店链接'}")
+    return len(report.errors) == errors_before
+
+
 def apple_page_name(body: bytes) -> str | None:
     source = body.decode("utf-8", errors="ignore")
     match = re.search(r'<meta[^>]+property="og:title"[^>]+content="([^"]+)"', source)
@@ -253,7 +278,7 @@ def check_apple_live(
     expected_cc = U.APPLE_CC.get(cc, cc.lower())
     body = final_url = error = None
     for attempt in range(2):
-        body, final_url, error = fetch_page(url)
+        body, final_url, error = fetch_page(url, retries=1)
         report.checked_live += 1
         if body is None:
             break
@@ -266,12 +291,38 @@ def check_apple_live(
             continue
         break
     if body is None:
+        if error and "429" in error:
+            fallback = apple_lookup_rating(game, cc)
+            if fallback:
+                if not validate_apple_lookup_result(game, cc, fallback, report):
+                    return
+                report.warn(
+                    f"{game['name']} {cc} App Store 页面被限流（HTTP 429）；"
+                    "已用 Apple Lookup 核对地区、应用和评分"
+                )
+                if not verify_rating:
+                    return
+                live_rating = U.r1(fallback.get("rating"))
+                live_count = fallback.get("rating_count")
+                if live_rating != stored_rating:
+                    report.error(
+                        f"{game['name']} {cc} App Store 评分不一致：表内 {stored_rating}，实际 {live_rating}"
+                        f"（{live_count or 0} 条；Apple Lookup）"
+                    )
+                elif stored_count is not None and live_count is not None and int(stored_count) != int(live_count):
+                    report.warn(
+                        f"{game['name']} {cc} App Store 评价条数已变化：表内 {stored_count}，实际 {live_count}"
+                    )
+                return
         if not verify_rating:
             report.error(f"{game['name']} {cc} App Store 链接无法打开（{error}）")
         elif stored_rating is None:
-            report.warn(f"{game['name']} {cc} App Store 打不开（{error}），表内为暂无评分")
+            report.error(f"{game['name']} {cc} App Store 打不开（{error}），Apple Lookup 也未能确认该区上架")
         else:
-            report.error(f"{game['name']} {cc} App Store 打不开（{error}），但表内有评分 {stored_rating}")
+            report.error(
+                f"{game['name']} {cc} App Store 打不开（{error}），"
+                f"Apple Lookup 也未能确认该区上架；表内有评分 {stored_rating}"
+            )
         return
     segments = [segment for segment in urllib.parse.urlsplit(final_url).path.split("/") if segment]
     is_app_page = len(segments) >= 2 and segments[1] == "app"
