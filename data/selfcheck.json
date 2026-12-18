@@ -1,8 +1,8 @@
 {
   "scope": "staged",
-  "checked_at": "2026-12-17T17:41:22+08:00",
-  "data_updated_at": "2026-12-17T16:38:53+08:00",
-  "duration_seconds": 325.4,
+  "checked_at": "2026-12-18T10:41:38+08:00",
+  "data_updated_at": "2026-12-18T08:31:31+08:00",
+  "duration_seconds": 588.8,
   "ok": true,
   "links_checked": 760,
   "live_pages_checked": 754,
@@ -31,9 +31,13 @@
       "links_checked": 640,
       "live_pages_checked": 637,
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "Age of Origins LK App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分"
+      ]
     }
   ],
   "errors": [],
-  "warnings": []
+  "warnings": [
+    "Age of Origins LK App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分"
+  ]
 }
