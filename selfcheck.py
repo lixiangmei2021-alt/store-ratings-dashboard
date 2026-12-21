@@ -190,11 +190,46 @@ def check_google_live(
     live_rating = U.r1(record.get("rating"))
     live_count = record.get("rating_count")
     if live_rating != stored_rating:
-        report.error(
-            f"{game['name']} {cc} Google Play 评分不一致：表内 {stored_rating}，实际 {live_rating}"
-            f"（{live_count or 0} 条）"
-        )
-    elif stored_count is not None and live_count is not None and int(stored_count) != int(live_count):
+        first_rating = live_rating
+        first_count = live_count
+        time.sleep(2)
+        confirm_body, confirm_url, confirm_error = fetch_page(url)
+        report.checked_live += 1
+        confirmed = False
+        confirmed_rating = None
+        confirmed_count = None
+        if confirm_body is not None:
+            confirm_query = urllib.parse.parse_qs(urllib.parse.urlsplit(confirm_url).query)
+            confirm_gl = (confirm_query.get("gl") or [""])[0]
+            confirm_record = U.parse_gplay(confirm_body)
+            confirm_title = (confirm_record.get("title") or "").strip()
+            confirm_suspicious = bool(confirm_title) and not any(
+                normalize_name(alias) in normalize_name(confirm_title) for alias in title_aliases
+            )
+            if confirm_gl and confirm_gl != U.GL.get(cc, cc):
+                report.error(f"{game['name']} {cc} Google Play 复核跳转到了 {confirm_gl} 区：{confirm_url}")
+            elif confirm_record.get("ok") and not confirm_suspicious:
+                confirmed = True
+                confirmed_rating = U.r1(confirm_record.get("rating"))
+                confirmed_count = confirm_record.get("rating_count")
+        if confirmed and confirmed_rating == stored_rating:
+            live_rating = confirmed_rating
+            live_count = confirmed_count
+            report.warn(
+                f"{game['name']} {cc} Google Play 首次读取为 {first_rating}（{first_count or 0} 条），"
+                f"复核与表内 {stored_rating} 一致；采用复核结果"
+            )
+        else:
+            confirmation_text = (
+                f"复核 {confirmed_rating}（{confirmed_count or 0} 条）"
+                if confirmed
+                else f"复核未能读取（{confirm_error or '页面内容无法确认'}）"
+            )
+            report.error(
+                f"{game['name']} {cc} Google Play 评分不一致：表内 {stored_rating}，"
+                f"首次 {first_rating}（{first_count or 0} 条），{confirmation_text}"
+            )
+    if stored_count is not None and live_count is not None and int(stored_count) != int(live_count):
         report.warn(
             f"{game['name']} {cc} Google Play 评价条数已变化：表内 {stored_count}，实际 {live_count}"
         )

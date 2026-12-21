@@ -96,6 +96,10 @@ jobs:
                 exit 1
                 ;;
             esac
+          elif [[ "$GITHUB_EVENT_NAME" == "push" ]]; then
+            # A code push runs a fresh staged self-check and republishes its result.
+            echo "update_scope=none" >> "$GITHUB_OUTPUT"
+            echo "selfcheck_scope=staged" >> "$GITHUB_OUTPUT"
           else
             case "$SCHEDULE" in
               "57 15 * * *"|"57 19 * * *"|"57 23 * * *"|"57 7 * * *"|"57 11 * * *")
@@ -115,6 +119,28 @@ jobs:
                 exit 1
                 ;;
             esac
+          fi
+
+          # If a prior self-check failed, retry it after the next ratings update.
+          # This prevents an old failure report from remaining published after data is refreshed.
+          if [[ -f data/selfcheck.json ]]; then
+            previous_failed="$(python - <<'PY'
+          import json
+          from pathlib import Path
+
+          try:
+              report = json.loads(Path("data/selfcheck.json").read_text(encoding="utf-8"))
+              print("true" if report.get("ok") is False else "false")
+          except Exception:
+              print("false")
+          PY
+          )"
+            if [[ "$previous_failed" == "true" ]]; then
+              if [[ "$GITHUB_EVENT_NAME" == "schedule" && "$SCHEDULE" != "57 1 * * *" && "$SCHEDULE" != "57 8 * * *" ]] || [[ "$GITHUB_EVENT_NAME" == "workflow_dispatch" && ( "$TASK" == "major" || "$TASK" == "all-update" ) ]]; then
+                echo "selfcheck_scope=staged" >> "$GITHUB_OUTPUT"
+                echo "Previous self-check failed; enabling staged recovery check after this update."
+              fi
+            fi
           fi
 
       - name: Wait until scheduled China time
