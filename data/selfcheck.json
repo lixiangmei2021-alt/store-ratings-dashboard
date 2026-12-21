@@ -1,8 +1,8 @@
 {
   "scope": "staged",
-  "checked_at": "2026-12-21T13:36:14+08:00",
-  "data_updated_at": "2026-12-21T13:04:20+08:00",
-  "duration_seconds": 405.0,
+  "checked_at": "2026-12-21T17:50:47+08:00",
+  "data_updated_at": "2026-12-21T16:47:03+08:00",
+  "duration_seconds": 304.3,
   "ok": true,
   "links_checked": 760,
   "live_pages_checked": 754,
@@ -22,10 +22,7 @@
       "links_checked": 120,
       "live_pages_checked": 117,
       "errors": [],
-      "warnings": [
-        "Vice Throne US App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "Age of Origins AU App Store 评价条数已变化：表内 2777，实际 2776"
-      ]
+      "warnings": []
     },
     {
       "scope": "minor",
@@ -35,16 +32,12 @@
       "live_pages_checked": 637,
       "errors": [],
       "warnings": [
-        "Age of Origins HR App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "Age of Origins HU App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分"
+        "Age of Origins TD App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分"
       ]
     }
   ],
   "errors": [],
   "warnings": [
-    "Vice Throne US App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "Age of Origins AU App Store 评价条数已变化：表内 2777，实际 2776",
-    "Age of Origins HR App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "Age of Origins HU App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分"
+    "Age of Origins TD App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分"
   ]
 }
