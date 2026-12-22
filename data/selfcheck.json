@@ -1,11 +1,11 @@
 {
   "scope": "staged",
-  "checked_at": "2026-12-22T10:40:10+08:00",
+  "checked_at": "2026-12-22T12:04:29+08:00",
   "data_updated_at": "2026-12-22T08:32:25+08:00",
-  "duration_seconds": 76.0,
+  "duration_seconds": 70.7,
   "ok": false,
   "links_checked": 120,
-  "live_pages_checked": 118,
+  "live_pages_checked": 119,
   "page_rows_checked": 380,
   "stages": [
     {
@@ -20,26 +20,28 @@
       "check_type": "links_and_ratings",
       "ok": false,
       "links_checked": 120,
-      "live_pages_checked": 118,
+      "live_pages_checked": 119,
       "errors": [
-        "Vice Throne BR Google Play 评分不一致：表内 4.0，首次 4.1（484 条），复核 4.1（484 条）"
+        "Vice Throne BR Google Play 评分不一致：表内 4.0，首次 4.1（488 条），复核 4.1（488 条）",
+        "Vice Throne RU Google Play 评分不一致：表内 4.0，首次 4.1（55 条），复核 4.1（55 条）"
       ],
       "warnings": [
-        "Vice Throne US Google Play 评价条数已变化：表内 482，实际 484",
-        "Vice Throne CA Google Play 评价条数已变化：表内 482，实际 484",
+        "Vice Throne US Google Play 评价条数已变化：表内 482，实际 488",
+        "Vice Throne CA Google Play 评价条数已变化：表内 482，实际 488",
         "Vice Throne SG Google Play 评价条数已变化：表内 482，实际 484",
         "Vice Throne MY Google Play 评价条数已变化：表内 482，实际 484",
-        "Vice Throne UK Google Play 评价条数已变化：表内 482，实际 484",
+        "Vice Throne UK Google Play 评价条数已变化：表内 482，实际 488",
         "Vice Throne DE Google Play 评价条数已变化：表内 482，实际 484",
         "Vice Throne FR Google Play 评价条数已变化：表内 482，实际 484",
-        "Vice Throne ES Google Play 评价条数已变化：表内 482，实际 484",
+        "Vice Throne ES Google Play 评价条数已变化：表内 482，实际 488",
         "Vice Throne MX Google Play 评价条数已变化：表内 482，实际 484",
-        "Vice Throne BR Google Play 评价条数已变化：表内 482，实际 484",
-        "Vice Throne JP Google Play 评价条数已变化：表内 482，实际 484",
-        "Vice Throne KR Google Play 评价条数已变化：表内 482，实际 484",
-        "Vice Throne TW Google Play 评价条数已变化：表内 482，实际 484",
+        "Vice Throne BR Google Play 评价条数已变化：表内 482，实际 488",
+        "Vice Throne JP Google Play 评价条数已变化：表内 482，实际 488",
+        "Vice Throne KR Google Play 评价条数已变化：表内 482，实际 488",
+        "Vice Throne TW Google Play 评价条数已变化：表内 482，实际 488",
         "Vice Throne MO Google Play 评价条数已变化：表内 482，实际 484",
-        "Vice Throne UA Google Play 评价条数已变化：表内 482，实际 484"
+        "Vice Throne UA Google Play 评价条数已变化：表内 482，实际 484",
+        "Vice Throne RU Google Play 评价条数已变化：表内 54，实际 55"
       ]
     },
     {
@@ -50,23 +52,25 @@
     }
   ],
   "errors": [
-    "Vice Throne BR Google Play 评分不一致：表内 4.0，首次 4.1（484 条），复核 4.1（484 条）"
+    "Vice Throne BR Google Play 评分不一致：表内 4.0，首次 4.1（488 条），复核 4.1（488 条）",
+    "Vice Throne RU Google Play 评分不一致：表内 4.0，首次 4.1（55 条），复核 4.1（55 条）"
   ],
   "warnings": [
-    "Vice Throne US Google Play 评价条数已变化：表内 482，实际 484",
-    "Vice Throne CA Google Play 评价条数已变化：表内 482，实际 484",
+    "Vice Throne US Google Play 评价条数已变化：表内 482，实际 488",
+    "Vice Throne CA Google Play 评价条数已变化：表内 482，实际 488",
     "Vice Throne SG Google Play 评价条数已变化：表内 482，实际 484",
     "Vice Throne MY Google Play 评价条数已变化：表内 482，实际 484",
-    "Vice Throne UK Google Play 评价条数已变化：表内 482，实际 484",
+    "Vice Throne UK Google Play 评价条数已变化：表内 482，实际 488",
     "Vice Throne DE Google Play 评价条数已变化：表内 482，实际 484",
     "Vice Throne FR Google Play 评价条数已变化：表内 482，实际 484",
-    "Vice Throne ES Google Play 评价条数已变化：表内 482，实际 484",
+    "Vice Throne ES Google Play 评价条数已变化：表内 482，实际 488",
     "Vice Throne MX Google Play 评价条数已变化：表内 482，实际 484",
-    "Vice Throne BR Google Play 评价条数已变化：表内 482，实际 484",
-    "Vice Throne JP Google Play 评价条数已变化：表内 482，实际 484",
-    "Vice Throne KR Google Play 评价条数已变化：表内 482，实际 484",
-    "Vice Throne TW Google Play 评价条数已变化：表内 482，实际 484",
+    "Vice Throne BR Google Play 评价条数已变化：表内 482，实际 488",
+    "Vice Throne JP Google Play 评价条数已变化：表内 482，实际 488",
+    "Vice Throne KR Google Play 评价条数已变化：表内 482，实际 488",
+    "Vice Throne TW Google Play 评价条数已变化：表内 482，实际 488",
     "Vice Throne MO Google Play 评价条数已变化：表内 482，实际 484",
-    "Vice Throne UA Google Play 评价条数已变化：表内 482，实际 484"
+    "Vice Throne UA Google Play 评价条数已变化：表内 482，实际 484",
+    "Vice Throne RU Google Play 评价条数已变化：表内 54，实际 55"
   ]
 }
