@@ -1,11 +1,11 @@
 {
   "scope": "staged",
-  "checked_at": "2026-12-21T17:50:47+08:00",
-  "data_updated_at": "2026-12-21T16:47:03+08:00",
-  "duration_seconds": 304.3,
-  "ok": true,
-  "links_checked": 760,
-  "live_pages_checked": 754,
+  "checked_at": "2026-12-22T10:40:10+08:00",
+  "data_updated_at": "2026-12-22T08:32:25+08:00",
+  "duration_seconds": 76.0,
+  "ok": false,
+  "links_checked": 120,
+  "live_pages_checked": 118,
   "page_rows_checked": 380,
   "stages": [
     {
@@ -18,26 +18,55 @@
     {
       "scope": "major",
       "check_type": "links_and_ratings",
-      "ok": true,
+      "ok": false,
       "links_checked": 120,
-      "live_pages_checked": 117,
-      "errors": [],
-      "warnings": []
+      "live_pages_checked": 118,
+      "errors": [
+        "Vice Throne BR Google Play 评分不一致：表内 4.0，首次 4.1（484 条），复核 4.1（484 条）"
+      ],
+      "warnings": [
+        "Vice Throne US Google Play 评价条数已变化：表内 482，实际 484",
+        "Vice Throne CA Google Play 评价条数已变化：表内 482，实际 484",
+        "Vice Throne SG Google Play 评价条数已变化：表内 482，实际 484",
+        "Vice Throne MY Google Play 评价条数已变化：表内 482，实际 484",
+        "Vice Throne UK Google Play 评价条数已变化：表内 482，实际 484",
+        "Vice Throne DE Google Play 评价条数已变化：表内 482，实际 484",
+        "Vice Throne FR Google Play 评价条数已变化：表内 482，实际 484",
+        "Vice Throne ES Google Play 评价条数已变化：表内 482，实际 484",
+        "Vice Throne MX Google Play 评价条数已变化：表内 482，实际 484",
+        "Vice Throne BR Google Play 评价条数已变化：表内 482，实际 484",
+        "Vice Throne JP Google Play 评价条数已变化：表内 482，实际 484",
+        "Vice Throne KR Google Play 评价条数已变化：表内 482，实际 484",
+        "Vice Throne TW Google Play 评价条数已变化：表内 482，实际 484",
+        "Vice Throne MO Google Play 评价条数已变化：表内 482，实际 484",
+        "Vice Throne UA Google Play 评价条数已变化：表内 482，实际 484"
+      ]
     },
     {
       "scope": "minor",
       "check_type": "links_only",
-      "ok": true,
-      "links_checked": 640,
-      "live_pages_checked": 637,
-      "errors": [],
-      "warnings": [
-        "Age of Origins TD App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分"
-      ]
+      "ok": false,
+      "skipped": "重点地区自检未通过"
     }
   ],
-  "errors": [],
+  "errors": [
+    "Vice Throne BR Google Play 评分不一致：表内 4.0，首次 4.1（484 条），复核 4.1（484 条）"
+  ],
   "warnings": [
-    "Age of Origins TD App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分"
+    "Vice Throne US Google Play 评价条数已变化：表内 482，实际 484",
+    "Vice Throne CA Google Play 评价条数已变化：表内 482，实际 484",
+    "Vice Throne SG Google Play 评价条数已变化：表内 482，实际 484",
+    "Vice Throne MY Google Play 评价条数已变化：表内 482，实际 484",
+    "Vice Throne UK Google Play 评价条数已变化：表内 482，实际 484",
+    "Vice Throne DE Google Play 评价条数已变化：表内 482，实际 484",
+    "Vice Throne FR Google Play 评价条数已变化：表内 482，实际 484",
+    "Vice Throne ES Google Play 评价条数已变化：表内 482，实际 484",
+    "Vice Throne MX Google Play 评价条数已变化：表内 482，实际 484",
+    "Vice Throne BR Google Play 评价条数已变化：表内 482，实际 484",
+    "Vice Throne JP Google Play 评价条数已变化：表内 482，实际 484",
+    "Vice Throne KR Google Play 评价条数已变化：表内 482，实际 484",
+    "Vice Throne TW Google Play 评价条数已变化：表内 482，实际 484",
+    "Vice Throne MO Google Play 评价条数已变化：表内 482，实际 484",
+    "Vice Throne UA Google Play 评价条数已变化：表内 482，实际 484"
   ]
 }
