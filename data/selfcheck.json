@@ -1,11 +1,11 @@
 {
   "scope": "staged",
-  "checked_at": "2026-12-23T17:40:20+08:00",
-  "data_updated_at": "2026-12-23T16:42:09+08:00",
-  "duration_seconds": 47.4,
-  "ok": false,
-  "links_checked": 120,
-  "live_pages_checked": 118,
+  "checked_at": "2026-12-23T20:45:16+08:00",
+  "data_updated_at": "2026-12-23T20:38:54+08:00",
+  "duration_seconds": 382.1,
+  "ok": true,
+  "links_checked": 760,
+  "live_pages_checked": 754,
   "page_rows_checked": 380,
   "stages": [
     {
@@ -18,27 +18,22 @@
     {
       "scope": "major",
       "check_type": "links_and_ratings",
-      "ok": false,
+      "ok": true,
       "links_checked": 120,
-      "live_pages_checked": 118,
-      "errors": [
-        "Frontier City RU Google Play 评分不一致：表内 2.2，首次 2.3（76 条），复核 2.3（76 条）"
-      ],
-      "warnings": [
-        "Frontier City RU Google Play 评价条数已变化：表内 75，实际 76"
-      ]
+      "live_pages_checked": 117,
+      "errors": [],
+      "warnings": []
     },
     {
       "scope": "minor",
       "check_type": "links_only",
-      "ok": false,
-      "skipped": "重点地区自检未通过"
+      "ok": true,
+      "links_checked": 640,
+      "live_pages_checked": 637,
+      "errors": [],
+      "warnings": []
     }
   ],
-  "errors": [
-    "Frontier City RU Google Play 评分不一致：表内 2.2，首次 2.3（76 条），复核 2.3（76 条）"
-  ],
-  "warnings": [
-    "Frontier City RU Google Play 评价条数已变化：表内 75，实际 76"
-  ]
+  "errors": [],
+  "warnings": []
 }
