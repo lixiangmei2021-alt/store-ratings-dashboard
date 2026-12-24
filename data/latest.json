@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-24T16:29:55+08:00",
+  "fetched_at": "2026-12-24T19:17:04+08:00",
   "update_scope": "all",
   "update_schedule_note": "本轮更新全部上架地区",
   "games": {
@@ -35,7 +35,7 @@
             "url": "https://apps.apple.com/us/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "UK": {
           "country": "UK",
@@ -62,7 +62,7 @@
             "url": "https://apps.apple.com/gb/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CA": {
           "country": "CA",
@@ -89,7 +89,7 @@
             "url": "https://apps.apple.com/ca/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AU": {
           "country": "AU",
@@ -116,7 +116,7 @@
             "url": "https://apps.apple.com/au/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "DE": {
           "country": "DE",
@@ -143,7 +143,7 @@
             "url": "https://apps.apple.com/de/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "FR": {
           "country": "FR",
@@ -170,7 +170,7 @@
             "url": "https://apps.apple.com/fr/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "ES": {
           "country": "ES",
@@ -197,7 +197,7 @@
             "url": "https://apps.apple.com/es/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MX": {
           "country": "MX",
@@ -224,7 +224,7 @@
             "url": "https://apps.apple.com/mx/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BR": {
           "country": "BR",
@@ -251,7 +251,7 @@
             "url": "https://apps.apple.com/br/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MY": {
           "country": "MY",
@@ -278,7 +278,7 @@
             "url": "https://apps.apple.com/my/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "ID": {
           "country": "ID",
@@ -305,7 +305,7 @@
             "url": "https://apps.apple.com/id/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "PH": {
           "country": "PH",
@@ -332,7 +332,7 @@
             "url": "https://apps.apple.com/ph/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "UA": {
           "country": "UA",
@@ -359,7 +359,7 @@
             "url": "https://apps.apple.com/ua/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BY": {
           "country": "BY",
@@ -386,7 +386,7 @@
             "url": "https://apps.apple.com/by/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         }
       },
       "ru": {
@@ -410,7 +410,7 @@
           "error": null,
           "unavailable_reason": "App Store 在 RU 区不可用"
         },
-        "rating_updated_at": "2026-12-24T16:29:55+08:00"
+        "rating_updated_at": "2026-12-24T19:17:04+08:00"
       }
     },
     "vice": {
@@ -435,16 +435,16 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 4.17021,
-            "rating_count": 47,
-            "rating_source": "itunes_lookup",
+            "rating": 4.2,
+            "rating_count": 48,
+            "rating_source": "app_store_page",
             "track_id": 6798176762,
             "track_name": "Vice Throne",
             "bundle_id": "com.camelgames.mnnew",
             "url": "https://apps.apple.com/us/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CA": {
           "country": "CA",
@@ -471,7 +471,7 @@
             "url": "https://apps.apple.com/ca/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AU": {
           "country": "AU",
@@ -498,7 +498,7 @@
             "url": "https://apps.apple.com/au/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SG": {
           "country": "SG",
@@ -525,7 +525,7 @@
             "url": "https://apps.apple.com/sg/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MY": {
           "country": "MY",
@@ -552,7 +552,7 @@
             "url": "https://apps.apple.com/my/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "UK": {
           "country": "UK",
@@ -579,7 +579,7 @@
             "url": "https://apps.apple.com/gb/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "DE": {
           "country": "DE",
@@ -606,7 +606,7 @@
             "url": "https://apps.apple.com/de/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "FR": {
           "country": "FR",
@@ -633,7 +633,7 @@
             "url": "https://apps.apple.com/fr/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "ES": {
           "country": "ES",
@@ -660,7 +660,7 @@
             "url": "https://apps.apple.com/es/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MX": {
           "country": "MX",
@@ -687,7 +687,7 @@
             "url": "https://apps.apple.com/mx/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BR": {
           "country": "BR",
@@ -714,7 +714,7 @@
             "url": "https://apps.apple.com/br/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "JP": {
           "country": "JP",
@@ -741,7 +741,7 @@
             "url": "https://apps.apple.com/jp/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "KR": {
           "country": "KR",
@@ -768,7 +768,7 @@
             "url": "https://apps.apple.com/kr/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TW": {
           "country": "TW",
@@ -795,7 +795,7 @@
             "url": "https://apps.apple.com/tw/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "HK": {
           "country": "HK",
@@ -822,7 +822,7 @@
             "url": "https://apps.apple.com/hk/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MO": {
           "country": "MO",
@@ -849,7 +849,7 @@
             "url": "https://apps.apple.com/mo/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "UA": {
           "country": "UA",
@@ -876,7 +876,7 @@
             "url": "https://apps.apple.com/ua/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BY": {
           "country": "BY",
@@ -903,7 +903,7 @@
             "url": "https://apps.apple.com/by/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         }
       },
       "ru": {
@@ -927,7 +927,7 @@
           "error": null,
           "unavailable_reason": "App Store 在 RU 区不可用"
         },
-        "rating_updated_at": "2026-12-24T16:29:55+08:00"
+        "rating_updated_at": "2026-12-24T19:17:04+08:00"
       }
     },
     "aoo": {
@@ -961,7 +961,7 @@
             "url": "https://apps.apple.com/ae/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AF": {
           "country": "AF",
@@ -988,7 +988,7 @@
             "url": "https://apps.apple.com/af/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AG": {
           "country": "AG",
@@ -1015,7 +1015,7 @@
             "url": "https://apps.apple.com/ag/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AI": {
           "country": "AI",
@@ -1042,7 +1042,7 @@
             "url": "https://apps.apple.com/ai/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AL": {
           "country": "AL",
@@ -1069,7 +1069,7 @@
             "url": "https://apps.apple.com/al/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AM": {
           "country": "AM",
@@ -1096,7 +1096,7 @@
             "url": "https://apps.apple.com/am/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AO": {
           "country": "AO",
@@ -1123,7 +1123,7 @@
             "url": "https://apps.apple.com/ao/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AR": {
           "country": "AR",
@@ -1150,7 +1150,7 @@
             "url": "https://apps.apple.com/ar/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AT": {
           "country": "AT",
@@ -1177,7 +1177,7 @@
             "url": "https://apps.apple.com/at/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AU": {
           "country": "AU",
@@ -1204,7 +1204,7 @@
             "url": "https://apps.apple.com/au/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AZ": {
           "country": "AZ",
@@ -1231,7 +1231,7 @@
             "url": "https://apps.apple.com/az/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BA": {
           "country": "BA",
@@ -1258,7 +1258,7 @@
             "url": "https://apps.apple.com/ba/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BB": {
           "country": "BB",
@@ -1285,7 +1285,7 @@
             "url": "https://apps.apple.com/bb/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BE": {
           "country": "BE",
@@ -1312,7 +1312,7 @@
             "url": "https://apps.apple.com/be/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BF": {
           "country": "BF",
@@ -1339,7 +1339,7 @@
             "url": "https://apps.apple.com/bf/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BG": {
           "country": "BG",
@@ -1366,7 +1366,7 @@
             "url": "https://apps.apple.com/bg/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BH": {
           "country": "BH",
@@ -1393,7 +1393,7 @@
             "url": "https://apps.apple.com/bh/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BJ": {
           "country": "BJ",
@@ -1420,7 +1420,7 @@
             "url": "https://apps.apple.com/bj/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BM": {
           "country": "BM",
@@ -1447,7 +1447,7 @@
             "url": "https://apps.apple.com/bm/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BN": {
           "country": "BN",
@@ -1474,7 +1474,7 @@
             "url": "https://apps.apple.com/bn/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BO": {
           "country": "BO",
@@ -1501,7 +1501,7 @@
             "url": "https://apps.apple.com/bo/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BR": {
           "country": "BR",
@@ -1528,7 +1528,7 @@
             "url": "https://apps.apple.com/br/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BS": {
           "country": "BS",
@@ -1555,7 +1555,7 @@
             "url": "https://apps.apple.com/bs/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BT": {
           "country": "BT",
@@ -1582,7 +1582,7 @@
             "url": "https://apps.apple.com/bt/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BW": {
           "country": "BW",
@@ -1609,7 +1609,7 @@
             "url": "https://apps.apple.com/bw/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BY": {
           "country": "BY",
@@ -1636,7 +1636,7 @@
             "url": "https://apps.apple.com/by/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BZ": {
           "country": "BZ",
@@ -1663,7 +1663,7 @@
             "url": "https://apps.apple.com/bz/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CA": {
           "country": "CA",
@@ -1690,7 +1690,7 @@
             "url": "https://apps.apple.com/ca/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CD": {
           "country": "CD",
@@ -1717,7 +1717,7 @@
             "url": "https://apps.apple.com/cd/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CG": {
           "country": "CG",
@@ -1744,7 +1744,7 @@
             "url": "https://apps.apple.com/cg/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CH": {
           "country": "CH",
@@ -1771,7 +1771,7 @@
             "url": "https://apps.apple.com/ch/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CI": {
           "country": "CI",
@@ -1798,7 +1798,7 @@
             "url": "https://apps.apple.com/ci/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CL": {
           "country": "CL",
@@ -1825,7 +1825,7 @@
             "url": "https://apps.apple.com/cl/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CM": {
           "country": "CM",
@@ -1852,7 +1852,7 @@
             "url": "https://apps.apple.com/cm/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CO": {
           "country": "CO",
@@ -1870,16 +1870,16 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 4.13582,
+            "rating": 4.1,
             "rating_count": 832,
-            "rating_source": "itunes_lookup",
+            "rating_source": "app_store_page",
             "track_id": 1376515087,
             "track_name": "Age of Origins:Tower Defense",
             "bundle_id": "com.camelgames.aoz",
             "url": "https://apps.apple.com/co/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CR": {
           "country": "CR",
@@ -1906,7 +1906,7 @@
             "url": "https://apps.apple.com/cr/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CV": {
           "country": "CV",
@@ -1933,7 +1933,7 @@
             "url": "https://apps.apple.com/cv/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CY": {
           "country": "CY",
@@ -1960,7 +1960,7 @@
             "url": "https://apps.apple.com/cy/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CZ": {
           "country": "CZ",
@@ -1987,7 +1987,7 @@
             "url": "https://apps.apple.com/cz/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "DE": {
           "country": "DE",
@@ -2014,7 +2014,7 @@
             "url": "https://apps.apple.com/de/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "DK": {
           "country": "DK",
@@ -2041,7 +2041,7 @@
             "url": "https://apps.apple.com/dk/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "DM": {
           "country": "DM",
@@ -2068,7 +2068,7 @@
             "url": "https://apps.apple.com/dm/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "DO": {
           "country": "DO",
@@ -2095,7 +2095,7 @@
             "url": "https://apps.apple.com/do/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "DZ": {
           "country": "DZ",
@@ -2122,7 +2122,7 @@
             "url": "https://apps.apple.com/dz/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "EC": {
           "country": "EC",
@@ -2149,7 +2149,7 @@
             "url": "https://apps.apple.com/ec/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "EE": {
           "country": "EE",
@@ -2176,7 +2176,7 @@
             "url": "https://apps.apple.com/ee/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "EG": {
           "country": "EG",
@@ -2194,16 +2194,16 @@
           "apple": {
             "ok": true,
             "available": true,
-            "rating": 4.25471,
+            "rating": 4.3,
             "rating_count": 1327,
-            "rating_source": "itunes_lookup",
+            "rating_source": "app_store_page",
             "track_id": 1376515087,
             "track_name": "Age of Origins:Tower Defense",
             "bundle_id": "com.camelgames.aoz",
             "url": "https://apps.apple.com/eg/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "ES": {
           "country": "ES",
@@ -2230,7 +2230,7 @@
             "url": "https://apps.apple.com/es/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "FI": {
           "country": "FI",
@@ -2257,7 +2257,7 @@
             "url": "https://apps.apple.com/fi/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "FJ": {
           "country": "FJ",
@@ -2284,7 +2284,7 @@
             "url": "https://apps.apple.com/fj/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "FM": {
           "country": "FM",
@@ -2311,7 +2311,7 @@
             "url": "https://apps.apple.com/fm/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "FR": {
           "country": "FR",
@@ -2338,7 +2338,7 @@
             "url": "https://apps.apple.com/fr/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "GA": {
           "country": "GA",
@@ -2365,7 +2365,7 @@
             "url": "https://apps.apple.com/ga/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "GD": {
           "country": "GD",
@@ -2392,7 +2392,7 @@
             "url": "https://apps.apple.com/gd/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "GE": {
           "country": "GE",
@@ -2419,7 +2419,7 @@
             "url": "https://apps.apple.com/ge/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "GH": {
           "country": "GH",
@@ -2446,7 +2446,7 @@
             "url": "https://apps.apple.com/gh/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "GM": {
           "country": "GM",
@@ -2473,7 +2473,7 @@
             "url": "https://apps.apple.com/gm/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "GR": {
           "country": "GR",
@@ -2500,7 +2500,7 @@
             "url": "https://apps.apple.com/gr/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "GT": {
           "country": "GT",
@@ -2527,7 +2527,7 @@
             "url": "https://apps.apple.com/gt/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "GW": {
           "country": "GW",
@@ -2554,7 +2554,7 @@
             "url": "https://apps.apple.com/gw/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "GY": {
           "country": "GY",
@@ -2581,7 +2581,7 @@
             "url": "https://apps.apple.com/gy/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "HK": {
           "country": "HK",
@@ -2608,7 +2608,7 @@
             "url": "https://apps.apple.com/hk/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "HN": {
           "country": "HN",
@@ -2635,7 +2635,7 @@
             "url": "https://apps.apple.com/hn/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "HR": {
           "country": "HR",
@@ -2662,7 +2662,7 @@
             "url": "https://apps.apple.com/hr/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "HU": {
           "country": "HU",
@@ -2689,7 +2689,7 @@
             "url": "https://apps.apple.com/hu/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "ID": {
           "country": "ID",
@@ -2716,7 +2716,7 @@
             "url": "https://apps.apple.com/id/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "IE": {
           "country": "IE",
@@ -2743,7 +2743,7 @@
             "url": "https://apps.apple.com/ie/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "IL": {
           "country": "IL",
@@ -2770,7 +2770,7 @@
             "url": "https://apps.apple.com/il/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "IN": {
           "country": "IN",
@@ -2797,7 +2797,7 @@
             "url": "https://apps.apple.com/in/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "IQ": {
           "country": "IQ",
@@ -2824,7 +2824,7 @@
             "url": "https://apps.apple.com/iq/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "IS": {
           "country": "IS",
@@ -2851,7 +2851,7 @@
             "url": "https://apps.apple.com/is/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "IT": {
           "country": "IT",
@@ -2878,7 +2878,7 @@
             "url": "https://apps.apple.com/it/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "JM": {
           "country": "JM",
@@ -2905,7 +2905,7 @@
             "url": "https://apps.apple.com/jm/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "JO": {
           "country": "JO",
@@ -2932,7 +2932,7 @@
             "url": "https://apps.apple.com/jo/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "JP": {
           "country": "JP",
@@ -2959,7 +2959,7 @@
             "url": "https://apps.apple.com/jp/app/age-of-origins-%E3%82%BE%E3%83%B3%E3%83%93-%E6%9C%AB%E6%97%A5%E6%88%A6%E8%A8%98/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "KE": {
           "country": "KE",
@@ -2986,7 +2986,7 @@
             "url": "https://apps.apple.com/ke/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "KG": {
           "country": "KG",
@@ -3013,7 +3013,7 @@
             "url": "https://apps.apple.com/kg/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "KH": {
           "country": "KH",
@@ -3040,7 +3040,7 @@
             "url": "https://apps.apple.com/kh/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "KN": {
           "country": "KN",
@@ -3067,7 +3067,7 @@
             "url": "https://apps.apple.com/kn/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "KR": {
           "country": "KR",
@@ -3086,7 +3086,7 @@
             "ok": true,
             "available": true,
             "rating": 4.3,
-            "rating_count": 9556,
+            "rating_count": 9557,
             "rating_source": "app_store_page",
             "track_id": 1376515087,
             "track_name": "Age of Origins:Tower Defense",
@@ -3094,7 +3094,7 @@
             "url": "https://apps.apple.com/kr/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "KW": {
           "country": "KW",
@@ -3121,7 +3121,7 @@
             "url": "https://apps.apple.com/kw/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "KY": {
           "country": "KY",
@@ -3148,7 +3148,7 @@
             "url": "https://apps.apple.com/ky/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "KZ": {
           "country": "KZ",
@@ -3175,7 +3175,7 @@
             "url": "https://apps.apple.com/kz/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "LA": {
           "country": "LA",
@@ -3202,7 +3202,7 @@
             "url": "https://apps.apple.com/la/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "LB": {
           "country": "LB",
@@ -3229,7 +3229,7 @@
             "url": "https://apps.apple.com/lb/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "LC": {
           "country": "LC",
@@ -3256,7 +3256,7 @@
             "url": "https://apps.apple.com/lc/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "LK": {
           "country": "LK",
@@ -3283,7 +3283,7 @@
             "url": "https://apps.apple.com/lk/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "LR": {
           "country": "LR",
@@ -3310,7 +3310,7 @@
             "url": "https://apps.apple.com/lr/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "LT": {
           "country": "LT",
@@ -3337,7 +3337,7 @@
             "url": "https://apps.apple.com/lt/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "LU": {
           "country": "LU",
@@ -3364,7 +3364,7 @@
             "url": "https://apps.apple.com/lu/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "LV": {
           "country": "LV",
@@ -3391,7 +3391,7 @@
             "url": "https://apps.apple.com/lv/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "LY": {
           "country": "LY",
@@ -3418,7 +3418,7 @@
             "url": "https://apps.apple.com/ly/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MA": {
           "country": "MA",
@@ -3445,7 +3445,7 @@
             "url": "https://apps.apple.com/ma/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MD": {
           "country": "MD",
@@ -3472,7 +3472,7 @@
             "url": "https://apps.apple.com/md/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "ME": {
           "country": "ME",
@@ -3499,7 +3499,7 @@
             "url": "https://apps.apple.com/me/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MG": {
           "country": "MG",
@@ -3526,7 +3526,7 @@
             "url": "https://apps.apple.com/mg/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MK": {
           "country": "MK",
@@ -3553,7 +3553,7 @@
             "url": "https://apps.apple.com/mk/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "ML": {
           "country": "ML",
@@ -3580,7 +3580,7 @@
             "url": "https://apps.apple.com/ml/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MM": {
           "country": "MM",
@@ -3607,7 +3607,7 @@
             "url": "https://apps.apple.com/mm/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MN": {
           "country": "MN",
@@ -3634,7 +3634,7 @@
             "url": "https://apps.apple.com/mn/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MO": {
           "country": "MO",
@@ -3661,7 +3661,7 @@
             "url": "https://apps.apple.com/mo/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MR": {
           "country": "MR",
@@ -3688,7 +3688,7 @@
             "url": "https://apps.apple.com/mr/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MS": {
           "country": "MS",
@@ -3715,7 +3715,7 @@
             "url": "https://apps.apple.com/ms/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MT": {
           "country": "MT",
@@ -3742,7 +3742,7 @@
             "url": "https://apps.apple.com/mt/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MU": {
           "country": "MU",
@@ -3769,7 +3769,7 @@
             "url": "https://apps.apple.com/mu/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MV": {
           "country": "MV",
@@ -3796,7 +3796,7 @@
             "url": "https://apps.apple.com/mv/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MW": {
           "country": "MW",
@@ -3823,7 +3823,7 @@
             "url": "https://apps.apple.com/mw/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MX": {
           "country": "MX",
@@ -3850,7 +3850,7 @@
             "url": "https://apps.apple.com/mx/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MY": {
           "country": "MY",
@@ -3877,7 +3877,7 @@
             "url": "https://apps.apple.com/my/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MZ": {
           "country": "MZ",
@@ -3904,7 +3904,7 @@
             "url": "https://apps.apple.com/mz/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "NA": {
           "country": "NA",
@@ -3931,7 +3931,7 @@
             "url": "https://apps.apple.com/na/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "NE": {
           "country": "NE",
@@ -3958,7 +3958,7 @@
             "url": "https://apps.apple.com/ne/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "NG": {
           "country": "NG",
@@ -3985,7 +3985,7 @@
             "url": "https://apps.apple.com/ng/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "NI": {
           "country": "NI",
@@ -4012,7 +4012,7 @@
             "url": "https://apps.apple.com/ni/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "NL": {
           "country": "NL",
@@ -4039,7 +4039,7 @@
             "url": "https://apps.apple.com/nl/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "NO": {
           "country": "NO",
@@ -4066,7 +4066,7 @@
             "url": "https://apps.apple.com/no/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "NP": {
           "country": "NP",
@@ -4093,7 +4093,7 @@
             "url": "https://apps.apple.com/np/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "NR": {
           "country": "NR",
@@ -4120,7 +4120,7 @@
             "url": "https://apps.apple.com/nr/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "NZ": {
           "country": "NZ",
@@ -4147,7 +4147,7 @@
             "url": "https://apps.apple.com/nz/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "OM": {
           "country": "OM",
@@ -4174,7 +4174,7 @@
             "url": "https://apps.apple.com/om/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "PA": {
           "country": "PA",
@@ -4201,7 +4201,7 @@
             "url": "https://apps.apple.com/pa/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "PE": {
           "country": "PE",
@@ -4228,7 +4228,7 @@
             "url": "https://apps.apple.com/pe/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "PG": {
           "country": "PG",
@@ -4255,7 +4255,7 @@
             "url": "https://apps.apple.com/pg/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "PH": {
           "country": "PH",
@@ -4282,7 +4282,7 @@
             "url": "https://apps.apple.com/ph/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "PK": {
           "country": "PK",
@@ -4309,7 +4309,7 @@
             "url": "https://apps.apple.com/pk/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "PL": {
           "country": "PL",
@@ -4336,7 +4336,7 @@
             "url": "https://apps.apple.com/pl/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "PT": {
           "country": "PT",
@@ -4363,7 +4363,7 @@
             "url": "https://apps.apple.com/pt/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "PW": {
           "country": "PW",
@@ -4390,7 +4390,7 @@
             "url": "https://apps.apple.com/pw/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "PY": {
           "country": "PY",
@@ -4417,7 +4417,7 @@
             "url": "https://apps.apple.com/py/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "QA": {
           "country": "QA",
@@ -4444,7 +4444,7 @@
             "url": "https://apps.apple.com/qa/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "RO": {
           "country": "RO",
@@ -4471,7 +4471,7 @@
             "url": "https://apps.apple.com/ro/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "RS": {
           "country": "RS",
@@ -4498,7 +4498,7 @@
             "url": "https://apps.apple.com/rs/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "RW": {
           "country": "RW",
@@ -4525,7 +4525,7 @@
             "url": "https://apps.apple.com/rw/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SA": {
           "country": "SA",
@@ -4552,7 +4552,7 @@
             "url": "https://apps.apple.com/sa/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SB": {
           "country": "SB",
@@ -4579,7 +4579,7 @@
             "url": "https://apps.apple.com/sb/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SC": {
           "country": "SC",
@@ -4606,7 +4606,7 @@
             "url": "https://apps.apple.com/sc/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SE": {
           "country": "SE",
@@ -4633,7 +4633,7 @@
             "url": "https://apps.apple.com/se/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SG": {
           "country": "SG",
@@ -4660,7 +4660,7 @@
             "url": "https://apps.apple.com/sg/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SI": {
           "country": "SI",
@@ -4687,7 +4687,7 @@
             "url": "https://apps.apple.com/si/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SK": {
           "country": "SK",
@@ -4714,7 +4714,7 @@
             "url": "https://apps.apple.com/sk/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SL": {
           "country": "SL",
@@ -4741,7 +4741,7 @@
             "url": "https://apps.apple.com/sl/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SN": {
           "country": "SN",
@@ -4768,7 +4768,7 @@
             "url": "https://apps.apple.com/sn/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SR": {
           "country": "SR",
@@ -4795,7 +4795,7 @@
             "url": "https://apps.apple.com/sr/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "ST": {
           "country": "ST",
@@ -4822,7 +4822,7 @@
             "url": "https://apps.apple.com/st/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SV": {
           "country": "SV",
@@ -4849,7 +4849,7 @@
             "url": "https://apps.apple.com/sv/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SZ": {
           "country": "SZ",
@@ -4876,7 +4876,7 @@
             "url": "https://apps.apple.com/sz/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TC": {
           "country": "TC",
@@ -4903,7 +4903,7 @@
             "url": "https://apps.apple.com/tc/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TD": {
           "country": "TD",
@@ -4930,7 +4930,7 @@
             "url": "https://apps.apple.com/td/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TH": {
           "country": "TH",
@@ -4957,7 +4957,7 @@
             "url": "https://apps.apple.com/th/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TJ": {
           "country": "TJ",
@@ -4984,7 +4984,7 @@
             "url": "https://apps.apple.com/tj/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TM": {
           "country": "TM",
@@ -5011,7 +5011,7 @@
             "url": "https://apps.apple.com/tm/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TN": {
           "country": "TN",
@@ -5038,7 +5038,7 @@
             "url": "https://apps.apple.com/tn/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TO": {
           "country": "TO",
@@ -5065,7 +5065,7 @@
             "url": "https://apps.apple.com/to/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TR": {
           "country": "TR",
@@ -5092,7 +5092,7 @@
             "url": "https://apps.apple.com/tr/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TT": {
           "country": "TT",
@@ -5119,7 +5119,7 @@
             "url": "https://apps.apple.com/tt/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TW": {
           "country": "TW",
@@ -5146,7 +5146,7 @@
             "url": "https://apps.apple.com/tw/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TZ": {
           "country": "TZ",
@@ -5173,7 +5173,7 @@
             "url": "https://apps.apple.com/tz/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "UA": {
           "country": "UA",
@@ -5200,7 +5200,7 @@
             "url": "https://apps.apple.com/ua/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "UG": {
           "country": "UG",
@@ -5227,7 +5227,7 @@
             "url": "https://apps.apple.com/ug/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "UK": {
           "country": "UK",
@@ -5254,7 +5254,7 @@
             "url": "https://apps.apple.com/gb/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "US": {
           "country": "US",
@@ -5273,7 +5273,7 @@
             "ok": true,
             "available": true,
             "rating": 4.2,
-            "rating_count": 62234,
+            "rating_count": 62236,
             "rating_source": "app_store_page",
             "track_id": 1376515087,
             "track_name": "Age of Origins:Tower Defense",
@@ -5281,7 +5281,7 @@
             "url": "https://apps.apple.com/us/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "UY": {
           "country": "UY",
@@ -5308,7 +5308,7 @@
             "url": "https://apps.apple.com/uy/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "UZ": {
           "country": "UZ",
@@ -5335,7 +5335,7 @@
             "url": "https://apps.apple.com/uz/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "VC": {
           "country": "VC",
@@ -5362,7 +5362,7 @@
             "url": "https://apps.apple.com/vc/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "VE": {
           "country": "VE",
@@ -5389,7 +5389,7 @@
             "url": "https://apps.apple.com/ve/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "VG": {
           "country": "VG",
@@ -5416,7 +5416,7 @@
             "url": "https://apps.apple.com/vg/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "VU": {
           "country": "VU",
@@ -5443,7 +5443,7 @@
             "url": "https://apps.apple.com/vu/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "XK": {
           "country": "XK",
@@ -5470,7 +5470,7 @@
             "url": "https://apps.apple.com/xk/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "YE": {
           "country": "YE",
@@ -5497,7 +5497,7 @@
             "url": "https://apps.apple.com/ye/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "ZA": {
           "country": "ZA",
@@ -5524,7 +5524,7 @@
             "url": "https://apps.apple.com/za/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "ZM": {
           "country": "ZM",
@@ -5551,7 +5551,7 @@
             "url": "https://apps.apple.com/zm/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "ZW": {
           "country": "ZW",
@@ -5578,7 +5578,7 @@
             "url": "https://apps.apple.com/zw/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         }
       },
       "ru": {
@@ -5606,7 +5606,7 @@
           "url": "https://apps.apple.com/ru/app/age-of-origins-tower-defense/id1376515087?uo=4",
           "error": null
         },
-        "rating_updated_at": "2026-12-24T16:29:55+08:00"
+        "rating_updated_at": "2026-12-24T19:17:04+08:00"
       }
     },
     "wao": {
@@ -5640,7 +5640,7 @@
             "url": "https://apps.apple.com/ae/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AF": {
           "country": "AF",
@@ -5667,7 +5667,7 @@
             "url": "https://apps.apple.com/af/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AG": {
           "country": "AG",
@@ -5694,7 +5694,7 @@
             "url": "https://apps.apple.com/ag/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AI": {
           "country": "AI",
@@ -5721,7 +5721,7 @@
             "url": "https://apps.apple.com/ai/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AL": {
           "country": "AL",
@@ -5748,7 +5748,7 @@
             "url": "https://apps.apple.com/al/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AM": {
           "country": "AM",
@@ -5775,7 +5775,7 @@
             "url": "https://apps.apple.com/am/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AO": {
           "country": "AO",
@@ -5802,7 +5802,7 @@
             "url": "https://apps.apple.com/ao/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AR": {
           "country": "AR",
@@ -5829,7 +5829,7 @@
             "url": "https://apps.apple.com/ar/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AT": {
           "country": "AT",
@@ -5856,7 +5856,7 @@
             "url": "https://apps.apple.com/at/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AU": {
           "country": "AU",
@@ -5883,7 +5883,7 @@
             "url": "https://apps.apple.com/au/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "AZ": {
           "country": "AZ",
@@ -5910,7 +5910,7 @@
             "url": "https://apps.apple.com/az/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BA": {
           "country": "BA",
@@ -5937,7 +5937,7 @@
             "url": "https://apps.apple.com/ba/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BB": {
           "country": "BB",
@@ -5964,7 +5964,7 @@
             "url": "https://apps.apple.com/bb/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BE": {
           "country": "BE",
@@ -5991,7 +5991,7 @@
             "url": "https://apps.apple.com/be/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BF": {
           "country": "BF",
@@ -6018,7 +6018,7 @@
             "url": "https://apps.apple.com/bf/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BG": {
           "country": "BG",
@@ -6045,7 +6045,7 @@
             "url": "https://apps.apple.com/bg/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BH": {
           "country": "BH",
@@ -6072,7 +6072,7 @@
             "url": "https://apps.apple.com/bh/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BJ": {
           "country": "BJ",
@@ -6099,7 +6099,7 @@
             "url": "https://apps.apple.com/bj/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BM": {
           "country": "BM",
@@ -6126,7 +6126,7 @@
             "url": "https://apps.apple.com/bm/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BN": {
           "country": "BN",
@@ -6153,7 +6153,7 @@
             "url": "https://apps.apple.com/bn/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BO": {
           "country": "BO",
@@ -6180,7 +6180,7 @@
             "url": "https://apps.apple.com/bo/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BR": {
           "country": "BR",
@@ -6207,7 +6207,7 @@
             "url": "https://apps.apple.com/br/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BS": {
           "country": "BS",
@@ -6234,7 +6234,7 @@
             "url": "https://apps.apple.com/bs/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BT": {
           "country": "BT",
@@ -6261,7 +6261,7 @@
             "url": "https://apps.apple.com/bt/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BW": {
           "country": "BW",
@@ -6288,7 +6288,7 @@
             "url": "https://apps.apple.com/bw/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BY": {
           "country": "BY",
@@ -6315,7 +6315,7 @@
             "url": "https://apps.apple.com/by/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "BZ": {
           "country": "BZ",
@@ -6342,7 +6342,7 @@
             "url": "https://apps.apple.com/bz/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CA": {
           "country": "CA",
@@ -6369,7 +6369,7 @@
             "url": "https://apps.apple.com/ca/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CD": {
           "country": "CD",
@@ -6396,7 +6396,7 @@
             "url": "https://apps.apple.com/cd/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CG": {
           "country": "CG",
@@ -6423,7 +6423,7 @@
             "url": "https://apps.apple.com/cg/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CH": {
           "country": "CH",
@@ -6450,7 +6450,7 @@
             "url": "https://apps.apple.com/ch/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CI": {
           "country": "CI",
@@ -6477,7 +6477,7 @@
             "url": "https://apps.apple.com/ci/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CL": {
           "country": "CL",
@@ -6504,7 +6504,7 @@
             "url": "https://apps.apple.com/cl/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CM": {
           "country": "CM",
@@ -6531,7 +6531,7 @@
             "url": "https://apps.apple.com/cm/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CO": {
           "country": "CO",
@@ -6558,7 +6558,7 @@
             "url": "https://apps.apple.com/co/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CR": {
           "country": "CR",
@@ -6585,7 +6585,7 @@
             "url": "https://apps.apple.com/cr/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CV": {
           "country": "CV",
@@ -6612,7 +6612,7 @@
             "url": "https://apps.apple.com/cv/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CY": {
           "country": "CY",
@@ -6639,7 +6639,7 @@
             "url": "https://apps.apple.com/cy/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "CZ": {
           "country": "CZ",
@@ -6666,7 +6666,7 @@
             "url": "https://apps.apple.com/cz/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "DE": {
           "country": "DE",
@@ -6693,7 +6693,7 @@
             "url": "https://apps.apple.com/de/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "DK": {
           "country": "DK",
@@ -6720,7 +6720,7 @@
             "url": "https://apps.apple.com/dk/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "DM": {
           "country": "DM",
@@ -6747,7 +6747,7 @@
             "url": "https://apps.apple.com/dm/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "DO": {
           "country": "DO",
@@ -6774,7 +6774,7 @@
             "url": "https://apps.apple.com/do/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "DZ": {
           "country": "DZ",
@@ -6801,7 +6801,7 @@
             "url": "https://apps.apple.com/dz/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "EC": {
           "country": "EC",
@@ -6828,7 +6828,7 @@
             "url": "https://apps.apple.com/ec/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "EE": {
           "country": "EE",
@@ -6855,7 +6855,7 @@
             "url": "https://apps.apple.com/ee/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "EG": {
           "country": "EG",
@@ -6882,7 +6882,7 @@
             "url": "https://apps.apple.com/eg/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "ES": {
           "country": "ES",
@@ -6901,7 +6901,7 @@
             "ok": true,
             "available": true,
             "rating": 4.4,
-            "rating_count": 1214,
+            "rating_count": 1213,
             "rating_source": "app_store_page",
             "track_id": 1071744151,
             "track_name": "War and Order",
@@ -6909,7 +6909,7 @@
             "url": "https://apps.apple.com/es/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "FI": {
           "country": "FI",
@@ -6936,7 +6936,7 @@
             "url": "https://apps.apple.com/fi/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "FJ": {
           "country": "FJ",
@@ -6963,7 +6963,7 @@
             "url": "https://apps.apple.com/fj/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "FM": {
           "country": "FM",
@@ -6990,7 +6990,7 @@
             "url": "https://apps.apple.com/fm/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "FR": {
           "country": "FR",
@@ -7017,7 +7017,7 @@
             "url": "https://apps.apple.com/fr/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "GA": {
           "country": "GA",
@@ -7044,7 +7044,7 @@
             "url": "https://apps.apple.com/ga/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "GD": {
           "country": "GD",
@@ -7071,7 +7071,7 @@
             "url": "https://apps.apple.com/gd/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "GE": {
           "country": "GE",
@@ -7098,7 +7098,7 @@
             "url": "https://apps.apple.com/ge/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "GH": {
           "country": "GH",
@@ -7125,7 +7125,7 @@
             "url": "https://apps.apple.com/gh/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "GM": {
           "country": "GM",
@@ -7152,7 +7152,7 @@
             "url": "https://apps.apple.com/gm/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "GR": {
           "country": "GR",
@@ -7179,7 +7179,7 @@
             "url": "https://apps.apple.com/gr/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "GT": {
           "country": "GT",
@@ -7206,7 +7206,7 @@
             "url": "https://apps.apple.com/gt/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "GW": {
           "country": "GW",
@@ -7233,7 +7233,7 @@
             "url": "https://apps.apple.com/gw/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "GY": {
           "country": "GY",
@@ -7260,7 +7260,7 @@
             "url": "https://apps.apple.com/gy/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "HK": {
           "country": "HK",
@@ -7287,7 +7287,7 @@
             "url": "https://apps.apple.com/hk/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "HN": {
           "country": "HN",
@@ -7314,7 +7314,7 @@
             "url": "https://apps.apple.com/hn/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "HR": {
           "country": "HR",
@@ -7341,7 +7341,7 @@
             "url": "https://apps.apple.com/hr/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "HU": {
           "country": "HU",
@@ -7368,7 +7368,7 @@
             "url": "https://apps.apple.com/hu/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "ID": {
           "country": "ID",
@@ -7395,7 +7395,7 @@
             "url": "https://apps.apple.com/id/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "IE": {
           "country": "IE",
@@ -7422,7 +7422,7 @@
             "url": "https://apps.apple.com/ie/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "IL": {
           "country": "IL",
@@ -7449,7 +7449,7 @@
             "url": "https://apps.apple.com/il/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "IN": {
           "country": "IN",
@@ -7472,7 +7472,7 @@
             "error": null,
             "unavailable_reason": "App Store 未在此地区上架"
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "IQ": {
           "country": "IQ",
@@ -7499,7 +7499,7 @@
             "url": "https://apps.apple.com/iq/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "IS": {
           "country": "IS",
@@ -7526,7 +7526,7 @@
             "url": "https://apps.apple.com/is/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "IT": {
           "country": "IT",
@@ -7553,7 +7553,7 @@
             "url": "https://apps.apple.com/it/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "JM": {
           "country": "JM",
@@ -7580,7 +7580,7 @@
             "url": "https://apps.apple.com/jm/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "JO": {
           "country": "JO",
@@ -7607,7 +7607,7 @@
             "url": "https://apps.apple.com/jo/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "JP": {
           "country": "JP",
@@ -7634,7 +7634,7 @@
             "url": "https://apps.apple.com/jp/app/war-and-order-%E3%82%A6%E3%82%A9%E3%83%BC-%E3%82%A2%E3%83%B3%E3%83%89-%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "KE": {
           "country": "KE",
@@ -7661,7 +7661,7 @@
             "url": "https://apps.apple.com/ke/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "KG": {
           "country": "KG",
@@ -7688,7 +7688,7 @@
             "url": "https://apps.apple.com/kg/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "KH": {
           "country": "KH",
@@ -7715,7 +7715,7 @@
             "url": "https://apps.apple.com/kh/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "KN": {
           "country": "KN",
@@ -7742,7 +7742,7 @@
             "url": "https://apps.apple.com/kn/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "KR": {
           "country": "KR",
@@ -7769,7 +7769,7 @@
             "url": "https://apps.apple.com/kr/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "KW": {
           "country": "KW",
@@ -7796,7 +7796,7 @@
             "url": "https://apps.apple.com/kw/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "KY": {
           "country": "KY",
@@ -7823,7 +7823,7 @@
             "url": "https://apps.apple.com/ky/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "KZ": {
           "country": "KZ",
@@ -7850,7 +7850,7 @@
             "url": "https://apps.apple.com/kz/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "LA": {
           "country": "LA",
@@ -7877,7 +7877,7 @@
             "url": "https://apps.apple.com/la/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "LB": {
           "country": "LB",
@@ -7904,7 +7904,7 @@
             "url": "https://apps.apple.com/lb/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "LC": {
           "country": "LC",
@@ -7931,7 +7931,7 @@
             "url": "https://apps.apple.com/lc/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "LK": {
           "country": "LK",
@@ -7958,7 +7958,7 @@
             "url": "https://apps.apple.com/lk/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "LR": {
           "country": "LR",
@@ -7985,7 +7985,7 @@
             "url": "https://apps.apple.com/lr/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "LT": {
           "country": "LT",
@@ -8012,7 +8012,7 @@
             "url": "https://apps.apple.com/lt/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "LU": {
           "country": "LU",
@@ -8039,7 +8039,7 @@
             "url": "https://apps.apple.com/lu/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "LV": {
           "country": "LV",
@@ -8066,7 +8066,7 @@
             "url": "https://apps.apple.com/lv/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "LY": {
           "country": "LY",
@@ -8093,7 +8093,7 @@
             "url": "https://apps.apple.com/ly/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MA": {
           "country": "MA",
@@ -8120,7 +8120,7 @@
             "url": "https://apps.apple.com/ma/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MD": {
           "country": "MD",
@@ -8147,7 +8147,7 @@
             "url": "https://apps.apple.com/md/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "ME": {
           "country": "ME",
@@ -8174,7 +8174,7 @@
             "url": "https://apps.apple.com/me/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MG": {
           "country": "MG",
@@ -8201,7 +8201,7 @@
             "url": "https://apps.apple.com/mg/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MK": {
           "country": "MK",
@@ -8228,7 +8228,7 @@
             "url": "https://apps.apple.com/mk/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "ML": {
           "country": "ML",
@@ -8255,7 +8255,7 @@
             "url": "https://apps.apple.com/ml/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MM": {
           "country": "MM",
@@ -8282,7 +8282,7 @@
             "url": "https://apps.apple.com/mm/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MN": {
           "country": "MN",
@@ -8309,7 +8309,7 @@
             "url": "https://apps.apple.com/mn/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MO": {
           "country": "MO",
@@ -8336,7 +8336,7 @@
             "url": "https://apps.apple.com/mo/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MR": {
           "country": "MR",
@@ -8363,7 +8363,7 @@
             "url": "https://apps.apple.com/mr/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MS": {
           "country": "MS",
@@ -8390,7 +8390,7 @@
             "url": "https://apps.apple.com/ms/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MT": {
           "country": "MT",
@@ -8417,7 +8417,7 @@
             "url": "https://apps.apple.com/mt/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MU": {
           "country": "MU",
@@ -8444,7 +8444,7 @@
             "url": "https://apps.apple.com/mu/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MV": {
           "country": "MV",
@@ -8471,7 +8471,7 @@
             "url": "https://apps.apple.com/mv/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MW": {
           "country": "MW",
@@ -8498,7 +8498,7 @@
             "url": "https://apps.apple.com/mw/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MX": {
           "country": "MX",
@@ -8525,7 +8525,7 @@
             "url": "https://apps.apple.com/mx/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MY": {
           "country": "MY",
@@ -8552,7 +8552,7 @@
             "url": "https://apps.apple.com/my/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "MZ": {
           "country": "MZ",
@@ -8579,7 +8579,7 @@
             "url": "https://apps.apple.com/mz/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "NA": {
           "country": "NA",
@@ -8606,7 +8606,7 @@
             "url": "https://apps.apple.com/na/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "NE": {
           "country": "NE",
@@ -8633,7 +8633,7 @@
             "url": "https://apps.apple.com/ne/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "NG": {
           "country": "NG",
@@ -8656,7 +8656,7 @@
             "error": null,
             "unavailable_reason": "App Store 未在此地区上架"
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "NI": {
           "country": "NI",
@@ -8683,7 +8683,7 @@
             "url": "https://apps.apple.com/ni/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "NL": {
           "country": "NL",
@@ -8710,7 +8710,7 @@
             "url": "https://apps.apple.com/nl/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "NO": {
           "country": "NO",
@@ -8737,7 +8737,7 @@
             "url": "https://apps.apple.com/no/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "NP": {
           "country": "NP",
@@ -8764,7 +8764,7 @@
             "url": "https://apps.apple.com/np/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "NR": {
           "country": "NR",
@@ -8791,7 +8791,7 @@
             "url": "https://apps.apple.com/nr/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "NZ": {
           "country": "NZ",
@@ -8818,7 +8818,7 @@
             "url": "https://apps.apple.com/nz/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "OM": {
           "country": "OM",
@@ -8845,7 +8845,7 @@
             "url": "https://apps.apple.com/om/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "PA": {
           "country": "PA",
@@ -8872,7 +8872,7 @@
             "url": "https://apps.apple.com/pa/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "PE": {
           "country": "PE",
@@ -8899,7 +8899,7 @@
             "url": "https://apps.apple.com/pe/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "PG": {
           "country": "PG",
@@ -8926,7 +8926,7 @@
             "url": "https://apps.apple.com/pg/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "PH": {
           "country": "PH",
@@ -8945,7 +8945,7 @@
             "ok": true,
             "available": true,
             "rating": 4.6,
-            "rating_count": 265,
+            "rating_count": 266,
             "rating_source": "app_store_page",
             "track_id": 1071744151,
             "track_name": "War and Order",
@@ -8953,7 +8953,7 @@
             "url": "https://apps.apple.com/ph/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "PK": {
           "country": "PK",
@@ -8980,7 +8980,7 @@
             "url": "https://apps.apple.com/pk/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "PL": {
           "country": "PL",
@@ -9007,7 +9007,7 @@
             "url": "https://apps.apple.com/pl/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "PT": {
           "country": "PT",
@@ -9034,7 +9034,7 @@
             "url": "https://apps.apple.com/pt/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "PW": {
           "country": "PW",
@@ -9061,7 +9061,7 @@
             "url": "https://apps.apple.com/pw/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "PY": {
           "country": "PY",
@@ -9088,7 +9088,7 @@
             "url": "https://apps.apple.com/py/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "QA": {
           "country": "QA",
@@ -9115,7 +9115,7 @@
             "url": "https://apps.apple.com/qa/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "RO": {
           "country": "RO",
@@ -9142,7 +9142,7 @@
             "url": "https://apps.apple.com/ro/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "RS": {
           "country": "RS",
@@ -9169,7 +9169,7 @@
             "url": "https://apps.apple.com/rs/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "RW": {
           "country": "RW",
@@ -9196,7 +9196,7 @@
             "url": "https://apps.apple.com/rw/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SA": {
           "country": "SA",
@@ -9223,7 +9223,7 @@
             "url": "https://apps.apple.com/sa/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SB": {
           "country": "SB",
@@ -9250,7 +9250,7 @@
             "url": "https://apps.apple.com/sb/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SC": {
           "country": "SC",
@@ -9277,7 +9277,7 @@
             "url": "https://apps.apple.com/sc/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SE": {
           "country": "SE",
@@ -9304,7 +9304,7 @@
             "url": "https://apps.apple.com/se/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SG": {
           "country": "SG",
@@ -9331,7 +9331,7 @@
             "url": "https://apps.apple.com/sg/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SI": {
           "country": "SI",
@@ -9358,7 +9358,7 @@
             "url": "https://apps.apple.com/si/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SK": {
           "country": "SK",
@@ -9385,7 +9385,7 @@
             "url": "https://apps.apple.com/sk/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SL": {
           "country": "SL",
@@ -9412,7 +9412,7 @@
             "url": "https://apps.apple.com/sl/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SN": {
           "country": "SN",
@@ -9439,7 +9439,7 @@
             "url": "https://apps.apple.com/sn/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SR": {
           "country": "SR",
@@ -9466,7 +9466,7 @@
             "url": "https://apps.apple.com/sr/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "ST": {
           "country": "ST",
@@ -9493,7 +9493,7 @@
             "url": "https://apps.apple.com/st/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SV": {
           "country": "SV",
@@ -9520,7 +9520,7 @@
             "url": "https://apps.apple.com/sv/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "SZ": {
           "country": "SZ",
@@ -9547,7 +9547,7 @@
             "url": "https://apps.apple.com/sz/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TC": {
           "country": "TC",
@@ -9574,7 +9574,7 @@
             "url": "https://apps.apple.com/tc/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TD": {
           "country": "TD",
@@ -9601,7 +9601,7 @@
             "url": "https://apps.apple.com/td/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TH": {
           "country": "TH",
@@ -9628,7 +9628,7 @@
             "url": "https://apps.apple.com/th/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TJ": {
           "country": "TJ",
@@ -9655,7 +9655,7 @@
             "url": "https://apps.apple.com/tj/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TM": {
           "country": "TM",
@@ -9682,7 +9682,7 @@
             "url": "https://apps.apple.com/tm/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TN": {
           "country": "TN",
@@ -9709,7 +9709,7 @@
             "url": "https://apps.apple.com/tn/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TO": {
           "country": "TO",
@@ -9736,7 +9736,7 @@
             "url": "https://apps.apple.com/to/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TR": {
           "country": "TR",
@@ -9763,7 +9763,7 @@
             "url": "https://apps.apple.com/tr/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TT": {
           "country": "TT",
@@ -9790,7 +9790,7 @@
             "url": "https://apps.apple.com/tt/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TW": {
           "country": "TW",
@@ -9817,7 +9817,7 @@
             "url": "https://apps.apple.com/tw/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "TZ": {
           "country": "TZ",
@@ -9844,7 +9844,7 @@
             "url": "https://apps.apple.com/tz/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "UA": {
           "country": "UA",
@@ -9871,7 +9871,7 @@
             "url": "https://apps.apple.com/ua/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "UG": {
           "country": "UG",
@@ -9894,7 +9894,7 @@
             "error": null,
             "unavailable_reason": "App Store 未在此地区上架"
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "UK": {
           "country": "UK",
@@ -9921,7 +9921,7 @@
             "url": "https://apps.apple.com/gb/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "US": {
           "country": "US",
@@ -9940,7 +9940,7 @@
             "ok": true,
             "available": true,
             "rating": 4.5,
-            "rating_count": 49106,
+            "rating_count": 49107,
             "rating_source": "app_store_page",
             "track_id": 1071744151,
             "track_name": "War and Order",
@@ -9948,7 +9948,7 @@
             "url": "https://apps.apple.com/us/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "UY": {
           "country": "UY",
@@ -9975,7 +9975,7 @@
             "url": "https://apps.apple.com/uy/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "UZ": {
           "country": "UZ",
@@ -10002,7 +10002,7 @@
             "url": "https://apps.apple.com/uz/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "VC": {
           "country": "VC",
@@ -10029,7 +10029,7 @@
             "url": "https://apps.apple.com/vc/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "VE": {
           "country": "VE",
@@ -10056,7 +10056,7 @@
             "url": "https://apps.apple.com/ve/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "VG": {
           "country": "VG",
@@ -10083,7 +10083,7 @@
             "url": "https://apps.apple.com/vg/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "VU": {
           "country": "VU",
@@ -10110,7 +10110,7 @@
             "url": "https://apps.apple.com/vu/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "XK": {
           "country": "XK",
@@ -10137,7 +10137,7 @@
             "url": "https://apps.apple.com/xk/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "YE": {
           "country": "YE",
@@ -10164,7 +10164,7 @@
             "url": "https://apps.apple.com/ye/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "ZA": {
           "country": "ZA",
@@ -10191,7 +10191,7 @@
             "url": "https://apps.apple.com/za/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "ZM": {
           "country": "ZM",
@@ -10218,7 +10218,7 @@
             "url": "https://apps.apple.com/zm/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
         "ZW": {
           "country": "ZW",
@@ -10241,7 +10241,7 @@
             "error": null,
             "unavailable_reason": "App Store 未在此地区上架"
           },
-          "rating_updated_at": "2026-12-24T16:29:55+08:00"
+          "rating_updated_at": "2026-12-24T19:17:04+08:00"
         }
       },
       "ru": {
@@ -10269,7 +10269,7 @@
           "url": "https://apps.apple.com/ru/app/war-and-order/id1071744151?uo=4",
           "error": null
         },
-        "rating_updated_at": "2026-12-24T16:29:55+08:00"
+        "rating_updated_at": "2026-12-24T19:17:04+08:00"
       }
     }
   },
@@ -10280,6 +10280,6 @@
     "apple_total": 374
   },
   "errors": [],
-  "finished_at": "2026-12-24T16:29:55+08:00",
-  "duration_seconds": 741.2
+  "finished_at": "2026-12-24T19:17:04+08:00",
+  "duration_seconds": 735.2
 }
