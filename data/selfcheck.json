@@ -1,8 +1,8 @@
 {
-  "scope": "all",
-  "checked_at": "2026-12-24T16:34:07+08:00",
-  "data_updated_at": "2026-12-24T16:29:55+08:00",
-  "duration_seconds": 251.9,
+  "scope": "staged",
+  "checked_at": "2026-12-25T00:08:30+08:00",
+  "data_updated_at": "2026-12-24T23:12:05+08:00",
+  "duration_seconds": 419.4,
   "ok": true,
   "links_checked": 760,
   "live_pages_checked": 754,
@@ -16,23 +16,57 @@
       "warnings": []
     },
     {
-      "scope": "all",
+      "scope": "major",
       "check_type": "links_and_ratings",
       "ok": true,
-      "links_checked": 760,
-      "live_pages_checked": 754,
+      "links_checked": 120,
+      "live_pages_checked": 117,
       "errors": [],
       "warnings": [
-        "Vice Throne US App Store 页面未解析到评分，改用接口核对",
-        "Age of Origins CO App Store 页面未解析到评分，改用接口核对",
-        "Age of Origins EG App Store 页面未解析到评分，改用接口核对"
+        "Vice Throne TW App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分"
+      ]
+    },
+    {
+      "scope": "minor",
+      "check_type": "links_only",
+      "ok": true,
+      "links_checked": 640,
+      "live_pages_checked": 637,
+      "errors": [],
+      "warnings": [
+        "Age of Origins MG App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+        "Age of Origins MK App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+        "Age of Origins ML App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+        "Age of Origins MM App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+        "Age of Origins MN App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+        "Age of Origins MO App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+        "Age of Origins MR App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+        "Age of Origins MS App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+        "Age of Origins MT App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+        "Age of Origins MU App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+        "Age of Origins MV App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+        "Age of Origins MW App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+        "Age of Origins MX App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+        "Age of Origins MY App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分"
       ]
     }
   ],
   "errors": [],
   "warnings": [
-    "Vice Throne US App Store 页面未解析到评分，改用接口核对",
-    "Age of Origins CO App Store 页面未解析到评分，改用接口核对",
-    "Age of Origins EG App Store 页面未解析到评分，改用接口核对"
+    "Vice Throne TW App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+    "Age of Origins MG App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+    "Age of Origins MK App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+    "Age of Origins ML App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+    "Age of Origins MM App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+    "Age of Origins MN App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+    "Age of Origins MO App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+    "Age of Origins MR App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+    "Age of Origins MS App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+    "Age of Origins MT App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+    "Age of Origins MU App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+    "Age of Origins MV App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+    "Age of Origins MW App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+    "Age of Origins MX App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+    "Age of Origins MY App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分"
   ]
 }
