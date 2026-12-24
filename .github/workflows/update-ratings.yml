@@ -10,6 +10,7 @@ on:
     - cron: "57 23 * * *" # 08:00 CST, previous UTC day
     - cron: "57 1 * * *"  # 10:00 CST
     - cron: "57 3 * * *"  # 12:00 CST
+    - cron: "57 4 * * *"  # 13:00 CST backup if the noon all-region run was missed
     - cron: "57 7 * * *"  # 16:00 CST
     - cron: "57 8 * * *"  # 17:00 CST
     - cron: "57 11 * * *" # 20:00 CST
@@ -108,6 +109,29 @@ jobs:
                 ;;
               "57 3 * * *")
                 echo "update_scope=all" >> "$GITHUB_OUTPUT"
+                echo "selfcheck_scope=none" >> "$GITHUB_OUTPUT"
+                ;;
+              "57 4 * * *")
+                fallback_scope="$(python - <<'PY'
+          import json
+          from datetime import datetime, timedelta, timezone
+          from pathlib import Path
+
+          try:
+              data = json.loads(Path("data/latest.json").read_text(encoding="utf-8"))
+              fetched = datetime.fromisoformat(data.get("fetched_at", ""))
+              china = timezone(timedelta(hours=8))
+              if fetched.tzinfo is None:
+                  fetched = fetched.replace(tzinfo=china)
+              today = datetime.now(timezone.utc).astimezone(china).date()
+              updated_today = data.get("update_scope") == "all" and fetched.astimezone(china).date() == today
+          except Exception:
+              updated_today = False
+
+          print("none" if updated_today else "all")
+          PY
+          )"
+                echo "update_scope=$fallback_scope" >> "$GITHUB_OUTPUT"
                 echo "selfcheck_scope=none" >> "$GITHUB_OUTPUT"
                 ;;
               "57 1 * * *"|"57 8 * * *")
