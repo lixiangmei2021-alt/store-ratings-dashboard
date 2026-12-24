@@ -1,8 +1,8 @@
 {
   "scope": "staged",
-  "checked_at": "2026-12-23T20:45:16+08:00",
-  "data_updated_at": "2026-12-23T20:38:54+08:00",
-  "duration_seconds": 382.1,
+  "checked_at": "2026-12-24T10:45:16+08:00",
+  "data_updated_at": "2026-12-24T08:32:50+08:00",
+  "duration_seconds": 434.0,
   "ok": true,
   "links_checked": 760,
   "live_pages_checked": 754,
@@ -22,7 +22,29 @@
       "links_checked": 120,
       "live_pages_checked": 117,
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "Frontier City US Google Play 评价条数已变化：表内 475，实际 474",
+        "Frontier City UK Google Play 评价条数已变化：表内 475，实际 474",
+        "Frontier City ES Google Play 评价条数已变化：表内 475，实际 474",
+        "Frontier City BR Google Play 评价条数已变化：表内 475，实际 474",
+        "Frontier City MY Google Play 评价条数已变化：表内 475，实际 474",
+        "Frontier City ID Google Play 评价条数已变化：表内 475，实际 474",
+        "Frontier City PH Google Play 评价条数已变化：表内 475，实际 474",
+        "Frontier City UA Google Play 评价条数已变化：表内 475，实际 474",
+        "Vice Throne CA Google Play 评价条数已变化：表内 496，实际 494",
+        "Vice Throne SG Google Play 评价条数已变化：表内 496，实际 494",
+        "Vice Throne MY Google Play 评价条数已变化：表内 496，实际 494",
+        "Vice Throne UK Google Play 评价条数已变化：表内 496，实际 494",
+        "Vice Throne DE Google Play 评价条数已变化：表内 496，实际 494",
+        "Vice Throne FR Google Play 评价条数已变化：表内 496，实际 494",
+        "Vice Throne ES Google Play 评价条数已变化：表内 496，实际 494",
+        "Vice Throne MX Google Play 评价条数已变化：表内 496，实际 494",
+        "Vice Throne BR Google Play 评价条数已变化：表内 496，实际 494",
+        "Vice Throne JP Google Play 评价条数已变化：表内 496，实际 494",
+        "Vice Throne TW Google Play 评价条数已变化：表内 496，实际 494",
+        "Vice Throne MO Google Play 评价条数已变化：表内 496，实际 494",
+        "Vice Throne UA Google Play 评价条数已变化：表内 496，实际 494"
+      ]
     },
     {
       "scope": "minor",
@@ -35,5 +57,27 @@
     }
   ],
   "errors": [],
-  "warnings": []
+  "warnings": [
+    "Frontier City US Google Play 评价条数已变化：表内 475，实际 474",
+    "Frontier City UK Google Play 评价条数已变化：表内 475，实际 474",
+    "Frontier City ES Google Play 评价条数已变化：表内 475，实际 474",
+    "Frontier City BR Google Play 评价条数已变化：表内 475，实际 474",
+    "Frontier City MY Google Play 评价条数已变化：表内 475，实际 474",
+    "Frontier City ID Google Play 评价条数已变化：表内 475，实际 474",
+    "Frontier City PH Google Play 评价条数已变化：表内 475，实际 474",
+    "Frontier City UA Google Play 评价条数已变化：表内 475，实际 474",
+    "Vice Throne CA Google Play 评价条数已变化：表内 496，实际 494",
+    "Vice Throne SG Google Play 评价条数已变化：表内 496，实际 494",
+    "Vice Throne MY Google Play 评价条数已变化：表内 496，实际 494",
+    "Vice Throne UK Google Play 评价条数已变化：表内 496，实际 494",
+    "Vice Throne DE Google Play 评价条数已变化：表内 496，实际 494",
+    "Vice Throne FR Google Play 评价条数已变化：表内 496，实际 494",
+    "Vice Throne ES Google Play 评价条数已变化：表内 496，实际 494",
+    "Vice Throne MX Google Play 评价条数已变化：表内 496，实际 494",
+    "Vice Throne BR Google Play 评价条数已变化：表内 496，实际 494",
+    "Vice Throne JP Google Play 评价条数已变化：表内 496，实际 494",
+    "Vice Throne TW Google Play 评价条数已变化：表内 496，实际 494",
+    "Vice Throne MO Google Play 评价条数已变化：表内 496，实际 494",
+    "Vice Throne UA Google Play 评价条数已变化：表内 496，实际 494"
+  ]
 }
