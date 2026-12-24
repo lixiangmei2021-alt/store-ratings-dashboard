@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "fetched_at": "2026-12-24T19:17:04+08:00",
-  "update_scope": "all",
-  "update_schedule_note": "本轮更新全部上架地区",
+  "fetched_at": "2026-12-24T23:12:05+08:00",
+  "update_scope": "major",
+  "update_schedule_note": "本轮更新各产品重点地区；AOO 与 WAO 其他地区每天 12:00 更新",
   "games": {
     "frontier": {
       "name": "Frontier City",
@@ -35,7 +35,7 @@
             "url": "https://apps.apple.com/us/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "UK": {
           "country": "UK",
@@ -62,7 +62,7 @@
             "url": "https://apps.apple.com/gb/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "CA": {
           "country": "CA",
@@ -89,7 +89,7 @@
             "url": "https://apps.apple.com/ca/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "AU": {
           "country": "AU",
@@ -116,7 +116,7 @@
             "url": "https://apps.apple.com/au/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "DE": {
           "country": "DE",
@@ -143,7 +143,7 @@
             "url": "https://apps.apple.com/de/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "FR": {
           "country": "FR",
@@ -170,7 +170,7 @@
             "url": "https://apps.apple.com/fr/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "ES": {
           "country": "ES",
@@ -197,7 +197,7 @@
             "url": "https://apps.apple.com/es/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "MX": {
           "country": "MX",
@@ -224,7 +224,7 @@
             "url": "https://apps.apple.com/mx/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "BR": {
           "country": "BR",
@@ -251,7 +251,7 @@
             "url": "https://apps.apple.com/br/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "MY": {
           "country": "MY",
@@ -278,7 +278,7 @@
             "url": "https://apps.apple.com/my/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "ID": {
           "country": "ID",
@@ -305,7 +305,7 @@
             "url": "https://apps.apple.com/id/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "PH": {
           "country": "PH",
@@ -332,7 +332,7 @@
             "url": "https://apps.apple.com/ph/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "UA": {
           "country": "UA",
@@ -359,7 +359,7 @@
             "url": "https://apps.apple.com/ua/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "BY": {
           "country": "BY",
@@ -386,7 +386,7 @@
             "url": "https://apps.apple.com/by/app/frontier-city/id6751943304?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         }
       },
       "ru": {
@@ -397,8 +397,8 @@
         "google": {
           "ok": true,
           "rating": 2.3,
-          "rating_count": 76,
-          "rating_count_text": "Отзывы: 76",
+          "rating_count": 78,
+          "rating_count_text": "Отзывы: 78",
           "title": "Frontier City",
           "error": null
         },
@@ -410,7 +410,7 @@
           "error": null,
           "unavailable_reason": "App Store 在 RU 区不可用"
         },
-        "rating_updated_at": "2026-12-24T19:17:04+08:00"
+        "rating_updated_at": "2026-12-24T23:12:05+08:00"
       }
     },
     "vice": {
@@ -427,8 +427,8 @@
           "google": {
             "ok": true,
             "rating": 4.8,
-            "rating_count": 496,
-            "rating_count_text": "496 reviews",
+            "rating_count": 497,
+            "rating_count_text": "497 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -444,7 +444,7 @@
             "url": "https://apps.apple.com/us/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "CA": {
           "country": "CA",
@@ -454,8 +454,8 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 496,
-            "rating_count_text": "496 reviews",
+            "rating_count": 497,
+            "rating_count_text": "497 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -471,7 +471,7 @@
             "url": "https://apps.apple.com/ca/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "AU": {
           "country": "AU",
@@ -498,7 +498,7 @@
             "url": "https://apps.apple.com/au/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "SG": {
           "country": "SG",
@@ -508,8 +508,8 @@
           "google": {
             "ok": true,
             "rating": 4.8,
-            "rating_count": 496,
-            "rating_count_text": "496 reviews",
+            "rating_count": 497,
+            "rating_count_text": "497 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -525,7 +525,7 @@
             "url": "https://apps.apple.com/sg/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "MY": {
           "country": "MY",
@@ -535,8 +535,8 @@
           "google": {
             "ok": true,
             "rating": 3.8,
-            "rating_count": 496,
-            "rating_count_text": "496 reviews",
+            "rating_count": 497,
+            "rating_count_text": "497 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -552,7 +552,7 @@
             "url": "https://apps.apple.com/my/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "UK": {
           "country": "UK",
@@ -562,8 +562,8 @@
           "google": {
             "ok": true,
             "rating": 4.3,
-            "rating_count": 496,
-            "rating_count_text": "496 reviews",
+            "rating_count": 497,
+            "rating_count_text": "497 reviews",
             "title": "Vice Throne",
             "error": null
           },
@@ -579,7 +579,7 @@
             "url": "https://apps.apple.com/gb/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "DE": {
           "country": "DE",
@@ -589,8 +589,8 @@
           "google": {
             "ok": true,
             "rating": 4.2,
-            "rating_count": 496,
-            "rating_count_text": "496 Rezensionen",
+            "rating_count": 497,
+            "rating_count_text": "497 Rezensionen",
             "title": "Vice Throne",
             "error": null
           },
@@ -606,7 +606,7 @@
             "url": "https://apps.apple.com/de/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "FR": {
           "country": "FR",
@@ -616,8 +616,8 @@
           "google": {
             "ok": true,
             "rating": 4.1,
-            "rating_count": 496,
-            "rating_count_text": "496 avis",
+            "rating_count": 497,
+            "rating_count_text": "497 avis",
             "title": "Vice Throne",
             "error": null
           },
@@ -633,7 +633,7 @@
             "url": "https://apps.apple.com/fr/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "ES": {
           "country": "ES",
@@ -643,8 +643,8 @@
           "google": {
             "ok": true,
             "rating": 4.7,
-            "rating_count": 496,
-            "rating_count_text": "496 reseñas",
+            "rating_count": 497,
+            "rating_count_text": "497 reseñas",
             "title": "Vice Throne",
             "error": null
           },
@@ -660,7 +660,7 @@
             "url": "https://apps.apple.com/es/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "MX": {
           "country": "MX",
@@ -670,8 +670,8 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 496,
-            "rating_count_text": "496 reseñas",
+            "rating_count": 497,
+            "rating_count_text": "497 reseñas",
             "title": "Vice Throne",
             "error": null
           },
@@ -687,7 +687,7 @@
             "url": "https://apps.apple.com/mx/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "BR": {
           "country": "BR",
@@ -697,8 +697,8 @@
           "google": {
             "ok": true,
             "rating": 4.1,
-            "rating_count": 496,
-            "rating_count_text": "496 avaliações",
+            "rating_count": 497,
+            "rating_count_text": "497 avaliações",
             "title": "Vice Throne",
             "error": null
           },
@@ -714,7 +714,7 @@
             "url": "https://apps.apple.com/br/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "JP": {
           "country": "JP",
@@ -724,8 +724,8 @@
           "google": {
             "ok": true,
             "rating": 3.7,
-            "rating_count": 496,
-            "rating_count_text": "496 件のレビュー",
+            "rating_count": 497,
+            "rating_count_text": "497 件のレビュー",
             "title": "Vice Throne",
             "error": null
           },
@@ -741,7 +741,7 @@
             "url": "https://apps.apple.com/jp/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "KR": {
           "country": "KR",
@@ -751,8 +751,8 @@
           "google": {
             "ok": true,
             "rating": 4.3,
-            "rating_count": 496,
-            "rating_count_text": "리뷰 496개",
+            "rating_count": 497,
+            "rating_count_text": "리뷰 497개",
             "title": "Vice Throne",
             "error": null
           },
@@ -768,7 +768,7 @@
             "url": "https://apps.apple.com/kr/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "TW": {
           "country": "TW",
@@ -778,8 +778,8 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 496,
-            "rating_count_text": "496則評論",
+            "rating_count": 497,
+            "rating_count_text": "497則評論",
             "title": "Vice Throne",
             "error": null
           },
@@ -795,7 +795,7 @@
             "url": "https://apps.apple.com/tw/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "HK": {
           "country": "HK",
@@ -822,7 +822,7 @@
             "url": "https://apps.apple.com/hk/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "MO": {
           "country": "MO",
@@ -832,8 +832,8 @@
           "google": {
             "ok": true,
             "rating": 4.7,
-            "rating_count": 496,
-            "rating_count_text": "496則評論",
+            "rating_count": 497,
+            "rating_count_text": "497則評論",
             "title": "Vice Throne",
             "error": null
           },
@@ -849,7 +849,7 @@
             "url": "https://apps.apple.com/mo/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "UA": {
           "country": "UA",
@@ -859,8 +859,8 @@
           "google": {
             "ok": true,
             "rating": 4.0,
-            "rating_count": 496,
-            "rating_count_text": "Відгуки: 496",
+            "rating_count": 497,
+            "rating_count_text": "Відгуки: 497",
             "title": "Vice Throne",
             "error": null
           },
@@ -876,7 +876,7 @@
             "url": "https://apps.apple.com/ua/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         },
         "BY": {
           "country": "BY",
@@ -903,7 +903,7 @@
             "url": "https://apps.apple.com/by/app/vice-throne/id6798176762?uo=4",
             "error": null
           },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         }
       },
       "ru": {
@@ -927,7 +927,7 @@
           "error": null,
           "unavailable_reason": "App Store 在 RU 区不可用"
         },
-        "rating_updated_at": "2026-12-24T19:17:04+08:00"
+        "rating_updated_at": "2026-12-24T23:12:05+08:00"
       }
     },
     "aoo": {
@@ -1175,33 +1175,6 @@
             "track_name": "Age of Origins:Tower Defense",
             "bundle_id": "com.camelgames.aoz",
             "url": "https://apps.apple.com/at/app/age-of-origins-tower-defense/id1376515087?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
-        "AU": {
-          "country": "AU",
-          "country_name": "澳大利亚",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=en&gl=AU",
-          "apple_url": "https://apps.apple.com/au/app/age-of-origins/id1376515087",
-          "google": {
-            "ok": true,
-            "rating": 4.1,
-            "rating_count": 551000,
-            "rating_count_text": "551K reviews",
-            "title": "Age of Origins",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 4.1,
-            "rating_count": 2776,
-            "rating_source": "app_store_page",
-            "track_id": 1376515087,
-            "track_name": "Age of Origins:Tower Defense",
-            "bundle_id": "com.camelgames.aoz",
-            "url": "https://apps.apple.com/au/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
@@ -1503,33 +1476,6 @@
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
-        "BR": {
-          "country": "BR",
-          "country_name": "巴西",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=pt-BR&gl=BR",
-          "apple_url": "https://apps.apple.com/br/app/age-of-origins/id1376515087",
-          "google": {
-            "ok": true,
-            "rating": 4.3,
-            "rating_count": 551000,
-            "rating_count_text": "551 mil avaliações",
-            "title": "Age of Origins:Tower Defense",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 4.0,
-            "rating_count": 3043,
-            "rating_source": "app_store_page",
-            "track_id": 1376515087,
-            "track_name": "Age of Origins:Tower Defense",
-            "bundle_id": "com.camelgames.aoz",
-            "url": "https://apps.apple.com/br/app/age-of-origins-tower-defense/id1376515087?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
         "BS": {
           "country": "BS",
           "country_name": "巴哈马",
@@ -1661,33 +1607,6 @@
             "track_name": "Age of Origins:Tower Defense",
             "bundle_id": "com.camelgames.aoz",
             "url": "https://apps.apple.com/bz/app/age-of-origins-tower-defense/id1376515087?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
-        "CA": {
-          "country": "CA",
-          "country_name": "加拿大",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=en&gl=CA",
-          "apple_url": "https://apps.apple.com/ca/app/age-of-origins/id1376515087",
-          "google": {
-            "ok": true,
-            "rating": 4.0,
-            "rating_count": 551000,
-            "rating_count_text": "551K reviews",
-            "title": "Age of Origins",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 4.0,
-            "rating_count": 4674,
-            "rating_source": "app_store_page",
-            "track_id": 1376515087,
-            "track_name": "Age of Origins:Tower Defense",
-            "bundle_id": "com.camelgames.aoz",
-            "url": "https://apps.apple.com/ca/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
@@ -1989,33 +1908,6 @@
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
-        "DE": {
-          "country": "DE",
-          "country_name": "德国",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=de&gl=DE",
-          "apple_url": "https://apps.apple.com/de/app/age-of-origins/id1376515087",
-          "google": {
-            "ok": true,
-            "rating": 3.9,
-            "rating_count": 551000,
-            "rating_count_text": "551.000 Rezensionen",
-            "title": "Age of Origins",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 4.1,
-            "rating_count": 5992,
-            "rating_source": "app_store_page",
-            "track_id": 1376515087,
-            "track_name": "Age of Origins:Tower Defense",
-            "bundle_id": "com.camelgames.aoz",
-            "url": "https://apps.apple.com/de/app/age-of-origins-tower-defense/id1376515087?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
         "DK": {
           "country": "DK",
           "country_name": "丹麦",
@@ -2313,33 +2205,6 @@
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
-        "FR": {
-          "country": "FR",
-          "country_name": "法国",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=fr&gl=FR",
-          "apple_url": "https://apps.apple.com/fr/app/age-of-origins/id1376515087",
-          "google": {
-            "ok": true,
-            "rating": 4.0,
-            "rating_count": 551000,
-            "rating_count_text": "551 k avis",
-            "title": "Age of Origins",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 4.2,
-            "rating_count": 5178,
-            "rating_source": "app_store_page",
-            "track_id": 1376515087,
-            "track_name": "Age of Origins:Tower Defense",
-            "bundle_id": "com.camelgames.aoz",
-            "url": "https://apps.apple.com/fr/app/age-of-origins-tower-defense/id1376515087?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
         "GA": {
           "country": "GA",
           "country_name": "加蓬",
@@ -2583,33 +2448,6 @@
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
-        "HK": {
-          "country": "HK",
-          "country_name": "中国香港",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=zh-HK&gl=HK",
-          "apple_url": "https://apps.apple.com/hk/app/age-of-origins/id1376515087",
-          "google": {
-            "ok": true,
-            "rating": 4.1,
-            "rating_count": 551000,
-            "rating_count_text": "551K 則評論",
-            "title": "Age of Origins",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 4.2,
-            "rating_count": 982,
-            "rating_source": "app_store_page",
-            "track_id": 1376515087,
-            "track_name": "Age of Origins:Tower Defense",
-            "bundle_id": "com.camelgames.aoz",
-            "url": "https://apps.apple.com/hk/app/age-of-origins-tower-defense/id1376515087?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
         "HN": {
           "country": "HN",
           "country_name": "洪都拉斯",
@@ -2772,33 +2610,6 @@
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
-        "IN": {
-          "country": "IN",
-          "country_name": "印度",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=en&gl=IN",
-          "apple_url": "https://apps.apple.com/in/app/age-of-origins/id1376515087",
-          "google": {
-            "ok": true,
-            "rating": 4.2,
-            "rating_count": 551000,
-            "rating_count_text": "551K reviews",
-            "title": "Age of Origins",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 3.7,
-            "rating_count": 3197,
-            "rating_source": "app_store_page",
-            "track_id": 1376515087,
-            "track_name": "Age of Origins:Tower Defense",
-            "bundle_id": "com.camelgames.aoz",
-            "url": "https://apps.apple.com/in/app/age-of-origins-tower-defense/id1376515087?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
         "IQ": {
           "country": "IQ",
           "country_name": "伊拉克",
@@ -2934,33 +2745,6 @@
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
-        "JP": {
-          "country": "JP",
-          "country_name": "日本",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=ja&gl=JP",
-          "apple_url": "https://apps.apple.com/jp/app/age-of-origins/id1376515087",
-          "google": {
-            "ok": true,
-            "rating": 3.7,
-            "rating_count": 551000,
-            "rating_count_text": "55.1万 件のレビュー",
-            "title": "Age of Origins---ゾンビ・末日戦記",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 3.7,
-            "rating_count": 13606,
-            "rating_source": "app_store_page",
-            "track_id": 1376515087,
-            "track_name": "Age of Origins---ゾンビ・末日戦記",
-            "bundle_id": "com.camelgames.aoz",
-            "url": "https://apps.apple.com/jp/app/age-of-origins-%E3%82%BE%E3%83%B3%E3%83%93-%E6%9C%AB%E6%97%A5%E6%88%A6%E8%A8%98/id1376515087?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
         "KE": {
           "country": "KE",
           "country_name": "肯尼亚",
@@ -3065,33 +2849,6 @@
             "track_name": "Age of Origins:Tower Defense",
             "bundle_id": "com.camelgames.aoz",
             "url": "https://apps.apple.com/kn/app/age-of-origins-tower-defense/id1376515087?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
-        "KR": {
-          "country": "KR",
-          "country_name": "韩国",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=ko&gl=KR",
-          "apple_url": "https://apps.apple.com/kr/app/age-of-origins/id1376515087",
-          "google": {
-            "ok": true,
-            "rating": 4.2,
-            "rating_count": 551000,
-            "rating_count_text": "리뷰 55.1만개",
-            "title": "에이지 오브 제트: 타워 디펜스",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 4.3,
-            "rating_count": 9557,
-            "rating_source": "app_store_page",
-            "track_id": 1376515087,
-            "track_name": "Age of Origins:Tower Defense",
-            "bundle_id": "com.camelgames.aoz",
-            "url": "https://apps.apple.com/kr/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
@@ -5121,33 +4878,6 @@
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
-        "TW": {
-          "country": "TW",
-          "country_name": "中国台湾",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=zh-TW&gl=TW",
-          "apple_url": "https://apps.apple.com/tw/app/age-of-origins/id1376515087",
-          "google": {
-            "ok": true,
-            "rating": 4.2,
-            "rating_count": 551000,
-            "rating_count_text": "55.1萬則評論",
-            "title": "Age of Origins",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 4.4,
-            "rating_count": 6412,
-            "rating_source": "app_store_page",
-            "track_id": 1376515087,
-            "track_name": "Age of Origins:Tower Defense",
-            "bundle_id": "com.camelgames.aoz",
-            "url": "https://apps.apple.com/tw/app/age-of-origins-tower-defense/id1376515087?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
         "TZ": {
           "country": "TZ",
           "country_name": "坦桑尼亚",
@@ -5225,60 +4955,6 @@
             "track_name": "Age of Origins:Tower Defense",
             "bundle_id": "com.camelgames.aoz",
             "url": "https://apps.apple.com/ug/app/age-of-origins-tower-defense/id1376515087?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
-        "UK": {
-          "country": "UK",
-          "country_name": "英国",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=en_GB&gl=GB",
-          "apple_url": "https://apps.apple.com/gb/app/age-of-origins/id1376515087",
-          "google": {
-            "ok": true,
-            "rating": 3.9,
-            "rating_count": 551000,
-            "rating_count_text": "551k reviews",
-            "title": "Age of Origins",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 4.2,
-            "rating_count": 6992,
-            "rating_source": "app_store_page",
-            "track_id": 1376515087,
-            "track_name": "Age of Origins:Tower Defense",
-            "bundle_id": "com.camelgames.aoz",
-            "url": "https://apps.apple.com/gb/app/age-of-origins-tower-defense/id1376515087?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
-        "US": {
-          "country": "US",
-          "country_name": "美国",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=en&gl=US",
-          "apple_url": "https://apps.apple.com/us/app/age-of-origins/id1376515087",
-          "google": {
-            "ok": true,
-            "rating": 4.1,
-            "rating_count": 551000,
-            "rating_count_text": "551K reviews",
-            "title": "Age of Origins",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 4.2,
-            "rating_count": 62236,
-            "rating_source": "app_store_page",
-            "track_id": 1376515087,
-            "track_name": "Age of Origins:Tower Defense",
-            "bundle_id": "com.camelgames.aoz",
-            "url": "https://apps.apple.com/us/app/age-of-origins-tower-defense/id1376515087?uo=4",
             "error": null
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
@@ -5579,6 +5255,330 @@
             "error": null
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
+        },
+        "AU": {
+          "country": "AU",
+          "country_name": "澳大利亚",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=en&gl=AU",
+          "apple_url": "https://apps.apple.com/au/app/age-of-origins/id1376515087",
+          "google": {
+            "ok": true,
+            "rating": 4.1,
+            "rating_count": 551000,
+            "rating_count_text": "551K reviews",
+            "title": "Age of Origins",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 4.1,
+            "rating_count": 2776,
+            "rating_source": "app_store_page",
+            "track_id": 1376515087,
+            "track_name": "Age of Origins:Tower Defense",
+            "bundle_id": "com.camelgames.aoz",
+            "url": "https://apps.apple.com/au/app/age-of-origins-tower-defense/id1376515087?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "BR": {
+          "country": "BR",
+          "country_name": "巴西",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=pt-BR&gl=BR",
+          "apple_url": "https://apps.apple.com/br/app/age-of-origins/id1376515087",
+          "google": {
+            "ok": true,
+            "rating": 4.3,
+            "rating_count": 551000,
+            "rating_count_text": "551 mil avaliações",
+            "title": "Age of Origins:Tower Defense",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 4.0,
+            "rating_count": 3043,
+            "rating_source": "app_store_page",
+            "track_id": 1376515087,
+            "track_name": "Age of Origins:Tower Defense",
+            "bundle_id": "com.camelgames.aoz",
+            "url": "https://apps.apple.com/br/app/age-of-origins-tower-defense/id1376515087?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "CA": {
+          "country": "CA",
+          "country_name": "加拿大",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=en&gl=CA",
+          "apple_url": "https://apps.apple.com/ca/app/age-of-origins/id1376515087",
+          "google": {
+            "ok": true,
+            "rating": 4.0,
+            "rating_count": 551000,
+            "rating_count_text": "551K reviews",
+            "title": "Age of Origins",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 4.0,
+            "rating_count": 4674,
+            "rating_source": "app_store_page",
+            "track_id": 1376515087,
+            "track_name": "Age of Origins:Tower Defense",
+            "bundle_id": "com.camelgames.aoz",
+            "url": "https://apps.apple.com/ca/app/age-of-origins-tower-defense/id1376515087?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "DE": {
+          "country": "DE",
+          "country_name": "德国",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=de&gl=DE",
+          "apple_url": "https://apps.apple.com/de/app/age-of-origins/id1376515087",
+          "google": {
+            "ok": true,
+            "rating": 3.9,
+            "rating_count": 551000,
+            "rating_count_text": "551.000 Rezensionen",
+            "title": "Age of Origins",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 4.1,
+            "rating_count": 5992,
+            "rating_source": "app_store_page",
+            "track_id": 1376515087,
+            "track_name": "Age of Origins:Tower Defense",
+            "bundle_id": "com.camelgames.aoz",
+            "url": "https://apps.apple.com/de/app/age-of-origins-tower-defense/id1376515087?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "FR": {
+          "country": "FR",
+          "country_name": "法国",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=fr&gl=FR",
+          "apple_url": "https://apps.apple.com/fr/app/age-of-origins/id1376515087",
+          "google": {
+            "ok": true,
+            "rating": 4.0,
+            "rating_count": 551000,
+            "rating_count_text": "551 k avis",
+            "title": "Age of Origins",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 4.2,
+            "rating_count": 5178,
+            "rating_source": "app_store_page",
+            "track_id": 1376515087,
+            "track_name": "Age of Origins:Tower Defense",
+            "bundle_id": "com.camelgames.aoz",
+            "url": "https://apps.apple.com/fr/app/age-of-origins-tower-defense/id1376515087?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "HK": {
+          "country": "HK",
+          "country_name": "中国香港",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=zh-HK&gl=HK",
+          "apple_url": "https://apps.apple.com/hk/app/age-of-origins/id1376515087",
+          "google": {
+            "ok": true,
+            "rating": 4.1,
+            "rating_count": 551000,
+            "rating_count_text": "551K 則評論",
+            "title": "Age of Origins",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 4.2,
+            "rating_count": 982,
+            "rating_source": "app_store_page",
+            "track_id": 1376515087,
+            "track_name": "Age of Origins:Tower Defense",
+            "bundle_id": "com.camelgames.aoz",
+            "url": "https://apps.apple.com/hk/app/age-of-origins-tower-defense/id1376515087?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "IN": {
+          "country": "IN",
+          "country_name": "印度",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=en&gl=IN",
+          "apple_url": "https://apps.apple.com/in/app/age-of-origins/id1376515087",
+          "google": {
+            "ok": true,
+            "rating": 4.2,
+            "rating_count": 551000,
+            "rating_count_text": "551K reviews",
+            "title": "Age of Origins",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 3.7,
+            "rating_count": 3197,
+            "rating_source": "app_store_page",
+            "track_id": 1376515087,
+            "track_name": "Age of Origins:Tower Defense",
+            "bundle_id": "com.camelgames.aoz",
+            "url": "https://apps.apple.com/in/app/age-of-origins-tower-defense/id1376515087?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "JP": {
+          "country": "JP",
+          "country_name": "日本",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=ja&gl=JP",
+          "apple_url": "https://apps.apple.com/jp/app/age-of-origins/id1376515087",
+          "google": {
+            "ok": true,
+            "rating": 3.7,
+            "rating_count": 551000,
+            "rating_count_text": "55.1万 件のレビュー",
+            "title": "Age of Origins---ゾンビ・末日戦記",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 3.7,
+            "rating_count": 13606,
+            "rating_source": "app_store_page",
+            "track_id": 1376515087,
+            "track_name": "Age of Origins---ゾンビ・末日戦記",
+            "bundle_id": "com.camelgames.aoz",
+            "url": "https://apps.apple.com/jp/app/age-of-origins-%E3%82%BE%E3%83%B3%E3%83%93-%E6%9C%AB%E6%97%A5%E6%88%A6%E8%A8%98/id1376515087?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "KR": {
+          "country": "KR",
+          "country_name": "韩国",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=ko&gl=KR",
+          "apple_url": "https://apps.apple.com/kr/app/age-of-origins/id1376515087",
+          "google": {
+            "ok": true,
+            "rating": 4.2,
+            "rating_count": 551000,
+            "rating_count_text": "리뷰 55.1만개",
+            "title": "에이지 오브 제트: 타워 디펜스",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 4.3,
+            "rating_count": 9557,
+            "rating_source": "app_store_page",
+            "track_id": 1376515087,
+            "track_name": "Age of Origins:Tower Defense",
+            "bundle_id": "com.camelgames.aoz",
+            "url": "https://apps.apple.com/kr/app/age-of-origins-tower-defense/id1376515087?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "TW": {
+          "country": "TW",
+          "country_name": "中国台湾",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=zh-TW&gl=TW",
+          "apple_url": "https://apps.apple.com/tw/app/age-of-origins/id1376515087",
+          "google": {
+            "ok": true,
+            "rating": 4.2,
+            "rating_count": 551000,
+            "rating_count_text": "55.1萬則評論",
+            "title": "Age of Origins",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 4.4,
+            "rating_count": 6412,
+            "rating_source": "app_store_page",
+            "track_id": 1376515087,
+            "track_name": "Age of Origins:Tower Defense",
+            "bundle_id": "com.camelgames.aoz",
+            "url": "https://apps.apple.com/tw/app/age-of-origins-tower-defense/id1376515087?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "UK": {
+          "country": "UK",
+          "country_name": "英国",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=en_GB&gl=GB",
+          "apple_url": "https://apps.apple.com/gb/app/age-of-origins/id1376515087",
+          "google": {
+            "ok": true,
+            "rating": 3.9,
+            "rating_count": 551000,
+            "rating_count_text": "551k reviews",
+            "title": "Age of Origins",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 4.2,
+            "rating_count": 6992,
+            "rating_source": "app_store_page",
+            "track_id": 1376515087,
+            "track_name": "Age of Origins:Tower Defense",
+            "bundle_id": "com.camelgames.aoz",
+            "url": "https://apps.apple.com/gb/app/age-of-origins-tower-defense/id1376515087?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "US": {
+          "country": "US",
+          "country_name": "美国",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.aoz&hl=en&gl=US",
+          "apple_url": "https://apps.apple.com/us/app/age-of-origins/id1376515087",
+          "google": {
+            "ok": true,
+            "rating": 4.1,
+            "rating_count": 551000,
+            "rating_count_text": "551K reviews",
+            "title": "Age of Origins",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 4.2,
+            "rating_count": 62236,
+            "rating_source": "app_store_page",
+            "track_id": 1376515087,
+            "track_name": "Age of Origins:Tower Defense",
+            "bundle_id": "com.camelgames.aoz",
+            "url": "https://apps.apple.com/us/app/age-of-origins-tower-defense/id1376515087?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         }
       },
       "ru": {
@@ -5606,7 +5606,7 @@
           "url": "https://apps.apple.com/ru/app/age-of-origins-tower-defense/id1376515087?uo=4",
           "error": null
         },
-        "rating_updated_at": "2026-12-24T19:17:04+08:00"
+        "rating_updated_at": "2026-12-24T23:12:05+08:00"
       }
     },
     "wao": {
@@ -5854,33 +5854,6 @@
             "track_name": "War and Order",
             "bundle_id": "com.camelgames.superking",
             "url": "https://apps.apple.com/at/app/war-and-order/id1071744151?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
-        "AU": {
-          "country": "AU",
-          "country_name": "澳大利亚",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=en&gl=AU",
-          "apple_url": "https://apps.apple.com/au/app/war-and-order/id1071744151",
-          "google": {
-            "ok": true,
-            "rating": 3.4,
-            "rating_count": 539000,
-            "rating_count_text": "539K reviews",
-            "title": "War and Order",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 4.4,
-            "rating_count": 4445,
-            "rating_source": "app_store_page",
-            "track_id": 1071744151,
-            "track_name": "War and Order",
-            "bundle_id": "com.camelgames.superking",
-            "url": "https://apps.apple.com/au/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
@@ -6182,33 +6155,6 @@
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
-        "BR": {
-          "country": "BR",
-          "country_name": "巴西",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=pt-BR&gl=BR",
-          "apple_url": "https://apps.apple.com/br/app/war-and-order/id1071744151",
-          "google": {
-            "ok": true,
-            "rating": 4.1,
-            "rating_count": 539000,
-            "rating_count_text": "539 mil avaliações",
-            "title": "War and Order",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 4.6,
-            "rating_count": 3466,
-            "rating_source": "app_store_page",
-            "track_id": 1071744151,
-            "track_name": "War and Order",
-            "bundle_id": "com.camelgames.superking",
-            "url": "https://apps.apple.com/br/app/war-and-order/id1071744151?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
         "BS": {
           "country": "BS",
           "country_name": "巴哈马",
@@ -6340,33 +6286,6 @@
             "track_name": "War and Order",
             "bundle_id": "com.camelgames.superking",
             "url": "https://apps.apple.com/bz/app/war-and-order/id1071744151?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
-        "CA": {
-          "country": "CA",
-          "country_name": "加拿大",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=en&gl=CA",
-          "apple_url": "https://apps.apple.com/ca/app/war-and-order/id1071744151",
-          "google": {
-            "ok": true,
-            "rating": 3.6,
-            "rating_count": 539000,
-            "rating_count_text": "539K reviews",
-            "title": "War and Order",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 4.3,
-            "rating_count": 4265,
-            "rating_source": "app_store_page",
-            "track_id": 1071744151,
-            "track_name": "War and Order",
-            "bundle_id": "com.camelgames.superking",
-            "url": "https://apps.apple.com/ca/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
@@ -6668,33 +6587,6 @@
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
-        "DE": {
-          "country": "DE",
-          "country_name": "德国",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=de&gl=DE",
-          "apple_url": "https://apps.apple.com/de/app/war-and-order/id1071744151",
-          "google": {
-            "ok": true,
-            "rating": 3.8,
-            "rating_count": 539000,
-            "rating_count_text": "539.000 Rezensionen",
-            "title": "War and Order",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 4.4,
-            "rating_count": 6775,
-            "rating_source": "app_store_page",
-            "track_id": 1071744151,
-            "track_name": "War and Order",
-            "bundle_id": "com.camelgames.superking",
-            "url": "https://apps.apple.com/de/app/war-and-order/id1071744151?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
         "DK": {
           "country": "DK",
           "country_name": "丹麦",
@@ -6992,33 +6884,6 @@
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
-        "FR": {
-          "country": "FR",
-          "country_name": "法国",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=fr&gl=FR",
-          "apple_url": "https://apps.apple.com/fr/app/war-and-order/id1071744151",
-          "google": {
-            "ok": true,
-            "rating": 3.8,
-            "rating_count": 539000,
-            "rating_count_text": "539 k avis",
-            "title": "War and Order",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 4.4,
-            "rating_count": 3834,
-            "rating_source": "app_store_page",
-            "track_id": 1071744151,
-            "track_name": "War and Order",
-            "bundle_id": "com.camelgames.superking",
-            "url": "https://apps.apple.com/fr/app/war-and-order/id1071744151?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
         "GA": {
           "country": "GA",
           "country_name": "加蓬",
@@ -7262,33 +7127,6 @@
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
-        "HK": {
-          "country": "HK",
-          "country_name": "中国香港",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=zh-HK&gl=HK",
-          "apple_url": "https://apps.apple.com/hk/app/war-and-order/id1071744151",
-          "google": {
-            "ok": true,
-            "rating": 3.6,
-            "rating_count": 539000,
-            "rating_count_text": "539K 則評論",
-            "title": "War and Order",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 4.5,
-            "rating_count": 805,
-            "rating_source": "app_store_page",
-            "track_id": 1071744151,
-            "track_name": "War and Order",
-            "bundle_id": "com.camelgames.superking",
-            "url": "https://apps.apple.com/hk/app/war-and-order/id1071744151?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
         "HN": {
           "country": "HN",
           "country_name": "洪都拉斯",
@@ -7451,29 +7289,6 @@
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
-        "IN": {
-          "country": "IN",
-          "country_name": "印度",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=en&gl=IN",
-          "apple_url": null,
-          "google": {
-            "ok": true,
-            "rating": 3.7,
-            "rating_count": 539000,
-            "rating_count_text": "539K reviews",
-            "title": "War and Order",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": false,
-            "rating": null,
-            "rating_count": null,
-            "error": null,
-            "unavailable_reason": "App Store 未在此地区上架"
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
         "IQ": {
           "country": "IQ",
           "country_name": "伊拉克",
@@ -7609,33 +7424,6 @@
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
-        "JP": {
-          "country": "JP",
-          "country_name": "日本",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=ja&gl=JP",
-          "apple_url": "https://apps.apple.com/jp/app/war-and-order/id1071744151",
-          "google": {
-            "ok": true,
-            "rating": 3.6,
-            "rating_count": 539000,
-            "rating_count_text": "53.9万 件のレビュー",
-            "title": "War and Order「ウォー・アンド・ オーダー」",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 4.3,
-            "rating_count": 5202,
-            "rating_source": "app_store_page",
-            "track_id": 1071744151,
-            "track_name": "War and Order「ウォー・アンド・ オーダー」",
-            "bundle_id": "com.camelgames.superking",
-            "url": "https://apps.apple.com/jp/app/war-and-order-%E3%82%A6%E3%82%A9%E3%83%BC-%E3%82%A2%E3%83%B3%E3%83%89-%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC/id1071744151?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
         "KE": {
           "country": "KE",
           "country_name": "肯尼亚",
@@ -7740,33 +7528,6 @@
             "track_name": "War and Order",
             "bundle_id": "com.camelgames.superking",
             "url": "https://apps.apple.com/kn/app/war-and-order/id1071744151?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
-        "KR": {
-          "country": "KR",
-          "country_name": "韩国",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=ko&gl=KR",
-          "apple_url": "https://apps.apple.com/kr/app/war-and-order/id1071744151",
-          "google": {
-            "ok": true,
-            "rating": 4.2,
-            "rating_count": 539000,
-            "rating_count_text": "리뷰 53.9만개",
-            "title": "전쟁의 성화 (War and Order)",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 4.5,
-            "rating_count": 4312,
-            "rating_source": "app_store_page",
-            "track_id": 1071744151,
-            "track_name": "War and Order",
-            "bundle_id": "com.camelgames.superking",
-            "url": "https://apps.apple.com/kr/app/war-and-order/id1071744151?uo=4",
             "error": null
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
@@ -9792,33 +9553,6 @@
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
-        "TW": {
-          "country": "TW",
-          "country_name": "中国台湾",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=zh-TW&gl=TW",
-          "apple_url": "https://apps.apple.com/tw/app/war-and-order/id1071744151",
-          "google": {
-            "ok": true,
-            "rating": 4.1,
-            "rating_count": 539000,
-            "rating_count_text": "53.9萬則評論",
-            "title": "War and Order",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 4.6,
-            "rating_count": 6695,
-            "rating_source": "app_store_page",
-            "track_id": 1071744151,
-            "track_name": "War and Order",
-            "bundle_id": "com.camelgames.superking",
-            "url": "https://apps.apple.com/tw/app/war-and-order/id1071744151?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
         "TZ": {
           "country": "TZ",
           "country_name": "坦桑尼亚",
@@ -9893,60 +9627,6 @@
             "rating_count": null,
             "error": null,
             "unavailable_reason": "App Store 未在此地区上架"
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
-        "UK": {
-          "country": "UK",
-          "country_name": "英国",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=en_GB&gl=GB",
-          "apple_url": "https://apps.apple.com/gb/app/war-and-order/id1071744151",
-          "google": {
-            "ok": true,
-            "rating": 3.6,
-            "rating_count": 539000,
-            "rating_count_text": "539k reviews",
-            "title": "War and Order",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 4.5,
-            "rating_count": 9415,
-            "rating_source": "app_store_page",
-            "track_id": 1071744151,
-            "track_name": "War and Order",
-            "bundle_id": "com.camelgames.superking",
-            "url": "https://apps.apple.com/gb/app/war-and-order/id1071744151?uo=4",
-            "error": null
-          },
-          "rating_updated_at": "2026-12-24T19:17:04+08:00"
-        },
-        "US": {
-          "country": "US",
-          "country_name": "美国",
-          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=en&gl=US",
-          "apple_url": "https://apps.apple.com/us/app/war-and-order/id1071744151",
-          "google": {
-            "ok": true,
-            "rating": 3.8,
-            "rating_count": 539000,
-            "rating_count_text": "539K reviews",
-            "title": "War and Order",
-            "error": null
-          },
-          "apple": {
-            "ok": true,
-            "available": true,
-            "rating": 4.5,
-            "rating_count": 49107,
-            "rating_source": "app_store_page",
-            "track_id": 1071744151,
-            "track_name": "War and Order",
-            "bundle_id": "com.camelgames.superking",
-            "url": "https://apps.apple.com/us/app/war-and-order/id1071744151?uo=4",
-            "error": null
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
         },
@@ -10242,6 +9922,326 @@
             "unavailable_reason": "App Store 未在此地区上架"
           },
           "rating_updated_at": "2026-12-24T19:17:04+08:00"
+        },
+        "AU": {
+          "country": "AU",
+          "country_name": "澳大利亚",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=en&gl=AU",
+          "apple_url": "https://apps.apple.com/au/app/war-and-order/id1071744151",
+          "google": {
+            "ok": true,
+            "rating": 3.4,
+            "rating_count": 539000,
+            "rating_count_text": "539K reviews",
+            "title": "War and Order",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 4.4,
+            "rating_count": 4445,
+            "rating_source": "app_store_page",
+            "track_id": 1071744151,
+            "track_name": "War and Order",
+            "bundle_id": "com.camelgames.superking",
+            "url": "https://apps.apple.com/au/app/war-and-order/id1071744151?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "BR": {
+          "country": "BR",
+          "country_name": "巴西",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=pt-BR&gl=BR",
+          "apple_url": "https://apps.apple.com/br/app/war-and-order/id1071744151",
+          "google": {
+            "ok": true,
+            "rating": 4.1,
+            "rating_count": 539000,
+            "rating_count_text": "539 mil avaliações",
+            "title": "War and Order",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 4.6,
+            "rating_count": 3466,
+            "rating_source": "app_store_page",
+            "track_id": 1071744151,
+            "track_name": "War and Order",
+            "bundle_id": "com.camelgames.superking",
+            "url": "https://apps.apple.com/br/app/war-and-order/id1071744151?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "CA": {
+          "country": "CA",
+          "country_name": "加拿大",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=en&gl=CA",
+          "apple_url": "https://apps.apple.com/ca/app/war-and-order/id1071744151",
+          "google": {
+            "ok": true,
+            "rating": 3.6,
+            "rating_count": 539000,
+            "rating_count_text": "539K reviews",
+            "title": "War and Order",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 4.3,
+            "rating_count": 4265,
+            "rating_source": "app_store_page",
+            "track_id": 1071744151,
+            "track_name": "War and Order",
+            "bundle_id": "com.camelgames.superking",
+            "url": "https://apps.apple.com/ca/app/war-and-order/id1071744151?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "DE": {
+          "country": "DE",
+          "country_name": "德国",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=de&gl=DE",
+          "apple_url": "https://apps.apple.com/de/app/war-and-order/id1071744151",
+          "google": {
+            "ok": true,
+            "rating": 3.8,
+            "rating_count": 539000,
+            "rating_count_text": "539.000 Rezensionen",
+            "title": "War and Order",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 4.4,
+            "rating_count": 6775,
+            "rating_source": "app_store_page",
+            "track_id": 1071744151,
+            "track_name": "War and Order",
+            "bundle_id": "com.camelgames.superking",
+            "url": "https://apps.apple.com/de/app/war-and-order/id1071744151?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "FR": {
+          "country": "FR",
+          "country_name": "法国",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=fr&gl=FR",
+          "apple_url": "https://apps.apple.com/fr/app/war-and-order/id1071744151",
+          "google": {
+            "ok": true,
+            "rating": 3.8,
+            "rating_count": 539000,
+            "rating_count_text": "539 k avis",
+            "title": "War and Order",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 4.4,
+            "rating_count": 3834,
+            "rating_source": "app_store_page",
+            "track_id": 1071744151,
+            "track_name": "War and Order",
+            "bundle_id": "com.camelgames.superking",
+            "url": "https://apps.apple.com/fr/app/war-and-order/id1071744151?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "HK": {
+          "country": "HK",
+          "country_name": "中国香港",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=zh-HK&gl=HK",
+          "apple_url": "https://apps.apple.com/hk/app/war-and-order/id1071744151",
+          "google": {
+            "ok": true,
+            "rating": 3.6,
+            "rating_count": 539000,
+            "rating_count_text": "539K 則評論",
+            "title": "War and Order",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 4.5,
+            "rating_count": 805,
+            "rating_source": "app_store_page",
+            "track_id": 1071744151,
+            "track_name": "War and Order",
+            "bundle_id": "com.camelgames.superking",
+            "url": "https://apps.apple.com/hk/app/war-and-order/id1071744151?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "IN": {
+          "country": "IN",
+          "country_name": "印度",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=en&gl=IN",
+          "apple_url": null,
+          "google": {
+            "ok": true,
+            "rating": 3.7,
+            "rating_count": 539000,
+            "rating_count_text": "539K reviews",
+            "title": "War and Order",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": false,
+            "rating": null,
+            "rating_count": null,
+            "error": null,
+            "unavailable_reason": "App Store 未在此地区上架"
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "JP": {
+          "country": "JP",
+          "country_name": "日本",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=ja&gl=JP",
+          "apple_url": "https://apps.apple.com/jp/app/war-and-order/id1071744151",
+          "google": {
+            "ok": true,
+            "rating": 3.6,
+            "rating_count": 539000,
+            "rating_count_text": "53.9万 件のレビュー",
+            "title": "War and Order「ウォー・アンド・ オーダー」",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 4.3,
+            "rating_count": 5202,
+            "rating_source": "app_store_page",
+            "track_id": 1071744151,
+            "track_name": "War and Order「ウォー・アンド・ オーダー」",
+            "bundle_id": "com.camelgames.superking",
+            "url": "https://apps.apple.com/jp/app/war-and-order-%E3%82%A6%E3%82%A9%E3%83%BC-%E3%82%A2%E3%83%B3%E3%83%89-%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC/id1071744151?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "KR": {
+          "country": "KR",
+          "country_name": "韩国",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=ko&gl=KR",
+          "apple_url": "https://apps.apple.com/kr/app/war-and-order/id1071744151",
+          "google": {
+            "ok": true,
+            "rating": 4.2,
+            "rating_count": 539000,
+            "rating_count_text": "리뷰 53.9만개",
+            "title": "전쟁의 성화 (War and Order)",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 4.5,
+            "rating_count": 4312,
+            "rating_source": "app_store_page",
+            "track_id": 1071744151,
+            "track_name": "War and Order",
+            "bundle_id": "com.camelgames.superking",
+            "url": "https://apps.apple.com/kr/app/war-and-order/id1071744151?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "TW": {
+          "country": "TW",
+          "country_name": "中国台湾",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=zh-TW&gl=TW",
+          "apple_url": "https://apps.apple.com/tw/app/war-and-order/id1071744151",
+          "google": {
+            "ok": true,
+            "rating": 4.1,
+            "rating_count": 539000,
+            "rating_count_text": "53.9萬則評論",
+            "title": "War and Order",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 4.6,
+            "rating_count": 6695,
+            "rating_source": "app_store_page",
+            "track_id": 1071744151,
+            "track_name": "War and Order",
+            "bundle_id": "com.camelgames.superking",
+            "url": "https://apps.apple.com/tw/app/war-and-order/id1071744151?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "UK": {
+          "country": "UK",
+          "country_name": "英国",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=en_GB&gl=GB",
+          "apple_url": "https://apps.apple.com/gb/app/war-and-order/id1071744151",
+          "google": {
+            "ok": true,
+            "rating": 3.6,
+            "rating_count": 539000,
+            "rating_count_text": "539k reviews",
+            "title": "War and Order",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 4.5,
+            "rating_count": 9415,
+            "rating_source": "app_store_page",
+            "track_id": 1071744151,
+            "track_name": "War and Order",
+            "bundle_id": "com.camelgames.superking",
+            "url": "https://apps.apple.com/gb/app/war-and-order/id1071744151?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
+        },
+        "US": {
+          "country": "US",
+          "country_name": "美国",
+          "google_url": "https://play.google.com/store/apps/details?id=com.camelgames.superking&hl=en&gl=US",
+          "apple_url": "https://apps.apple.com/us/app/war-and-order/id1071744151",
+          "google": {
+            "ok": true,
+            "rating": 3.8,
+            "rating_count": 539000,
+            "rating_count_text": "539K reviews",
+            "title": "War and Order",
+            "error": null
+          },
+          "apple": {
+            "ok": true,
+            "available": true,
+            "rating": 4.5,
+            "rating_count": 49107,
+            "rating_source": "app_store_page",
+            "track_id": 1071744151,
+            "track_name": "War and Order",
+            "bundle_id": "com.camelgames.superking",
+            "url": "https://apps.apple.com/us/app/war-and-order/id1071744151?uo=4",
+            "error": null
+          },
+          "rating_updated_at": "2026-12-24T23:12:05+08:00"
         }
       },
       "ru": {
@@ -10269,17 +10269,17 @@
           "url": "https://apps.apple.com/ru/app/war-and-order/id1071744151?uo=4",
           "error": null
         },
-        "rating_updated_at": "2026-12-24T19:17:04+08:00"
+        "rating_updated_at": "2026-12-24T23:12:05+08:00"
       }
     }
   },
   "metrics": {
-    "google_ok": 380,
-    "google_total": 380,
-    "apple_ok": 374,
-    "apple_total": 374
+    "google_ok": 60,
+    "google_total": 60,
+    "apple_ok": 57,
+    "apple_total": 57
   },
   "errors": [],
-  "finished_at": "2026-12-24T19:17:04+08:00",
-  "duration_seconds": 735.2
+  "finished_at": "2026-12-24T23:12:05+08:00",
+  "duration_seconds": 112.6
 }
