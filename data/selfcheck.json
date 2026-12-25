@@ -1,11 +1,11 @@
 {
   "scope": "staged",
-  "checked_at": "2026-12-25T16:25:12+08:00",
-  "data_updated_at": "2026-12-25T16:19:50+08:00",
-  "duration_seconds": 321.5,
-  "ok": true,
-  "links_checked": 760,
-  "live_pages_checked": 754,
+  "checked_at": "2026-12-26T00:10:49+08:00",
+  "data_updated_at": "2026-12-25T23:20:08+08:00",
+  "duration_seconds": 67.8,
+  "ok": false,
+  "links_checked": 120,
+  "live_pages_checked": 117,
   "page_rows_checked": 380,
   "stages": [
     {
@@ -18,68 +18,33 @@
     {
       "scope": "major",
       "check_type": "links_and_ratings",
-      "ok": true,
+      "ok": false,
       "links_checked": 120,
       "live_pages_checked": 117,
-      "errors": [],
-      "warnings": []
+      "errors": [
+        "Vice Throne BY App Store 打不开（IncompleteRead: IncompleteRead(561435 bytes read)），Apple Lookup 也未能确认该区上架"
+      ],
+      "warnings": [
+        "War and Order JP App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+        "War and Order KR App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+        "War and Order TW App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+        "War and Order US App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分"
+      ]
     },
     {
       "scope": "minor",
       "check_type": "links_only",
-      "ok": true,
-      "links_checked": 640,
-      "live_pages_checked": 637,
-      "errors": [],
-      "warnings": [
-        "Age of Origins BH App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "Age of Origins BJ App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "Age of Origins BM App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "Age of Origins BN App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "Age of Origins BO App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "Age of Origins BS App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "Age of Origins BT App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "Age of Origins BW App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "Age of Origins BY App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "Age of Origins BZ App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "Age of Origins CD App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "Age of Origins CG App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "Age of Origins CH App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "Age of Origins SA App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "Age of Origins SB App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "Age of Origins SC App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "Age of Origins SE App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "Age of Origins SI App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "Age of Origins TH App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "Age of Origins TM App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "War and Order QA App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-        "War and Order SL App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分"
-      ]
+      "ok": false,
+      "skipped": "重点地区自检未通过"
     }
   ],
-  "errors": [],
+  "errors": [
+    "Vice Throne BY App Store 打不开（IncompleteRead: IncompleteRead(561435 bytes read)），Apple Lookup 也未能确认该区上架"
+  ],
   "warnings": [
-    "Age of Origins BH App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "Age of Origins BJ App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "Age of Origins BM App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "Age of Origins BN App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "Age of Origins BO App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "Age of Origins BS App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "Age of Origins BT App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "Age of Origins BW App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "Age of Origins BY App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "Age of Origins BZ App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "Age of Origins CD App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "Age of Origins CG App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "Age of Origins CH App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "Age of Origins SA App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "Age of Origins SB App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "Age of Origins SC App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "Age of Origins SE App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "Age of Origins SI App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "Age of Origins TH App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "Age of Origins TM App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "War and Order QA App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
-    "War and Order SL App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分"
+    "War and Order JP App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+    "War and Order KR App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+    "War and Order TW App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分",
+    "War and Order US App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分"
   ]
 }
