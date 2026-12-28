@@ -1,11 +1,11 @@
 {
   "scope": "staged",
-  "checked_at": "2026-12-28T20:56:45+08:00",
-  "data_updated_at": "2026-12-28T20:52:24+08:00",
-  "duration_seconds": 260.3,
-  "ok": true,
-  "links_checked": 760,
-  "live_pages_checked": 754,
+  "checked_at": "2026-12-29T03:39:41+08:00",
+  "data_updated_at": "2026-12-29T02:16:30+08:00",
+  "duration_seconds": 80.5,
+  "ok": false,
+  "links_checked": 120,
+  "live_pages_checked": 118,
   "page_rows_checked": 380,
   "stages": [
     {
@@ -18,26 +18,81 @@
     {
       "scope": "major",
       "check_type": "links_and_ratings",
-      "ok": true,
+      "ok": false,
       "links_checked": 120,
-      "live_pages_checked": 117,
-      "errors": [],
+      "live_pages_checked": 118,
+      "errors": [
+        "Frontier City UK Google Play 评分不一致：表内 3.4，首次 3.7（480 条），复核 3.7（480 条）"
+      ],
       "warnings": [
-        "Frontier City BY App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分"
+        "Frontier City US Google Play 评价条数已变化：表内 479，实际 480",
+        "Frontier City UK Google Play 评价条数已变化：表内 479，实际 480",
+        "Frontier City DE Google Play 评价条数已变化：表内 479，实际 480",
+        "Frontier City FR Google Play 评价条数已变化：表内 479，实际 480",
+        "Frontier City ES Google Play 评价条数已变化：表内 479，实际 480",
+        "Frontier City MX Google Play 评价条数已变化：表内 479，实际 480",
+        "Frontier City BR Google Play 评价条数已变化：表内 479，实际 480",
+        "Frontier City MY Google Play 评价条数已变化：表内 479，实际 480",
+        "Frontier City ID Google Play 评价条数已变化：表内 479，实际 480",
+        "Frontier City PH Google Play 评价条数已变化：表内 479，实际 480",
+        "Frontier City UA Google Play 评价条数已变化：表内 479，实际 480",
+        "Frontier City BY Google Play 评价条数已变化：表内 479，实际 480",
+        "Vice Throne US Google Play 评价条数已变化：表内 532，实际 535",
+        "Vice Throne CA Google Play 评价条数已变化：表内 534，实际 535",
+        "Vice Throne SG Google Play 评价条数已变化：表内 534，实际 535",
+        "Vice Throne MY Google Play 评价条数已变化：表内 532，实际 535",
+        "Vice Throne UK Google Play 评价条数已变化：表内 532，实际 535",
+        "Vice Throne DE Google Play 评价条数已变化：表内 532，实际 535",
+        "Vice Throne FR Google Play 评价条数已变化：表内 534，实际 535",
+        "Vice Throne ES Google Play 评价条数已变化：表内 532，实际 535",
+        "Vice Throne MX Google Play 评价条数已变化：表内 532，实际 535",
+        "Vice Throne BR Google Play 评价条数已变化：表内 534，实际 535",
+        "Vice Throne JP Google Play 评价条数已变化：表内 532，实际 535",
+        "Vice Throne KR Google Play 评价条数已变化：表内 534，实际 535",
+        "Vice Throne TW Google Play 评价条数已变化：表内 532，实际 535",
+        "Vice Throne MO Google Play 评价条数已变化：表内 532，实际 535",
+        "Vice Throne UA Google Play 评价条数已变化：表内 532，实际 535",
+        "Age of Origins KR App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分"
       ]
     },
     {
       "scope": "minor",
       "check_type": "links_only",
-      "ok": true,
-      "links_checked": 640,
-      "live_pages_checked": 637,
-      "errors": [],
-      "warnings": []
+      "ok": false,
+      "skipped": "重点地区自检未通过"
     }
   ],
-  "errors": [],
+  "errors": [
+    "Frontier City UK Google Play 评分不一致：表内 3.4，首次 3.7（480 条），复核 3.7（480 条）"
+  ],
   "warnings": [
-    "Frontier City BY App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分"
+    "Frontier City US Google Play 评价条数已变化：表内 479，实际 480",
+    "Frontier City UK Google Play 评价条数已变化：表内 479，实际 480",
+    "Frontier City DE Google Play 评价条数已变化：表内 479，实际 480",
+    "Frontier City FR Google Play 评价条数已变化：表内 479，实际 480",
+    "Frontier City ES Google Play 评价条数已变化：表内 479，实际 480",
+    "Frontier City MX Google Play 评价条数已变化：表内 479，实际 480",
+    "Frontier City BR Google Play 评价条数已变化：表内 479，实际 480",
+    "Frontier City MY Google Play 评价条数已变化：表内 479，实际 480",
+    "Frontier City ID Google Play 评价条数已变化：表内 479，实际 480",
+    "Frontier City PH Google Play 评价条数已变化：表内 479，实际 480",
+    "Frontier City UA Google Play 评价条数已变化：表内 479，实际 480",
+    "Frontier City BY Google Play 评价条数已变化：表内 479，实际 480",
+    "Vice Throne US Google Play 评价条数已变化：表内 532，实际 535",
+    "Vice Throne CA Google Play 评价条数已变化：表内 534，实际 535",
+    "Vice Throne SG Google Play 评价条数已变化：表内 534，实际 535",
+    "Vice Throne MY Google Play 评价条数已变化：表内 532，实际 535",
+    "Vice Throne UK Google Play 评价条数已变化：表内 532，实际 535",
+    "Vice Throne DE Google Play 评价条数已变化：表内 532，实际 535",
+    "Vice Throne FR Google Play 评价条数已变化：表内 534，实际 535",
+    "Vice Throne ES Google Play 评价条数已变化：表内 532，实际 535",
+    "Vice Throne MX Google Play 评价条数已变化：表内 532，实际 535",
+    "Vice Throne BR Google Play 评价条数已变化：表内 534，实际 535",
+    "Vice Throne JP Google Play 评价条数已变化：表内 532，实际 535",
+    "Vice Throne KR Google Play 评价条数已变化：表内 534，实际 535",
+    "Vice Throne TW Google Play 评价条数已变化：表内 532，实际 535",
+    "Vice Throne MO Google Play 评价条数已变化：表内 532，实际 535",
+    "Vice Throne UA Google Play 评价条数已变化：表内 532，实际 535",
+    "Age of Origins KR App Store 页面被限流（HTTP 429）；已用 Apple Lookup 核对地区、应用和评分"
   ]
 }
