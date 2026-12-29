@@ -1,8 +1,8 @@
 {
   "scope": "staged",
-  "checked_at": "2026-12-29T10:58:00+08:00",
-  "data_updated_at": "2026-12-29T10:50:47+08:00",
-  "duration_seconds": 433.1,
+  "checked_at": "2026-12-29T17:04:49+08:00",
+  "data_updated_at": "2026-12-29T13:49:15+08:00",
+  "duration_seconds": 561.4,
   "ok": true,
   "links_checked": 760,
   "live_pages_checked": 754,
@@ -22,7 +22,23 @@
       "links_checked": 120,
       "live_pages_checked": 117,
       "errors": [],
-      "warnings": []
+      "warnings": [
+        "Vice Throne US Google Play 评价条数已变化：表内 541，实际 542",
+        "Vice Throne CA Google Play 评价条数已变化：表内 541，实际 542",
+        "Vice Throne SG Google Play 评价条数已变化：表内 541，实际 542",
+        "Vice Throne MY Google Play 评价条数已变化：表内 541，实际 542",
+        "Vice Throne UK Google Play 评价条数已变化：表内 541，实际 542",
+        "Vice Throne DE Google Play 评价条数已变化：表内 541，实际 542",
+        "Vice Throne FR Google Play 评价条数已变化：表内 541，实际 542",
+        "Vice Throne ES Google Play 评价条数已变化：表内 541，实际 542",
+        "Vice Throne MX Google Play 评价条数已变化：表内 541，实际 542",
+        "Vice Throne BR Google Play 评价条数已变化：表内 541，实际 542",
+        "Vice Throne JP Google Play 评价条数已变化：表内 541，实际 542",
+        "Vice Throne KR Google Play 评价条数已变化：表内 541，实际 542",
+        "Vice Throne TW Google Play 评价条数已变化：表内 541，实际 542",
+        "Vice Throne MO Google Play 评价条数已变化：表内 541，实际 542",
+        "Vice Throne UA Google Play 评价条数已变化：表内 541，实际 542"
+      ]
     },
     {
       "scope": "minor",
@@ -35,5 +51,21 @@
     }
   ],
   "errors": [],
-  "warnings": []
+  "warnings": [
+    "Vice Throne US Google Play 评价条数已变化：表内 541，实际 542",
+    "Vice Throne CA Google Play 评价条数已变化：表内 541，实际 542",
+    "Vice Throne SG Google Play 评价条数已变化：表内 541，实际 542",
+    "Vice Throne MY Google Play 评价条数已变化：表内 541，实际 542",
+    "Vice Throne UK Google Play 评价条数已变化：表内 541，实际 542",
+    "Vice Throne DE Google Play 评价条数已变化：表内 541，实际 542",
+    "Vice Throne FR Google Play 评价条数已变化：表内 541，实际 542",
+    "Vice Throne ES Google Play 评价条数已变化：表内 541，实际 542",
+    "Vice Throne MX Google Play 评价条数已变化：表内 541，实际 542",
+    "Vice Throne BR Google Play 评价条数已变化：表内 541，实际 542",
+    "Vice Throne JP Google Play 评价条数已变化：表内 541，实际 542",
+    "Vice Throne KR Google Play 评价条数已变化：表内 541，实际 542",
+    "Vice Throne TW Google Play 评价条数已变化：表内 541，实际 542",
+    "Vice Throne MO Google Play 评价条数已变化：表内 541，实际 542",
+    "Vice Throne UA Google Play 评价条数已变化：表内 541，实际 542"
+  ]
 }
