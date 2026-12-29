@@ -177,12 +177,14 @@ jobs:
           import os
           import time
 
-          cron_hour = int(os.environ["SCHEDULE"].split()[1])
-          target_hour = (cron_hour + 1) % 24
+          cron_minute, cron_hour = map(int, os.environ["SCHEDULE"].split()[:2])
           now = datetime.now(timezone.utc)
-          target = now.replace(hour=target_hour, minute=0, second=0, microsecond=0)
-          if cron_hour == 23 and now.hour == 23:
-              target += timedelta(days=1)
+          scheduled_at = now.replace(
+              hour=cron_hour, minute=cron_minute, second=0, microsecond=0
+          )
+          if scheduled_at > now:
+              scheduled_at -= timedelta(days=1)
+          target = scheduled_at + timedelta(minutes=3)
           delay = max(0.0, (target - now).total_seconds())
           print(f"Scheduled slot target: {target.isoformat(timespec='seconds')}; waiting {int(delay)} seconds.", flush=True)
           if delay:
